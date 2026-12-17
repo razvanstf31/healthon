@@ -1,17 +1,17 @@
 import { useState } from 'react'
 import type { Produs } from './tipuri'
-import { CUVANT } from './tipuri'
+import { felProdus } from './date'
 import { Forma } from './Forma'
 
 function FaraDate({ p }: { p: Produs }) {
   const [ales, setAles] = useState(false)
   return (
     <article className="card nivel-necunoscut">
-      <p className="card-strat"><Forma nivel="necunoscut" size={28} /> {p.nume}</p>
+      <p className="card-strat"><Forma nivel="necunoscut" size={28} /> {felProdus(p.cod)}</p>
       <h2 className="verdict">Nu-l avem încă.</h2>
-      <p className="actiune">Fotografiază lista de ingrediente.</p>
+      <p className="actiune">{p.mesaj}</p>
       <label className="btn-principal btn-eticheta">
-        Fotografiază eticheta
+        {p.buton}
         <input type="file" accept="image/*" capture="environment" className="sr-only" onChange={e => setAles(!!e.target.files?.length)} />
       </label>
       <p className="nota" role="status">
@@ -21,50 +21,50 @@ function FaraDate({ p }: { p: Produs }) {
   )
 }
 
-function CuDate({ p }: { p: Produs }) {
-  const nivel = p.nivel ?? 'necunoscut'
+function Lista({ semn, clasa, titlu, randuri }: { semn: string; clasa: string; titlu: string; randuri?: string[] }) {
+  if (!randuri?.length) return null
   return (
-    <article className={`card nivel-${nivel}`}>
-      <p className="card-strat"><Forma nivel={nivel} size={28} /> {p.nume}</p>
-      <h2 className="verdict">{p.verdict}</h2>
-      <p className="certitudine">{CUVANT[nivel]}{p.nova ? ` · NOVA ${p.nova}` : ''}{p.aditivi != null ? ` · ${p.aditivi} aditivi` : ''}</p>
-      {p.actiune && <p className="actiune">{p.actiune}</p>}
-      {!!p.minusuri?.length && (
-        <ul className="lista-semn minus" aria-label="Minusuri">
-          {p.minusuri.map(m => <li key={m}><span aria-hidden="true" className="semn">−</span>{m}</li>)}
-        </ul>
-      )}
-      {!!p.plusuri?.length && (
-        <ul className="lista-semn plus" aria-label="Plusuri">
-          {p.plusuri.map(m => <li key={m}><span aria-hidden="true" className="semn">+</span>{m}</li>)}
-        </ul>
-      )}
-      {!!p.alternative?.length && (
+    <ul className={`lista-semn ${clasa}`} aria-label={titlu}>
+      {randuri.map(m => <li key={m}><span aria-hidden="true" className="semn">{semn}</span>{m}</li>)}
+    </ul>
+  )
+}
+
+function CuDate({ p }: { p: Produs }) {
+  return (
+    <article className="card nivel-ridicat">
+      <p className="card-strat"><Forma nivel="ridicat" size={28} /> {felProdus(p.cod)}</p>
+      <h2 className="verdict">{p.verdict.titlu}</h2>
+      <p className="certitudine">Nutri-Score {p.nutriscore} · NOVA {p.nova}</p>
+      <Lista semn="−" clasa="minus" titlu="Minusuri" randuri={p.minusuri} />
+      <Lista semn="+" clasa="plus" titlu="Plusuri" randuri={p.plusuri} />
+      <Lista semn="·" clasa="neutru" titlu="De știut" randuri={p.neutre} />
+      {!!p.mai_bune?.length && (
         <>
-          <h3 className="sub">Mai bune de pe același raft</h3>
+          <h3 className="sub">Alternative mai bune</h3>
           <ul className="alt">
-            {p.alternative.map(a => <li key={a.nume}><strong>{a.nume}</strong>{a.motiv && <span>{a.motiv}</span>}</li>)}
+            {p.mai_bune.map(a => <li key={a.cod}><strong>{felProdus(a.cod)}</strong><span>Nutri-Score {a.nutriscore}</span></li>)}
           </ul>
         </>
       )}
-      {p.sursa && <p className="sursa">Sursa: {p.sursa.url ? <a href={p.sursa.url} target="_blank" rel="noopener">{p.sursa.nume}</a> : p.sursa.nume}</p>}
+      <p className="sursa">Sursa: {p.sursa}</p>
     </article>
   )
 }
 
 export function Mancare({ produse }: { produse: Produs[] }) {
-  const [id, setId] = useState(produse[0].id)
-  const p = produse.find(x => x.id === id) ?? produse[0]
+  const [cod, setCod] = useState(produse[0].cod)
+  const p = produse.find(x => x.cod === cod) ?? produse[0]
   return (
     <section aria-labelledby="t-man">
       <h1 id="t-man" className="sr-only">Ce mănânc</h1>
       <div className="segment" role="group" aria-label="Produsul">
         {produse.map(x => (
-          <button key={x.id} aria-pressed={x.id === id} onClick={() => setId(x.id)}>{x.nume}</button>
+          <button key={x.cod} aria-pressed={x.cod === cod} onClick={() => setCod(x.cod)}>{felProdus(x.cod)}</button>
         ))}
       </div>
       <div aria-live="polite" aria-atomic="true">
-        {p.areDate ? <CuDate p={p} key={p.id} /> : <FaraDate p={p} key={p.id} />}
+        {p.are_date ? <CuDate p={p} key={p.cod} /> : <FaraDate p={p} key={p.cod} />}
       </div>
     </section>
   )

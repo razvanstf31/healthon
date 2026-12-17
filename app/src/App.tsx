@@ -19,7 +19,7 @@ export function App() {
   return (
     <div className="shell">
       <header className="antet">
-        <span className="marca">Healthon</span>
+        <span className="marca">Expozom</span>
         <span className="prototip">Prototip cu date precalculate</span>
       </header>
       <main className="continut" id="continut">

@@ -38,10 +38,7 @@ button, select, input { font: inherit; color: inherit; }
 .camp { display: block; font-weight: 600; margin-bottom: 4px; }
 .select { width: 100%; min-height: 48px; padding: 0 12px; border-radius: var(--r); border: 1.5px solid var(--text); background: var(--panou); }
 
-.card { background: var(--panou); border-radius: var(--r); border: 1px solid var(--linie); border-left: 8px solid var(--necunoscut); padding: 20px 16px; display: flex; flex-direction: column; gap: 10px; animation: apare .25s ease-out; }
-.card.nivel-ridicat { border-left-color: var(--ridicat); }
-.card.nivel-moderat { border-left-color: var(--moderat); }
-.card.nivel-scazut { border-left-color: var(--scazut); }
+.card { background: var(--panou); border-radius: var(--r); border: 1px solid var(--linie); padding: 20px 16px; display: flex; flex-direction: column; gap: 10px; animation: apare .25s ease-out; }
 .card-strat { display: flex; align-items: center; gap: 8px; font-weight: 600; color: var(--text-2); }
 .verdict { font: 600 clamp(1.7rem, 7vw, 2.1rem)/1.15 var(--titlu); }
 .certitudine { font-weight: 600; color: var(--text-2); }

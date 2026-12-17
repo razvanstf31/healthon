@@ -10,6 +10,7 @@ ap.add_argument("--epochs", type=int, default=20)
 ap.add_argument("--seeds", type=int, default=3)
 ap.add_argument("--size", type=int, default=32)
 ap.add_argument("--patience", type=int, default=6)
+ap.add_argument("--incarca", action="store_true", help="foloseste greutatile salvate, fara reantrenare")
 ap.add_argument("--no-test", action="store_true")
 a = ap.parse_args()
 OUT = "datasets/_modele/noduli"
@@ -50,6 +51,8 @@ def predict(m, X):
 def train(seed):
     torch.manual_seed(seed); np.random.seed(seed)
     m = Net().to(dev)
+    if a.incarca:
+        m.load_state_dict(torch.load(f'{OUT}/greutati_seed{seed}.pt')); return m, float(roc_auc_score(yva, predict(m, Rva)))
     opt = torch.optim.AdamW(m.parameters(), 1e-3, weight_decay=1e-2)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, 2e-3, total_steps=a.epochs * ((len(ytr) + 15) // 16))
     pw = torch.tensor(float((1 - ytr.mean()) / ytr.mean()), dtype=torch.float32, device=dev)
@@ -87,7 +90,7 @@ lva = lr.predict_proba(sc.transform(feats(Xva)))[:, 1]
 def thr90(y, p):
     fpr, tpr, th = roc_curve(y, p); ok = np.where(fpr <= 0.10)[0]; return float(th[ok[-1]])
 th_net, th_lr = thr90(yva, pva), thr90(yva, lva)
-print("val AUC retea", roc_auc_score(yva, pva).round(3), "baza", roc_auc_score(yva, lva).round(3), "prag", th_net, th_lr)
+print("val AUC retea", round(roc_auc_score(yva, pva),3), "baza", round(roc_auc_score(yva, lva),3), "prag", th_net, th_lr)
 met = {"seeds": a.seeds, "size": a.size, "val_auc_per_seed": vals, "val_auc_ansamblu": float(roc_auc_score(yva, pva)),
        "val_auc_baza": float(roc_auc_score(yva, lva)), "prag_retea": th_net, "prag_baza": th_lr,
        "timp_antrenare_s": time.time() - t0}

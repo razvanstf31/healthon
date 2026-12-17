@@ -5,7 +5,7 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 
 maplibregl.setWorkerUrl(workerUrl)
 import type { Goluri, Statii } from './tipuri'
-import { CUVANT } from './tipuri'
+import { CUVANT, SURSA_APA } from './tipuri'
 import { Forma, culoareNivel } from './Forma'
 
 type Mod = 'statii' | 'goluri'
@@ -26,6 +26,18 @@ function iconGol(): ImageData {
   g2.putImageData(d, 0, 0)
   g2.beginPath(); g2.arc(s / 2, s / 2, s / 2 - 3, 0, Math.PI * 2); g2.strokeStyle = '#1f1914'; g2.lineWidth = 3.5; g2.stroke()
   return g2.getImageData(0, 0, s, s)
+}
+
+function iconNivel(n: 'ridicat' | 'moderat' | 'scazut'): ImageData {
+  const s = 32, c = document.createElement('canvas'); c.width = c.height = s
+  const g = c.getContext('2d')!
+  g.beginPath()
+  if (n === 'ridicat') { g.moveTo(16, 3); g.lineTo(30, 28); g.lineTo(2, 28) }
+  else if (n === 'moderat') { g.moveTo(16, 3); g.lineTo(29, 16); g.lineTo(16, 29); g.lineTo(3, 16) }
+  else g.arc(16, 16, 10, 0, Math.PI * 2)
+  g.closePath(); g.fillStyle = culoareNivel(n); g.fill()
+  g.strokeStyle = '#fff'; g.lineWidth = 2; g.stroke()
+  return g.getImageData(0, 0, s, s)
 }
 
 export function Harta({ statii, goluri }: { statii: Statii; goluri: Goluri }) {
@@ -51,25 +63,20 @@ export function Harta({ statii, goluri }: { statii: Statii; goluri: Goluri }) {
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right')
     m.on('load', () => {
       m.addImage('gol', iconGol(), { pixelRatio: 2 })
+      for (const n of ['ridicat', 'moderat', 'scazut'] as const) m.addImage(n, iconNivel(n), { pixelRatio: 2 })
       m.addSource('judete', { type: 'geojson', data: './harta/judete.geojson' })
       m.addLayer({ id: 'j-fill', type: 'fill', source: 'judete', paint: { 'fill-color': '#f9f6ef' } })
       m.addLayer({ id: 'j-line', type: 'line', source: 'judete', paint: { 'line-color': '#9a9183', 'line-width': 1 } })
-      m.addSource('statii', {
-        type: 'geojson',
-        data: { type: 'FeatureCollection', features: statii.statii.map(s => ({ type: 'Feature', properties: { ...s }, geometry: { type: 'Point', coordinates: [s.lon, s.lat] } })) },
-      })
+      m.addSource('statii', { type: 'geojson', data: statii })
       m.addLayer({
-        id: 'statii', type: 'circle', source: 'statii',
-        paint: {
-          'circle-radius': ['interpolate', ['linear'], ['zoom'], 5, 3.5, 9, 8],
-          'circle-color': ['match', ['get', 'nivel'], 'ridicat', culoareNivel('ridicat'), 'moderat', culoareNivel('moderat'), 'scazut', culoareNivel('scazut'), culoareNivel('necunoscut')],
-          'circle-stroke-color': '#fff', 'circle-stroke-width': 1,
+        id: 'statii', type: 'symbol', source: 'statii',
+        layout: {
+          'icon-image': ['get', 'nivel'], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 5, 0.55, 9, 1.3],
+          'symbol-sort-key': ['match', ['get', 'nivel'], 'ridicat', 3, 'moderat', 2, 1],
         },
       })
-      m.addSource('goluri', {
-        type: 'geojson',
-        data: { type: 'FeatureCollection', features: goluri.localitati.map(l => ({ type: 'Feature', properties: { ...l }, geometry: { type: 'Point', coordinates: [l.lon, l.lat] } })) },
-      })
+      m.addSource('goluri', { type: 'geojson', data: goluri })
       m.addLayer({
         id: 'goluri', type: 'symbol', source: 'goluri',
         layout: { 'icon-image': 'gol', 'icon-allow-overlap': true, 'icon-size': ['interpolate', ['linear'], ['zoom'], 5, 0.85, 9, 1.4], visibility: 'none' },
@@ -81,15 +88,15 @@ export function Harta({ statii, goluri }: { statii: Statii; goluri: Goluri }) {
         const p = f.properties as Record<string, string | number>
         if (layer === 'statii') {
           setSel({
-            titlu: `Stație de monitorizare: nivel ${CUVANT[p.nivel as keyof typeof CUVANT].toLowerCase()}`,
-            linii: [`${Number(p.mg).toLocaleString('ro-RO')} mg/l nitrați`, ...(Number(p.adancime) ? [`Adâncime: ${Number(p.adancime).toLocaleString('ro-RO')} m`] : [])],
-            sursa: statii.sursa.nume,
+            titlu: `${p.nume}: nivel ${CUVANT[p.nivel as keyof typeof CUVANT].toLowerCase()}`,
+            linii: [`${Number(p.nitrati_mg_l).toLocaleString('ro-RO')} mg/l nitrați (stație de monitorizare, nu fântână)`, ...(Number(p.adancime_m) ? [`Adâncime: ${Number(p.adancime_m).toLocaleString('ro-RO')} m`] : [])],
+            sursa: SURSA_APA,
           })
         } else {
           setSel({
             titlu: `${p.nume}, ${p.judet}`,
-            linii: ['Nicio stație cu date în apropiere: nu știm, deci nu spunem „fără risc”.', `Cea mai apropiată stație: ${Number(p.km).toLocaleString('ro-RO')} km`, `Populație: ${Number(p.populatie).toLocaleString('ro-RO')}`],
-            sursa: `${statii.sursa.nume} (distanța până la cea mai apropiată stație)`,
+            linii: ['Fără apă distribuită raportată la INS și fără stație cu date la 10 km. Nu știm, deci nu spunem „fără risc”.', `Cea mai apropiată stație: ${Number(p.km_pana_la_statie).toLocaleString('ro-RO')} km`, `Populație: ${Number(p.populatie).toLocaleString('ro-RO')}`],
+            sursa: `${SURSA_APA} (distanța); INS, 2025 (apa distribuită)`,
           })
         }
       }
@@ -121,7 +128,7 @@ export function Harta({ statii, goluri }: { statii: Statii; goluri: Goluri }) {
       {mod === 'statii' ? (
         <ul className="legenda" aria-label="Legendă">
           {(['ridicat', 'moderat', 'scazut'] as const).map(n => (
-            <li key={n}><span className="pct" style={{ background: culoareNivel(n) }} aria-hidden="true" />{CUVANT[n]}{n === 'ridicat' ? ' (peste 50 mg/l)' : n === 'scazut' ? ' (până la 25 mg/l)' : ' (25–50 mg/l)'}</li>
+            <li key={n}><Forma nivel={n} size={18} />{CUVANT[n]}{n === 'ridicat' ? ' (peste 50 mg/l)' : n === 'scazut' ? ' (până la 25 mg/l)' : ' (25–50 mg/l)'}</li>
           ))}
         </ul>
       ) : (
@@ -131,8 +138,8 @@ export function Harta({ statii, goluri }: { statii: Statii; goluri: Goluri }) {
       )}
       <p className="rezumat">
         {mod === 'statii'
-          ? `${statii.total.toLocaleString('ro-RO')} stații, ${statii.peste50.toLocaleString('ro-RO')} peste 50 mg/l.`
-          : `${goluri.total.toLocaleString('ro-RO')} localități fără stație aproape, ${goluri.populatie.toLocaleString('ro-RO')} locuitori.`}
+          ? `${statii.features.length.toLocaleString('ro-RO')} stații, ${statii.features.filter(f => f.properties.nitrati_mg_l > 50).length} peste 50 mg/l.`
+          : `${goluri.features.length} de comune și orașe fără apă raportată și fără stație la 10 km: ${goluri.features.reduce((t, f) => t + f.properties.populatie, 0).toLocaleString('ro-RO')} de oameni.`}
       </p>
       <div aria-live="polite" className="selectie">
         {sel ? (
