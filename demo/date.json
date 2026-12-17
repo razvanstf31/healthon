@@ -1,0 +1,237 @@
+{
+  "_nota": "Date precalculate pentru demo, 17.12.2026. Nu sunt live. Textele se afișează exact așa; „necunoscut” nu devine niciodată „fără risc”. Nivelurile pentru aer sunt regula noastră: până la 5 scăzut, 5-15 moderat, peste 15 ridicat.",
+  "niveluri": {
+    "scazut": {
+      "text": "scăzut",
+      "forma": "cerc",
+      "culoare": "rgb(45 106 69)"
+    },
+    "moderat": {
+      "text": "moderat",
+      "forma": "romb",
+      "culoare": "rgb(163 64 15)"
+    },
+    "ridicat": {
+      "text": "ridicat",
+      "forma": "triunghi",
+      "culoare": "rgb(162 59 42)"
+    },
+    "necunoscut": {
+      "text": "necunoscut",
+      "forma": "hasura",
+      "culoare": "rgb(106 97 86)"
+    }
+  },
+  "locuri": [
+    {
+      "id": "stoenesti",
+      "nume": "Stoenești",
+      "judet": "Olt",
+      "lat": 44.0982,
+      "lon": 24.4839,
+      "verdict": {
+        "strat": "apa",
+        "nivel": "ridicat",
+        "titlu": "Apa din fântână: risc ridicat",
+        "actiune": "Nu o folosi pentru bebeluș până nu o testezi.",
+        "detaliu": "Fierberea nu scoate nitrații.",
+        "buton": "Unde o testez"
+      },
+      "straturi": [
+        {
+          "strat": "apa",
+          "eticheta": "Apă",
+          "nivel": "ridicat",
+          "certitudine": "estimat",
+          "explicatie": "Stația de monitorizare de la 2,5 km are 125,5 mg/l nitrați (mediana 2020–2023). Limita e 50. Fântâna ta poate fi diferită.",
+          "valoare": 125.5,
+          "unitate": "mg/l nitrați",
+          "perioada": "2020–2023",
+          "sursa": "ANAR, stația Stoenești-Dăneasa F5"
+        },
+        {
+          "strat": "aer",
+          "eticheta": "Aer",
+          "nivel": "moderat",
+          "certitudine": "modelat",
+          "explicatie": "PM2.5 mediu în 2025: 14,6 µg/m³, de 2,9 ori ghidul anual OMS (5 µg/m³).",
+          "valoare": 14.6,
+          "unitate": "µg/m³",
+          "perioada": "2025",
+          "sursa": "Open-Meteo / CAMS"
+        },
+        {
+          "strat": "radon",
+          "eticheta": "Radon",
+          "nivel": "necunoscut",
+          "certitudine": "necunoscut",
+          "explicatie": "Nu avem măsurători pentru acest loc.",
+          "valoare": null,
+          "unitate": null,
+          "perioada": null,
+          "sursa": null
+        }
+      ],
+      "de_ce": "În localitate nu apare apă distribuită la INS în 2025, iar stația cea mai apropiată depășește limita de 2,5 ori."
+    },
+    {
+      "id": "nereju",
+      "nume": "Nereju",
+      "judet": "Vrancea",
+      "lat": 45.7167,
+      "lon": 26.7167,
+      "verdict": {
+        "strat": "apa",
+        "nivel": "necunoscut",
+        "titlu": "Apa din fântână: nu știm",
+        "actiune": "Testeaz-o înainte să o dai unui bebeluș.",
+        "detaliu": "Cea mai apropiată stație cu date e la 34 km.",
+        "buton": "Unde o testez"
+      },
+      "straturi": [
+        {
+          "strat": "apa",
+          "eticheta": "Apă",
+          "nivel": "necunoscut",
+          "certitudine": "necunoscut",
+          "explicatie": "Nicio stație cu date la mai puțin de 34 km și nicio apă distribuită raportată la INS în 2025.",
+          "valoare": null,
+          "unitate": null,
+          "perioada": null,
+          "sursa": null
+        },
+        {
+          "strat": "aer",
+          "eticheta": "Aer",
+          "nivel": "moderat",
+          "certitudine": "modelat",
+          "explicatie": "PM2.5 mediu în 2025: 6,8 µg/m³, de 1,4 ori ghidul anual OMS (5 µg/m³).",
+          "valoare": 6.8,
+          "unitate": "µg/m³",
+          "perioada": "2025",
+          "sursa": "Open-Meteo / CAMS"
+        },
+        {
+          "strat": "radon",
+          "eticheta": "Radon",
+          "nivel": "necunoscut",
+          "certitudine": "necunoscut",
+          "explicatie": "Nu avem măsurători pentru acest loc.",
+          "valoare": null,
+          "unitate": null,
+          "perioada": null,
+          "sursa": null
+        }
+      ],
+      "de_ce": "Aerul e cel mai curat dintre cele trei locuri, dar despre apă nu avem nicio măsurătoare apropiată."
+    },
+    {
+      "id": "bucuresti",
+      "nume": "București",
+      "judet": "București",
+      "lat": 44.4134,
+      "lon": 26.0978,
+      "verdict": {
+        "strat": "aer",
+        "nivel": "ridicat",
+        "titlu": "Aerul: risc ridicat",
+        "actiune": "Verifică aerul înainte de sport afară.",
+        "detaliu": "Mai ales dacă ai astm sau ești cu un copil mic.",
+        "buton": "Vezi de ce"
+      },
+      "straturi": [
+        {
+          "strat": "aer",
+          "eticheta": "Aer",
+          "nivel": "ridicat",
+          "certitudine": "modelat",
+          "explicatie": "PM2.5 mediu în 2025: 21,1 µg/m³, de 4,2 ori ghidul anual OMS (5 µg/m³).",
+          "valoare": 21.1,
+          "unitate": "µg/m³",
+          "perioada": "2025",
+          "sursa": "Open-Meteo / CAMS"
+        },
+        {
+          "strat": "apa",
+          "eticheta": "Apă",
+          "nivel": "necunoscut",
+          "certitudine": "necunoscut",
+          "explicatie": "Există apă la rețea. Nu avem încă date despre calitatea ei la robinet.",
+          "valoare": null,
+          "unitate": null,
+          "perioada": null,
+          "sursa": null
+        },
+        {
+          "strat": "radon",
+          "eticheta": "Radon",
+          "nivel": "necunoscut",
+          "certitudine": "necunoscut",
+          "explicatie": "Nu avem măsurători pentru acest loc.",
+          "valoare": null,
+          "unitate": null,
+          "perioada": null,
+          "sursa": null
+        }
+      ],
+      "de_ce": "În 2025, media zilnică de PM2.5 a trecut de 15 µg/m³ în 165 de zile."
+    }
+  ],
+  "produse": [
+    {
+      "cod": "5941006101566",
+      "nume": "Eugenia Original",
+      "brand": "Dobrogea",
+      "are_date": true,
+      "verdict": {
+        "nivel": "slab",
+        "titlu": "Slab · ultraprocesat",
+        "culoare": "rgb(162 59 42)"
+      },
+      "minusuri": [
+        "34,5 g zahăr la 100 g",
+        "9,9 g grăsimi saturate la 100 g",
+        "Ultraprocesat (NOVA 4)"
+      ],
+      "plusuri": [
+        "3,3 g fibre la 100 g"
+      ],
+      "neutre": [
+        "2 aditivi, agenți de afânare (E500, E503)"
+      ],
+      "nutriscore": "E",
+      "nova": 4,
+      "ingrediente": "white wheat flour 650, sugar, vegetable fats from palm, low-fat cocoa (3%), loosening agents (ammonium carbonate, sodium acid carbonate), iodized salt, flavors (rum, vanillin), cream content 40%, may contain traces of sesame seeds, milk powder, powdered eggs, soya,",
+      "alerta": null,
+      "mai_bune": [
+        {
+          "cod": "7300400118101",
+          "nume": "Original Crispbread",
+          "brand": "Wasa",
+          "nutriscore": "A"
+        },
+        {
+          "cod": "20006167",
+          "nume": "Fette croccanti con sesamo",
+          "brand": "Tastino",
+          "nutriscore": "B"
+        }
+      ],
+      "sursa": "Open Food Facts (ODbL)"
+    },
+    {
+      "cod": "5948539411612",
+      "nume": "biscuiți cu aroma de vanilie",
+      "brand": "petit beurre",
+      "are_date": false,
+      "verdict": {
+        "nivel": "necunoscut",
+        "titlu": "Nu avem date încă",
+        "culoare": "rgb(106 97 86)"
+      },
+      "mesaj": "Fotografiază lista de ingrediente și ne ajuți să îl completăm.",
+      "buton": "Fotografiază eticheta",
+      "sursa": "Open Food Facts (ODbL)"
+    }
+  ]
+}
