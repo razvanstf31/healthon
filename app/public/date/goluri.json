@@ -1,0 +1,1263 @@
+{
+ "total": 157,
+ "populatie": 367848,
+ "nasteri": 3013,
+ "localitati": [
+  {
+   "nume": "Marginea",
+   "judet": "Suceava",
+   "lat": 47.783,
+   "lon": 25.7814,
+   "populatie": 11863,
+   "km": 11.7
+  },
+  {
+   "nume": "Dor Marunt",
+   "judet": "Călărași",
+   "lat": 44.45,
+   "lon": 26.9167,
+   "populatie": 6510,
+   "km": 13.4
+  },
+  {
+   "nume": "Petricani",
+   "judet": "Neamț",
+   "lat": 47.1583,
+   "lon": 26.4463,
+   "populatie": 6083,
+   "km": 10.9
+  },
+  {
+   "nume": "Cozmesti",
+   "judet": "Iași",
+   "lat": 46.8737,
+   "lon": 28.0044,
+   "populatie": 6068,
+   "km": 15.6
+  },
+  {
+   "nume": "Slatina",
+   "judet": "Suceava",
+   "lat": 47.4066,
+   "lon": 25.9028,
+   "populatie": 5635,
+   "km": 13.8
+  },
+  {
+   "nume": "Agas",
+   "judet": "Bacău",
+   "lat": 46.4833,
+   "lon": 26.2167,
+   "populatie": 5622,
+   "km": 14.7
+  },
+  {
+   "nume": "Lunca de Jos",
+   "judet": "Harghita",
+   "lat": 46.578,
+   "lon": 25.9953,
+   "populatie": 5549,
+   "km": 13.4
+  },
+  {
+   "nume": "Ruscova",
+   "judet": "Maramureș",
+   "lat": 47.8101,
+   "lon": 24.3084,
+   "populatie": 5508,
+   "km": 10.5
+  },
+  {
+   "nume": "Beresti-tazlau",
+   "judet": "Bacău",
+   "lat": 46.4667,
+   "lon": 26.6667,
+   "populatie": 5340,
+   "km": 13.3
+  },
+  {
+   "nume": "Moldovita",
+   "judet": "Suceava",
+   "lat": 47.7442,
+   "lon": 25.4583,
+   "populatie": 5064,
+   "km": 21.3
+  },
+  {
+   "nume": "Ciucsangeorgiu",
+   "judet": "Harghita",
+   "lat": 46.3343,
+   "lon": 26.0464,
+   "populatie": 5054,
+   "km": 13.0
+  },
+  {
+   "nume": "Hanesti",
+   "judet": "Botoșani",
+   "lat": 47.9167,
+   "lon": 26.9833,
+   "populatie": 4954,
+   "km": 11.6
+  },
+  {
+   "nume": "Vacaresti",
+   "judet": "Dâmbovița",
+   "lat": 44.85,
+   "lon": 25.4833,
+   "populatie": 4934,
+   "km": 11.6
+  },
+  {
+   "nume": "Trifesti",
+   "judet": "Neamț",
+   "lat": 46.9151,
+   "lon": 26.8171,
+   "populatie": 4849,
+   "km": 11.0
+  },
+  {
+   "nume": "Vorniceni",
+   "judet": "Botoșani",
+   "lat": 47.9777,
+   "lon": 26.6733,
+   "populatie": 4735,
+   "km": 10.5
+  },
+  {
+   "nume": "Nereju",
+   "judet": "Vrancea",
+   "lat": 45.7167,
+   "lon": 26.7167,
+   "populatie": 4505,
+   "km": 33.7
+  },
+  {
+   "nume": "Laslea",
+   "judet": "Sibiu",
+   "lat": 46.137,
+   "lon": 24.6368,
+   "populatie": 4394,
+   "km": 11.7
+  },
+  {
+   "nume": "Feresti",
+   "judet": "Vaslui",
+   "lat": 46.7908,
+   "lon": 27.7028,
+   "populatie": 4262,
+   "km": 10.1
+  },
+  {
+   "nume": "Brateiu",
+   "judet": "Sibiu",
+   "lat": 46.1566,
+   "lon": 24.4175,
+   "populatie": 4239,
+   "km": 15.1
+  },
+  {
+   "nume": "Suharau",
+   "judet": "Botoșani",
+   "lat": 48.1332,
+   "lon": 26.4333,
+   "populatie": 4156,
+   "km": 10.9
+  },
+  {
+   "nume": "Cracaoani",
+   "judet": "Neamț",
+   "lat": 47.0857,
+   "lon": 26.19,
+   "populatie": 4108,
+   "km": 16.5
+  },
+  {
+   "nume": "Valea Ursului",
+   "judet": "Neamț",
+   "lat": 46.7893,
+   "lon": 27.0828,
+   "populatie": 4058,
+   "km": 13.8
+  },
+  {
+   "nume": "Mera",
+   "judet": "Vrancea",
+   "lat": 45.7667,
+   "lon": 26.9333,
+   "populatie": 3786,
+   "km": 18.4
+  },
+  {
+   "nume": "Manastirea Humorului",
+   "judet": "Suceava",
+   "lat": 47.6284,
+   "lon": 25.8221,
+   "populatie": 3780,
+   "km": 10.7
+  },
+  {
+   "nume": "Oniceni",
+   "judet": "Neamț",
+   "lat": 46.7922,
+   "lon": 27.1531,
+   "populatie": 3668,
+   "km": 18.1
+  },
+  {
+   "nume": "Ojdula",
+   "judet": "Covasna",
+   "lat": 45.9695,
+   "lon": 26.3232,
+   "populatie": 3628,
+   "km": 10.4
+  },
+  {
+   "nume": "Teregova",
+   "judet": "Caraș-Severin",
+   "lat": 45.1724,
+   "lon": 22.2693,
+   "populatie": 3600,
+   "km": 11.1
+  },
+  {
+   "nume": "Jina",
+   "judet": "Sibiu",
+   "lat": 45.7848,
+   "lon": 23.6768,
+   "populatie": 3499,
+   "km": 14.8
+  },
+  {
+   "nume": "Sucevita",
+   "judet": "Suceava",
+   "lat": 47.7974,
+   "lon": 25.6774,
+   "populatie": 3483,
+   "km": 15.5
+  },
+  {
+   "nume": "Vulturesti",
+   "judet": "Suceava",
+   "lat": 47.5222,
+   "lon": 26.3814,
+   "populatie": 3422,
+   "km": 11.7
+  },
+  {
+   "nume": "Zagra",
+   "judet": "Bistrița-Năsăud",
+   "lat": 47.4023,
+   "lon": 24.2657,
+   "populatie": 3378,
+   "km": 10.4
+  },
+  {
+   "nume": "Brusturoasa",
+   "judet": "Bacău",
+   "lat": 46.5167,
+   "lon": 26.2,
+   "populatie": 3177,
+   "km": 17.4
+  },
+  {
+   "nume": "Nades",
+   "judet": "Mureș",
+   "lat": 46.317,
+   "lon": 24.7389,
+   "populatie": 3152,
+   "km": 11.4
+  },
+  {
+   "nume": "Remeti",
+   "judet": "Maramureș",
+   "lat": 47.9789,
+   "lon": 23.5919,
+   "populatie": 3138,
+   "km": 13.9
+  },
+  {
+   "nume": "Lopatari",
+   "judet": "Buzău",
+   "lat": 45.4833,
+   "lon": 26.5833,
+   "populatie": 3107,
+   "km": 21.4
+  },
+  {
+   "nume": "Bolbosi",
+   "judet": "Gorj",
+   "lat": 44.7285,
+   "lon": 23.218,
+   "populatie": 3020,
+   "km": 10.7
+  },
+  {
+   "nume": "Olteni",
+   "judet": "Teleorman",
+   "lat": 44.1996,
+   "lon": 25.3047,
+   "populatie": 3008,
+   "km": 13.6
+  },
+  {
+   "nume": "Ilisesti",
+   "judet": "Suceava",
+   "lat": 47.6118,
+   "lon": 26.0531,
+   "populatie": 3003,
+   "km": 10.2
+  },
+  {
+   "nume": "Plopana",
+   "judet": "Bacău",
+   "lat": 46.6833,
+   "lon": 27.2167,
+   "populatie": 2957,
+   "km": 10.8
+  },
+  {
+   "nume": "Motoseni",
+   "judet": "Bacău",
+   "lat": 46.3184,
+   "lon": 27.4201,
+   "populatie": 2932,
+   "km": 12.2
+  },
+  {
+   "nume": "Plaiesii de Jos",
+   "judet": "Harghita",
+   "lat": 46.2294,
+   "lon": 26.1396,
+   "populatie": 2803,
+   "km": 15.8
+  },
+  {
+   "nume": "Jibert",
+   "judet": "Brașov",
+   "lat": 46.0028,
+   "lon": 25.0736,
+   "populatie": 2768,
+   "km": 15.5
+  },
+  {
+   "nume": "Buda",
+   "judet": "Buzău",
+   "lat": 45.5,
+   "lon": 26.9,
+   "populatie": 2696,
+   "km": 19.3
+  },
+  {
+   "nume": "Hartop",
+   "judet": "Suceava",
+   "lat": 47.4912,
+   "lon": 26.3733,
+   "populatie": 2648,
+   "km": 10.6
+  },
+  {
+   "nume": "Albeni",
+   "judet": "Gorj",
+   "lat": 45.0333,
+   "lon": 23.6,
+   "populatie": 2636,
+   "km": 10.1
+  },
+  {
+   "nume": "Chiochis",
+   "judet": "Bistrița-Năsăud",
+   "lat": 46.9867,
+   "lon": 24.1813,
+   "populatie": 2540,
+   "km": 13.2
+  },
+  {
+   "nume": "Horoatu Crasnei",
+   "judet": "Sălaj",
+   "lat": 47.0809,
+   "lon": 22.9447,
+   "populatie": 2530,
+   "km": 14.1
+  },
+  {
+   "nume": "Salcia",
+   "judet": "Teleorman",
+   "lat": 43.9419,
+   "lon": 24.9113,
+   "populatie": 2483,
+   "km": 13.5
+  },
+  {
+   "nume": "Poiana Cristei",
+   "judet": "Vrancea",
+   "lat": 45.65,
+   "lon": 26.9833,
+   "populatie": 2471,
+   "km": 17.0
+  },
+  {
+   "nume": "Otesani",
+   "judet": "Vâlcea",
+   "lat": 45.0552,
+   "lon": 24.0387,
+   "populatie": 2435,
+   "km": 15.2
+  },
+  {
+   "nume": "Lupac",
+   "judet": "Caraș-Severin",
+   "lat": 45.2647,
+   "lon": 21.813,
+   "populatie": 2429,
+   "km": 10.8
+  },
+  {
+   "nume": "Bilbor",
+   "judet": "Harghita",
+   "lat": 47.0934,
+   "lon": 25.4677,
+   "populatie": 2411,
+   "km": 19.7
+  },
+  {
+   "nume": "Schitu",
+   "judet": "Olt",
+   "lat": 44.352,
+   "lon": 24.565,
+   "populatie": 2391,
+   "km": 14.8
+  },
+  {
+   "nume": "Poiana Sibiului",
+   "judet": "Sibiu",
+   "lat": 45.8059,
+   "lon": 23.7292,
+   "populatie": 2386,
+   "km": 11.6
+  },
+  {
+   "nume": "Rosiori",
+   "judet": "Bacău",
+   "lat": 46.7262,
+   "lon": 27.0854,
+   "populatie": 2365,
+   "km": 12.7
+  },
+  {
+   "nume": "Galesti",
+   "judet": "Mureș",
+   "lat": 46.4874,
+   "lon": 24.7524,
+   "populatie": 2361,
+   "km": 10.5
+  },
+  {
+   "nume": "Marasu",
+   "judet": "Brăila",
+   "lat": 44.85,
+   "lon": 27.9667,
+   "populatie": 2345,
+   "km": 15.9
+  },
+  {
+   "nume": "Secuieni",
+   "judet": "Bacău",
+   "lat": 46.65,
+   "lon": 27.0833,
+   "populatie": 2332,
+   "km": 14.7
+  },
+  {
+   "nume": "Odobesti",
+   "judet": "Bacău",
+   "lat": 46.6728,
+   "lon": 27.1315,
+   "populatie": 2292,
+   "km": 17.4
+  },
+  {
+   "nume": "Trivalea-mosteni",
+   "judet": "Teleorman",
+   "lat": 44.2442,
+   "lon": 25.2399,
+   "populatie": 2270,
+   "km": 10.1
+  },
+  {
+   "nume": "Galateni",
+   "judet": "Teleorman",
+   "lat": 44.2256,
+   "lon": 25.3599,
+   "populatie": 2242,
+   "km": 14.2
+  },
+  {
+   "nume": "Brosteni",
+   "judet": "Vrancea",
+   "lat": 45.75,
+   "lon": 27.0333,
+   "populatie": 2237,
+   "km": 14.2
+  },
+  {
+   "nume": "Bautar",
+   "judet": "Caraș-Severin",
+   "lat": 45.4992,
+   "lon": 22.5988,
+   "populatie": 2229,
+   "km": 15.6
+  },
+  {
+   "nume": "Barzava",
+   "judet": "Arad",
+   "lat": 46.1226,
+   "lon": 22.0873,
+   "populatie": 2228,
+   "km": 13.8
+  },
+  {
+   "nume": "Pietrari",
+   "judet": "Dâmbovița",
+   "lat": 45.0945,
+   "lon": 25.2936,
+   "populatie": 2225,
+   "km": 11.0
+  },
+  {
+   "nume": "Strugari",
+   "judet": "Bacău",
+   "lat": 46.5221,
+   "lon": 26.744,
+   "populatie": 2224,
+   "km": 11.7
+  },
+  {
+   "nume": "Poieni-solca",
+   "judet": "Suceava",
+   "lat": 47.6896,
+   "lon": 25.8845,
+   "populatie": 2210,
+   "km": 12.6
+  },
+  {
+   "nume": "Daia",
+   "judet": "Giurgiu",
+   "lat": 44.0163,
+   "lon": 25.9875,
+   "populatie": 2201,
+   "km": 12.9
+  },
+  {
+   "nume": "Dognecea",
+   "judet": "Caraș-Severin",
+   "lat": 45.2689,
+   "lon": 21.7429,
+   "populatie": 2158,
+   "km": 13.3
+  },
+  {
+   "nume": "Provita de Jos",
+   "judet": "Prahova",
+   "lat": 45.1167,
+   "lon": 25.65,
+   "populatie": 2154,
+   "km": 15.8
+  },
+  {
+   "nume": "Bunesti-averesti",
+   "judet": "Vaslui",
+   "lat": 46.8333,
+   "lon": 27.9667,
+   "populatie": 2137,
+   "km": 13.3
+  },
+  {
+   "nume": "Ulma",
+   "judet": "Suceava",
+   "lat": 47.8538,
+   "lon": 25.2613,
+   "populatie": 2119,
+   "km": 24.6
+  },
+  {
+   "nume": "Luncavita",
+   "judet": "Caraș-Severin",
+   "lat": 45.1109,
+   "lon": 22.2338,
+   "populatie": 2079,
+   "km": 13.2
+  },
+  {
+   "nume": "Braesti",
+   "judet": "Buzău",
+   "lat": 45.4333,
+   "lon": 26.5,
+   "populatie": 2079,
+   "km": 15.9
+  },
+  {
+   "nume": "Putineiu",
+   "judet": "Giurgiu",
+   "lat": 43.9312,
+   "lon": 25.736,
+   "populatie": 2075,
+   "km": 17.8
+  },
+  {
+   "nume": "Izvoarele Sucevei",
+   "judet": "Suceava",
+   "lat": 47.7505,
+   "lon": 25.1635,
+   "populatie": 2040,
+   "km": 20.0
+  },
+  {
+   "nume": "Vargata",
+   "judet": "Mureș",
+   "lat": 46.5779,
+   "lon": 24.804,
+   "populatie": 2039,
+   "km": 21.1
+  },
+  {
+   "nume": "Faurei",
+   "judet": "Neamț",
+   "lat": 46.9241,
+   "lon": 26.7152,
+   "populatie": 1971,
+   "km": 13.8
+  },
+  {
+   "nume": "Greaca",
+   "judet": "Giurgiu",
+   "lat": 44.1146,
+   "lon": 26.3238,
+   "populatie": 1933,
+   "km": 14.8
+  },
+  {
+   "nume": "Rasuceni",
+   "judet": "Giurgiu",
+   "lat": 44.0668,
+   "lon": 25.6983,
+   "populatie": 1922,
+   "km": 15.6
+  },
+  {
+   "nume": "Stanita",
+   "judet": "Neamț",
+   "lat": 47.0174,
+   "lon": 27.1308,
+   "populatie": 1896,
+   "km": 11.1
+  },
+  {
+   "nume": "Nistoresti",
+   "judet": "Vrancea",
+   "lat": 45.8258,
+   "lon": 26.7147,
+   "populatie": 1896,
+   "km": 29.7
+  },
+  {
+   "nume": "Crucea",
+   "judet": "Suceava",
+   "lat": 47.35,
+   "lon": 25.6333,
+   "populatie": 1886,
+   "km": 22.1
+  },
+  {
+   "nume": "Voslabeni",
+   "judet": "Harghita",
+   "lat": 46.6238,
+   "lon": 25.6575,
+   "populatie": 1871,
+   "km": 13.2
+  },
+  {
+   "nume": "Valea Sarii",
+   "judet": "Vrancea",
+   "lat": 45.8833,
+   "lon": 26.7833,
+   "populatie": 1867,
+   "km": 23.4
+  },
+  {
+   "nume": "Moldova-sulita",
+   "judet": "Suceava",
+   "lat": 47.6905,
+   "lon": 25.2401,
+   "populatie": 1863,
+   "km": 15.9
+  },
+  {
+   "nume": "Paltin",
+   "judet": "Vrancea",
+   "lat": 45.7819,
+   "lon": 26.7194,
+   "populatie": 1838,
+   "km": 30.9
+  },
+  {
+   "nume": "Horea",
+   "judet": "Alba",
+   "lat": 46.5183,
+   "lon": 22.9516,
+   "populatie": 1833,
+   "km": 10.2
+  },
+  {
+   "nume": "Perieti",
+   "judet": "Olt",
+   "lat": 44.4119,
+   "lon": 24.5592,
+   "populatie": 1831,
+   "km": 11.8
+  },
+  {
+   "nume": "Garbou",
+   "judet": "Sălaj",
+   "lat": 47.1399,
+   "lon": 23.4382,
+   "populatie": 1806,
+   "km": 12.4
+  },
+  {
+   "nume": "Provita de Sus",
+   "judet": "Prahova",
+   "lat": 45.1333,
+   "lon": 25.6333,
+   "populatie": 1801,
+   "km": 18.1
+  },
+  {
+   "nume": "Seica Mica",
+   "judet": "Sibiu",
+   "lat": 46.0295,
+   "lon": 24.083,
+   "populatie": 1773,
+   "km": 12.4
+  },
+  {
+   "nume": "Banisor",
+   "judet": "Sălaj",
+   "lat": 47.0975,
+   "lon": 22.8172,
+   "populatie": 1770,
+   "km": 14.4
+  },
+  {
+   "nume": "Putineiu",
+   "judet": "Teleorman",
+   "lat": 43.9087,
+   "lon": 24.9708,
+   "populatie": 1764,
+   "km": 17.1
+  },
+  {
+   "nume": "Grebenisu de Campie",
+   "judet": "Mureș",
+   "lat": 46.6128,
+   "lon": 24.2918,
+   "populatie": 1753,
+   "km": 14.1
+  },
+  {
+   "nume": "Vela",
+   "judet": "Dolj",
+   "lat": 44.2868,
+   "lon": 23.3714,
+   "populatie": 1750,
+   "km": 10.5
+  },
+  {
+   "nume": "Racovita",
+   "judet": "Vâlcea",
+   "lat": 45.4165,
+   "lon": 24.3093,
+   "populatie": 1741,
+   "km": 26.8
+  },
+  {
+   "nume": "Musenita",
+   "judet": "Suceava",
+   "lat": 47.9476,
+   "lon": 25.9758,
+   "populatie": 1715,
+   "km": 11.9
+  },
+  {
+   "nume": "Bradeni",
+   "judet": "Sibiu",
+   "lat": 46.0774,
+   "lon": 24.8515,
+   "populatie": 1701,
+   "km": 15.9
+  },
+  {
+   "nume": "Budesti",
+   "judet": "Bistrița-Năsăud",
+   "lat": 46.8139,
+   "lon": 24.218,
+   "populatie": 1692,
+   "km": 16.8
+  },
+  {
+   "nume": "Oprisor",
+   "judet": "Mehedinți",
+   "lat": 44.2911,
+   "lon": 23.0806,
+   "populatie": 1666,
+   "km": 12.2
+  },
+  {
+   "nume": "Atel",
+   "judet": "Sibiu",
+   "lat": 46.1615,
+   "lon": 24.4852,
+   "populatie": 1660,
+   "km": 10.8
+  },
+  {
+   "nume": "Sarbii-magura",
+   "judet": "Olt",
+   "lat": 44.5472,
+   "lon": 24.7122,
+   "populatie": 1658,
+   "km": 11.6
+  },
+  {
+   "nume": "Luncoiu de Jos",
+   "judet": "Hunedoara",
+   "lat": 46.0822,
+   "lon": 22.7864,
+   "populatie": 1630,
+   "km": 13.7
+  },
+  {
+   "nume": "Sopot",
+   "judet": "Dolj",
+   "lat": 44.4175,
+   "lon": 23.4847,
+   "populatie": 1586,
+   "km": 14.1
+  },
+  {
+   "nume": "Sinca Noua",
+   "judet": "Brașov",
+   "lat": 45.6989,
+   "lon": 25.2478,
+   "populatie": 1581,
+   "km": 14.5
+  },
+  {
+   "nume": "Cernatesti",
+   "judet": "Dolj",
+   "lat": 44.4447,
+   "lon": 23.4489,
+   "populatie": 1551,
+   "km": 11.6
+  },
+  {
+   "nume": "Gostinu",
+   "judet": "Giurgiu",
+   "lat": 44.0017,
+   "lon": 26.1273,
+   "populatie": 1548,
+   "km": 12.5
+  },
+  {
+   "nume": "Bacles",
+   "judet": "Mehedinți",
+   "lat": 44.4546,
+   "lon": 23.1318,
+   "populatie": 1537,
+   "km": 15.9
+  },
+  {
+   "nume": "Bradulet",
+   "judet": "Argeș",
+   "lat": 45.2947,
+   "lon": 24.7561,
+   "populatie": 1525,
+   "km": 18.4
+  },
+  {
+   "nume": "Scurtu Mare",
+   "judet": "Teleorman",
+   "lat": 44.363,
+   "lon": 25.2755,
+   "populatie": 1519,
+   "km": 12.5
+  },
+  {
+   "nume": "Ususau",
+   "judet": "Arad",
+   "lat": 46.0058,
+   "lon": 21.8725,
+   "populatie": 1505,
+   "km": 10.3
+  },
+  {
+   "nume": "Boita",
+   "judet": "Sibiu",
+   "lat": 45.5792,
+   "lon": 24.2083,
+   "populatie": 1502,
+   "km": 11.9
+  },
+  {
+   "nume": "Ciocanesti",
+   "judet": "Suceava",
+   "lat": 47.486,
+   "lon": 25.2625,
+   "populatie": 1454,
+   "km": 14.6
+  },
+  {
+   "nume": "Breaza",
+   "judet": "Suceava",
+   "lat": 47.6139,
+   "lon": 25.3194,
+   "populatie": 1438,
+   "km": 15.8
+  },
+  {
+   "nume": "Lapugiu de Jos",
+   "judet": "Hunedoara",
+   "lat": 45.8864,
+   "lon": 22.4811,
+   "populatie": 1403,
+   "km": 10.6
+  },
+  {
+   "nume": "Pancesti",
+   "judet": "Neamț",
+   "lat": 46.9188,
+   "lon": 27.1481,
+   "populatie": 1384,
+   "km": 15.3
+  },
+  {
+   "nume": "Magherani",
+   "judet": "Mureș",
+   "lat": 46.5872,
+   "lon": 24.9413,
+   "populatie": 1353,
+   "km": 25.8
+  },
+  {
+   "nume": "Isvoarele",
+   "judet": "Giurgiu",
+   "lat": 44.1505,
+   "lon": 26.2972,
+   "populatie": 1334,
+   "km": 10.7
+  },
+  {
+   "nume": "Neaua",
+   "judet": "Mureș",
+   "lat": 46.486,
+   "lon": 24.8472,
+   "populatie": 1306,
+   "km": 15.7
+  },
+  {
+   "nume": "Sanmihaiu de Campie",
+   "judet": "Bistrița-Năsăud",
+   "lat": 46.9104,
+   "lon": 24.3373,
+   "populatie": 1277,
+   "km": 14.1
+  },
+  {
+   "nume": "Carna",
+   "judet": "Dolj",
+   "lat": 43.8388,
+   "lon": 23.6144,
+   "populatie": 1265,
+   "km": 11.3
+  },
+  {
+   "nume": "Rau Alb",
+   "judet": "Dâmbovița",
+   "lat": 45.15,
+   "lon": 25.35,
+   "populatie": 1259,
+   "km": 15.4
+  },
+  {
+   "nume": "Petris",
+   "judet": "Arad",
+   "lat": 46.0927,
+   "lon": 22.3809,
+   "populatie": 1256,
+   "km": 22.3
+  },
+  {
+   "nume": "Bereni",
+   "judet": "Mureș",
+   "lat": 46.5826,
+   "lon": 24.8726,
+   "populatie": 1250,
+   "km": 23.0
+  },
+  {
+   "nume": "Gusoeni",
+   "judet": "Vâlcea",
+   "lat": 44.7272,
+   "lon": 24.1177,
+   "populatie": 1199,
+   "km": 10.3
+  },
+  {
+   "nume": "Almasu Mare",
+   "judet": "Alba",
+   "lat": 46.0761,
+   "lon": 23.1311,
+   "populatie": 1156,
+   "km": 16.3
+  },
+  {
+   "nume": "Sacel",
+   "judet": "Harghita",
+   "lat": 46.3484,
+   "lon": 24.9118,
+   "populatie": 1144,
+   "km": 11.6
+  },
+  {
+   "nume": "Zambreasca",
+   "judet": "Teleorman",
+   "lat": 44.3079,
+   "lon": 25.0099,
+   "populatie": 1143,
+   "km": 12.2
+  },
+  {
+   "nume": "Racoviteni",
+   "judet": "Buzău",
+   "lat": 45.3667,
+   "lon": 26.9,
+   "populatie": 1134,
+   "km": 19.9
+  },
+  {
+   "nume": "Valea Mare",
+   "judet": "Covasna",
+   "lat": 45.7567,
+   "lon": 26.0089,
+   "populatie": 1109,
+   "km": 10.5
+  },
+  {
+   "nume": "Estelnic",
+   "judet": "Covasna",
+   "lat": 46.1426,
+   "lon": 26.2011,
+   "populatie": 1105,
+   "km": 10.5
+  },
+  {
+   "nume": "Ilovat",
+   "judet": "Mehedinți",
+   "lat": 44.8298,
+   "lon": 22.74,
+   "populatie": 1080,
+   "km": 11.4
+  },
+  {
+   "nume": "Brabova",
+   "judet": "Dolj",
+   "lat": 44.3466,
+   "lon": 23.4084,
+   "populatie": 1052,
+   "km": 15.8
+  },
+  {
+   "nume": "Sinteu",
+   "judet": "Bihor",
+   "lat": 47.1466,
+   "lon": 22.4823,
+   "populatie": 1023,
+   "km": 12.5
+  },
+  {
+   "nume": "Sovarna",
+   "judet": "Mehedinți",
+   "lat": 44.8359,
+   "lon": 22.8043,
+   "populatie": 1022,
+   "km": 16.2
+  },
+  {
+   "nume": "Blajeni",
+   "judet": "Hunedoara",
+   "lat": 46.2122,
+   "lon": 22.9058,
+   "populatie": 960,
+   "km": 16.5
+  },
+  {
+   "nume": "Micestii de Campie",
+   "judet": "Bistrița-Năsăud",
+   "lat": 46.8531,
+   "lon": 24.3175,
+   "populatie": 939,
+   "km": 13.4
+  },
+  {
+   "nume": "Bicaz",
+   "judet": "Maramureș",
+   "lat": 47.4617,
+   "lon": 23.0367,
+   "populatie": 916,
+   "km": 11.2
+  },
+  {
+   "nume": "Bujoreni",
+   "judet": "Teleorman",
+   "lat": 44.1383,
+   "lon": 25.6443,
+   "populatie": 859,
+   "km": 10.8
+  },
+  {
+   "nume": "Posaga",
+   "judet": "Alba",
+   "lat": 46.4392,
+   "lon": 23.4267,
+   "populatie": 848,
+   "km": 16.7
+  },
+  {
+   "nume": "Rasmiresti",
+   "judet": "Teleorman",
+   "lat": 43.9837,
+   "lon": 25.5574,
+   "populatie": 830,
+   "km": 14.0
+  },
+  {
+   "nume": "Balsa",
+   "judet": "Hunedoara",
+   "lat": 46.0419,
+   "lon": 23.0558,
+   "populatie": 797,
+   "km": 18.6
+  },
+  {
+   "nume": "Poienile Izei",
+   "judet": "Maramureș",
+   "lat": 47.6483,
+   "lon": 24.0969,
+   "populatie": 740,
+   "km": 13.4
+  },
+  {
+   "nume": "Vetca",
+   "judet": "Mureș",
+   "lat": 46.3472,
+   "lon": 24.8067,
+   "populatie": 737,
+   "km": 12.3
+  },
+  {
+   "nume": "Burjuc",
+   "judet": "Hunedoara",
+   "lat": 45.9697,
+   "lon": 22.4916,
+   "populatie": 737,
+   "km": 10.4
+  },
+  {
+   "nume": "Vorta",
+   "judet": "Hunedoara",
+   "lat": 46.0164,
+   "lon": 22.6747,
+   "populatie": 683,
+   "km": 11.0
+  },
+  {
+   "nume": "Botosesti-paia",
+   "judet": "Dolj",
+   "lat": 44.4115,
+   "lon": 23.2425,
+   "populatie": 648,
+   "km": 21.6
+  },
+  {
+   "nume": "Ceatalchioi",
+   "judet": "Tulcea",
+   "lat": 45.2577,
+   "lon": 28.8154,
+   "populatie": 646,
+   "km": 34.3
+  },
+  {
+   "nume": "C.a. Rosetti",
+   "judet": "Tulcea",
+   "lat": 45.2897,
+   "lon": 29.543,
+   "populatie": 634,
+   "km": 75.4
+  },
+  {
+   "nume": "Odaile",
+   "judet": "Buzău",
+   "lat": 45.3936,
+   "lon": 26.5453,
+   "populatie": 596,
+   "km": 12.6
+  },
+  {
+   "nume": "Ciudanovita",
+   "judet": "Caraș-Severin",
+   "lat": 45.1471,
+   "lon": 21.763,
+   "populatie": 546,
+   "km": 12.9
+  },
+  {
+   "nume": "Margaritesti",
+   "judet": "Buzău",
+   "lat": 45.4278,
+   "lon": 26.8333,
+   "populatie": 475,
+   "km": 22.6
+  },
+  {
+   "nume": "Gogosu",
+   "judet": "Dolj",
+   "lat": 44.4064,
+   "lon": 23.3565,
+   "populatie": 438,
+   "km": 18.8
+  },
+  {
+   "nume": "Sistarovat",
+   "judet": "Arad",
+   "lat": 45.9921,
+   "lon": 21.7416,
+   "populatie": 408,
+   "km": 11.3
+  },
+  {
+   "nume": "Bulzestii de Sus",
+   "judet": "Hunedoara",
+   "lat": 46.3008,
+   "lon": 22.7833,
+   "populatie": 319,
+   "km": 15.5
+  },
+  {
+   "nume": "Batrana",
+   "judet": "Hunedoara",
+   "lat": 45.7833,
+   "lon": 22.5833,
+   "populatie": 109,
+   "km": 10.4
+  }
+ ]
+}

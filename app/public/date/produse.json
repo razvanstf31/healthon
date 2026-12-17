@@ -1,0 +1,66 @@
+[
+ {
+  "id": "napolitane-crema",
+  "nume": "Napolitane cu cremă de cacao",
+  "marcaAscunsa": true,
+  "areDate": true,
+  "nivel": "ridicat",
+  "verdict": "Ultraprocesat",
+  "actiune": "Mai rar, nu zilnic, mai ales pentru copiii mici.",
+  "minusuri": [
+   "zahăr mult: 32,1 g la 100 g",
+   "grăsimi saturate: 8,7 g la 100 g",
+   "ulei de palmier printre primele ingrediente",
+   "2 aditivi (E322, E500)",
+   "Nutri-Score E în Open Food Facts"
+  ],
+  "plusuri": [],
+  "nova": 4,
+  "aditivi": 2,
+  "ingrediente": "wheat flour (34,5%), sugar, palm oil, starch (contains gluten), cocoa powder (2,7%) fat reduced (10-12 % cocoa butter), carob powder, emulsifier (lecithins), salt, raising agent (sodium carbonates), it may contain traces of milk, soya, peanuts and other nuts",
+  "nutrienti": {
+   "energieKcal": 466.0,
+   "grasimi": 21.1,
+   "grasimiSaturate": 8.7,
+   "zaharuri": 32.1,
+   "fibre": 2.3,
+   "proteine": 4.3,
+   "sare": 0.13,
+   "per": "100 g"
+  },
+  "alternative": [
+   {
+    "nume": "Biscuiți simpli, fără cremă",
+    "motiv": "mai puțin zahăr și fără ulei de palmier adăugat în cremă; verifică eticheta"
+   },
+   {
+    "nume": "Fructe proaspete sau uscate, fără zahăr adăugat",
+    "motiv": "fără aditivi și fără zahăr adăugat"
+   }
+  ],
+  "sursa": {
+   "nume": "Open Food Facts",
+   "url": "https://world.openfoodfacts.org/product/5941017010109"
+  }
+ },
+ {
+  "id": "produs-necunoscut",
+  "nume": "Produs negăsit în baza de date",
+  "marcaAscunsa": true,
+  "areDate": false,
+  "nivel": "necunoscut",
+  "verdict": "Necunoscut",
+  "actiune": "Nu avem date despre acest produs. Citește eticheta: lista de ingrediente și aditivii (E-urile).",
+  "minusuri": [],
+  "plusuri": [],
+  "nova": null,
+  "aditivi": null,
+  "ingrediente": null,
+  "nutrienti": null,
+  "alternative": [],
+  "sursa": {
+   "nume": "Open Food Facts",
+   "url": "https://world.openfoodfacts.org"
+  }
+ }
+]

@@ -13,6 +13,11 @@ OMETEO = {"nume": "Open-Meteo / CAMS, medie PM2.5 pe 2025 (valori modelate)", "u
 def nivel_apa(x): return "scazut" if x <= 25 else ("moderat" if x <= 50 else "ridicat")
 def nivel_aer(x): return "scazut" if x <= 5 else ("moderat" if x <= 25 else "ridicat")
 def ro(x, n=1): return f"{x:.{n}f}".replace(".", ",")
+JUD = {"Bucuresti": "București", "Botosani": "Botoșani", "Braila": "Brăila", "Brasov": "Brașov", "Buzau": "Buzău", "Calarasi": "Călărași", "Dambovita": "Dâmbovița",
+       "Galati": "Galați", "Iasi": "Iași", "Maramures": "Maramureș", "Mehedinti": "Mehedinți", "Mures": "Mureș", "Neamt": "Neamț", "Salaj": "Sălaj", "Timis": "Timiș",
+       "Valcea": "Vâlcea", "Constanta": "Constanța", "Bistrita-Nasaud": "Bistrița-Năsăud", "Caras-Severin": "Caraș-Severin", "Arges": "Argeș", "Bacau": "Bacău",
+       "Ialomita": "Ialomița", "Harghita": "Harghita", "Teleorman": "Teleorman"}
+def jud(x): return JUD.get(x, x)
 def titlu(s): return " ".join(w.capitalize() if w not in ("DE", "DIN", "LA", "SI") else w.lower() for w in s.split())
 
 # ---------- statii ----------
@@ -40,7 +45,7 @@ k = u.dropna(subset=["lat"]).copy()
 k["km"] = tree.query(rad(k[["lat", "lon"]].values))[0][:, 0] * 6371
 gol = k[~k.apa & (k.km > 10)].sort_values("pop", ascending=False)
 goluri = {"total": int(len(gol)), "populatie": int(gol["pop"].sum()), "nasteri": int(gol.nasteri.sum()),
-          "localitati": [{"nume": titlu(r.REF_AREA_2.split(" ", 1)[1]), "judet": r.REF_AREA, "lat": round(r.lat, 4), "lon": round(r.lon, 4),
+          "localitati": [{"nume": titlu(r.REF_AREA_2.split(" ", 1)[1]), "judet": jud(r.REF_AREA), "lat": round(r.lat, 4), "lon": round(r.lon, 4),
                           "populatie": int(r.pop), "km": round(r.km, 1)} for r in gol.itertuples()]}
 
 # ---------- aer ----------
@@ -79,7 +84,7 @@ def ordon(s): return sorted(s, key=lambda x: RANK[x["nivel"]])
 # București
 bm, bn, _ = orase["Bucuresti"]
 buc_apa = apa_necunoscut("Apa din rețeaua orașului nu are date pe adresă în setul nostru. Fântânile din București nu sunt monitorizate de stațiile ANAR din setul folosit.")
-buc = {"id": "bucuresti", "nume": "București", "judet": "București", "lat": 44.43, "lon": 26.10, "populatie": int(u[u.REF_AREA == "Bucuresti"]["pop"].sum()) if (u.REF_AREA == "Bucuresti").any() else None,
+buc = {"id": "bucuresti", "nume": "București", "judet": "București", "lat": 44.43, "lon": 26.10, "populatie": int(u[u.REF_AREA == "Municipiul Bucuresti"]["pop"].sum()),
        "straturi": ordon([aer_strat("București", bm, 0, "București"), buc_apa, RADON])}
 
 # sat-demo: Stoenesti (Olt), UAT 129095, in zona Stoenesti-Dăneasa
@@ -91,7 +96,7 @@ alta = d[d.ND_NatStatName.str.contains("STOENESTI-DANEASA") & (d.ND_NatStatCode 
 extra = f" O a doua stație din zonă are mediana de {ro(float(alta.mg.iloc[0]), 0)} mg/l." if len(alta) else ""
 sat_apa = {"tip": "apa", "titlu": "Apă din fântână", "nivel": nivel_apa(sta.mg), "certitudine": "estimat", "verdict": "Risc ridicat de nitrați",
            "actiune": "Nu o folosi pentru bebeluș până nu o testezi. Fierberea nu scoate nitrații.",
-           "deCe": f"Stația de monitorizare din zonă ({sta.ND_NatStatName.title()}, adâncime {ro(float(sta.ND_Depth))} m), la {ro(skm)} km, are mediana pe 2020–2023 de {ro(float(sta.mg), 0)} mg/l, peste limita legală de 50.{extra} Nu e o măsurătoare în fântânile din sat.",
+           "deCe": f"Stația de monitorizare din zonă ({sta.ND_NatStatName.title().replace("Stoenesti-Daneasa", "Stoenești–Dăneasa")}, adâncime {ro(float(sta.ND_Depth))} m), la {ro(skm)} km, are mediana pe 2020–2023 de {ro(float(sta.mg))} mg/l, peste limita legală de 50.{extra} Nu e o măsurătoare în fântânile din sat.",
            "valoare": {"numar": round(float(sta.mg), 1), "unitate": "mg/l", "reper": "limita legală: 50 mg/l"}, "sursa": ANAR}
 o, pm, okm = oras_aproape(sl, so)
 sat = {"id": "sat-demo", "nume": "Stoenești, zona Stoenești–Dăneasa", "judet": "Olt", "lat": round(sl, 4), "lon": round(so, 4), "populatie": int(rs["pop"]),
@@ -101,7 +106,7 @@ sat = {"id": "sat-demo", "nume": "Stoenești, zona Stoenești–Dăneasa", "jude
 gg = gol.copy(); gg["km_oras"] = [oras_aproape(a, b)[2] for a, b in zip(gg.lat, gg.lon)]
 gg = gg[(gg["pop"] >= 1000) & (gg["pop"] <= 3500)].sort_values("km_oras", ascending=False)
 LF = gg.iloc[0]; lfn = titlu(LF.REF_AREA_2.split(" ", 1)[1]); oo, _, okm2 = oras_aproape(LF.lat, LF.lon)
-lf = {"id": "loc-fara-date", "nume": lfn, "judet": LF.REF_AREA, "lat": round(float(LF.lat), 4), "lon": round(float(LF.lon), 4), "populatie": int(LF["pop"]),
+lf = {"id": "loc-fara-date", "nume": lfn, "judet": jud(LF.REF_AREA), "lat": round(float(LF.lat), 4), "lon": round(float(LF.lon), 4), "populatie": int(LF["pop"]),
       "straturi": [apa_necunoscut(f"INS nu raportează apă distribuită în {lfn}, iar cea mai apropiată stație ANAR cu date e la {ro(float(LF.km), 0)} km, peste limita de 10 km."),
                    aer_necunoscut(f"Nu avem date de aer pentru {lfn}; cel mai apropiat oraș din setul nostru ({oo}) e la {ro(okm2, 0)} km, prea departe ca să-l folosim."),
                    RADON]}

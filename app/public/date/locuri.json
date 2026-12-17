@@ -1,0 +1,170 @@
+[
+ {
+  "id": "bucuresti",
+  "nume": "București",
+  "judet": "București",
+  "lat": 44.43,
+  "lon": 26.1,
+  "populatie": 2108049,
+  "straturi": [
+   {
+    "tip": "aer",
+    "titlu": "Aer (PM2.5)",
+    "nivel": "moderat",
+    "certitudine": "modelat",
+    "verdict": "Aer: peste ghidul OMS",
+    "actiune": "În zilele cu aer încărcat, aerisește scurt și evită efortul în aer liber cu copiii mici.",
+    "deCe": "Media PM2.5 pe 2025 în București a fost 21,0 µg/m³ (valoare modelată), față de ghidul OMS de 5 și limita UE de 25.",
+    "valoare": {
+     "numar": 21.0,
+     "unitate": "µg/m³",
+     "reper": "ghid OMS: 5 µg/m³; limita UE: 25 µg/m³"
+    },
+    "sursa": {
+     "nume": "Open-Meteo / CAMS, medie PM2.5 pe 2025 (valori modelate)",
+     "url": "https://open-meteo.com/en/docs/air-quality-api"
+    }
+   },
+   {
+    "tip": "apa",
+    "titlu": "Apă din fântână",
+    "nivel": "necunoscut",
+    "certitudine": "fara_date",
+    "verdict": "Apă din fântână: necunoscut",
+    "actiune": "Nu avem date pentru acest loc. Nu înseamnă că apa e bună: testeaz-o înainte să o folosești pentru un bebeluș.",
+    "deCe": "Apa din rețeaua orașului nu are date pe adresă în setul nostru. Fântânile din București nu sunt monitorizate de stațiile ANAR din setul folosit.",
+    "valoare": null,
+    "sursa": {
+     "nume": "ANAR, 2020–2023",
+     "url": "https://data.gov.ro/dataset/raportare-directiva-91-676-eec"
+    }
+   },
+   {
+    "tip": "radon",
+    "titlu": "Radon în locuință",
+    "nivel": "necunoscut",
+    "certitudine": "fara_date",
+    "verdict": "Radon: necunoscut",
+    "actiune": "Fără o măsurătoare nu putem spune nimic. Un test de radon în casă costă puțin și se face cu un dozimetru lăsat câteva luni.",
+    "deCe": "Nu avem date de radon pe localități în setul de date folosit.",
+    "valoare": null,
+    "sursa": {
+     "nume": "Nu există o sursă de date de radon în setul actual",
+     "url": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "sat-demo",
+  "nume": "Stoenești, zona Stoenești–Dăneasa",
+  "judet": "Olt",
+  "lat": 44.0982,
+  "lon": 24.4839,
+  "populatie": 2064,
+  "straturi": [
+   {
+    "tip": "apa",
+    "titlu": "Apă din fântână",
+    "nivel": "ridicat",
+    "certitudine": "estimat",
+    "verdict": "Risc ridicat de nitrați",
+    "actiune": "Nu o folosi pentru bebeluș până nu o testezi. Fierberea nu scoate nitrații.",
+    "deCe": "Stația de monitorizare din zonă (Stoenești–Dăneasa F5, adâncime 6,5 m), la 2,5 km, are mediana pe 2020–2023 de 125,5 mg/l, peste limita legală de 50. O a doua stație din zonă are mediana de 161 mg/l. Nu e o măsurătoare în fântânile din sat.",
+    "valoare": {
+     "numar": 125.5,
+     "unitate": "mg/l",
+     "reper": "limita legală: 50 mg/l"
+    },
+    "sursa": {
+     "nume": "ANAR, 2020–2023",
+     "url": "https://data.gov.ro/dataset/raportare-directiva-91-676-eec"
+    }
+   },
+   {
+    "tip": "aer",
+    "titlu": "Aer (PM2.5)",
+    "nivel": "moderat",
+    "certitudine": "estimat",
+    "verdict": "Aer: peste ghidul OMS",
+    "actiune": "În zilele cu aer încărcat, aerisește scurt și evită efortul în aer liber cu copiii mici.",
+    "deCe": "Nu avem date pentru Stoenești. Cel mai apropiat oraș cu date este Slatina, la 34 km: media PM2.5 pe 2025 a fost acolo 16,3 µg/m³ (valoare modelată, nu măsurată în Stoenești).",
+    "valoare": {
+     "numar": 16.3,
+     "unitate": "µg/m³",
+     "reper": "ghid OMS: 5 µg/m³; limita UE: 25 µg/m³"
+    },
+    "sursa": {
+     "nume": "Open-Meteo / CAMS, medie PM2.5 pe 2025 (valori modelate)",
+     "url": "https://open-meteo.com/en/docs/air-quality-api"
+    }
+   },
+   {
+    "tip": "radon",
+    "titlu": "Radon în locuință",
+    "nivel": "necunoscut",
+    "certitudine": "fara_date",
+    "verdict": "Radon: necunoscut",
+    "actiune": "Fără o măsurătoare nu putem spune nimic. Un test de radon în casă costă puțin și se face cu un dozimetru lăsat câteva luni.",
+    "deCe": "Nu avem date de radon pe localități în setul de date folosit.",
+    "valoare": null,
+    "sursa": {
+     "nume": "Nu există o sursă de date de radon în setul actual",
+     "url": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "loc-fara-date",
+  "nume": "Izvoarele Sucevei",
+  "judet": "Suceava",
+  "lat": 47.7505,
+  "lon": 25.1635,
+  "populatie": 2040,
+  "straturi": [
+   {
+    "tip": "apa",
+    "titlu": "Apă din fântână",
+    "nivel": "necunoscut",
+    "certitudine": "fara_date",
+    "verdict": "Apă din fântână: necunoscut",
+    "actiune": "Nu avem date pentru acest loc. Nu înseamnă că apa e bună: testeaz-o înainte să o folosești pentru un bebeluș.",
+    "deCe": "INS nu raportează apă distribuită în Izvoarele Sucevei, iar cea mai apropiată stație ANAR cu date e la 20 km, peste limita de 10 km.",
+    "valoare": null,
+    "sursa": {
+     "nume": "ANAR, 2020–2023",
+     "url": "https://data.gov.ro/dataset/raportare-directiva-91-676-eec"
+    }
+   },
+   {
+    "tip": "aer",
+    "titlu": "Aer (PM2.5)",
+    "nivel": "necunoscut",
+    "certitudine": "fara_date",
+    "verdict": "Aer: necunoscut",
+    "actiune": "Nu avem date de aer pentru acest loc.",
+    "deCe": "Nu avem date de aer pentru Izvoarele Sucevei; cel mai apropiat oraș din setul nostru (Suceava) e la 85 km, prea departe ca să-l folosim.",
+    "valoare": null,
+    "sursa": {
+     "nume": "Open-Meteo / CAMS, medie PM2.5 pe 2025 (valori modelate)",
+     "url": "https://open-meteo.com/en/docs/air-quality-api"
+    }
+   },
+   {
+    "tip": "radon",
+    "titlu": "Radon în locuință",
+    "nivel": "necunoscut",
+    "certitudine": "fara_date",
+    "verdict": "Radon: necunoscut",
+    "actiune": "Fără o măsurătoare nu putem spune nimic. Un test de radon în casă costă puțin și se face cu un dozimetru lăsat câteva luni.",
+    "deCe": "Nu avem date de radon pe localități în setul de date folosit.",
+    "valoare": null,
+    "sursa": {
+     "nume": "Nu există o sursă de date de radon în setul actual",
+     "url": null
+    }
+   }
+  ]
+ }
+]
