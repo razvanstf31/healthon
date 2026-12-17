@@ -2,6 +2,8 @@
 
 import { ArrowLeftIcon, CaretRightIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { ExportMedic } from "@/components/familie/ExportMedic";
+import { RaportareAutomata } from "@/components/familie/RaportareAutomata";
 import { PlacePicker } from "@/components/loc/place-picker";
 import { FamilyDrawing, WaterDrawing } from "@/components/onboarding/drawings";
 import { FamilyList, MemberProfile, Tick } from "@/components/onboarding/family-steps";
@@ -200,6 +202,9 @@ export function FamilieScreen() {
           </ul>
         </section>
       ) : null}
+
+      {hasHouse ? <ExportMedic family={f} /> : null}
+      {hasHouse ? <RaportareAutomata /> : null}
     </div>
   );
 }
