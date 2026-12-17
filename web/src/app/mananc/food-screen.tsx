@@ -6,9 +6,9 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { BarcodeScanner } from "@/components/scan/barcode-scanner";
 import { formatDay, ProductView } from "@/components/scan/product-view";
 import { LevelShape } from "@/components/ui/level";
-import { Mascot } from "@/components/ui/mascot";
+import { Mascot, MascotPeek } from "@/components/ui/mascot";
 import { Sheet } from "@/components/ui/sheet";
-import { BTN_PRIMARY, BTN_SECONDARY, VerdictSkeleton } from "@/components/ui/verdict-card";
+import { BTN_PRIMARY, VerdictSkeleton } from "@/components/ui/verdict-card";
 import { toLookupCode } from "@/lib/food/gtin";
 import { clearHistory, readHistory, saveScan, type HistoryEntry } from "@/lib/food/history";
 import type { ProductResult } from "@/lib/food/types";
@@ -57,18 +57,22 @@ export function FoodScreen({ autoScan }: { autoScan: boolean }) {
       setHistory(saveScan({ code: result.code, name: result.name, level: result.status === "found" ? result.verdict.level : "necunoscut", date: new Date().toISOString() }));
   }
 
+  // Rânduri de listă grupată, ca istoricul: nu butoane-pastilă (Figma › Rând).
   const examples = (
     <section aria-labelledby="exemple">
-      <h2 id="exemple" className="text-base font-semibold text-fg-muted">
+      <h2 id="exemple" className="pb-2 text-base font-semibold text-fg-muted">
         Încearcă un exemplu
       </h2>
-      <div className="mt-2 flex flex-wrap gap-2">
+      <ul className="divide-y divide-line rounded-card bg-raised">
         {EXAMPLES.map((example) => (
-          <button key={example.code} type="button" onClick={() => lookup(example.code)} className={BTN_SECONDARY}>
-            {example.label}
-          </button>
+          <li key={example.code}>
+            <button type="button" onClick={() => lookup(example.code)} className="flex min-h-[56px] w-full items-center gap-3 px-4 py-2 text-left font-medium active:bg-line">
+              <span className="flex-1">{example.label}</span>
+              <CaretRightIcon size={18} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
+            </button>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 
@@ -178,22 +182,27 @@ function ManualEntry({ onCode }: { onCode: (code: string) => void }) {
 
   return (
     <form onSubmit={submit} noValidate>
-      <label htmlFor="cod-produs" className="block font-semibold">
-        Cifrele de sub codul de bare
-      </label>
-      <input
-        id="cod-produs"
-        value={value}
-        onChange={(event) => setValue(event.target.value)}
-        inputMode="numeric"
-        autoComplete="off"
-        enterKeyHint="search"
-        maxLength={20}
-        placeholder="8 sau 13 cifre"
-        aria-invalid={error ? true : undefined}
-        aria-describedby={error ? "cod-eroare" : undefined}
-        className="mt-2 min-h-touch w-full rounded-control bg-raised px-4 text-lg tabular-nums text-fg placeholder:text-fg-muted"
-      />
+      {/* Bufnița se uită peste card; replica ei e primul rând. Marginea de sus îi face loc în zona care derulează. */}
+      <div className="relative mt-12 rounded-card bg-raised p-4">
+        <MascotPeek />
+        <p id="cod-sfat" className="font-semibold">
+          Codul are 8 sau 13 cifre, sub liniile negre.
+        </p>
+        <input
+          id="cod-produs"
+          value={value}
+          onChange={(event) => setValue(event.target.value)}
+          inputMode="numeric"
+          autoComplete="off"
+          enterKeyHint="search"
+          maxLength={20}
+          placeholder="Cifrele de sub codul de bare"
+          aria-label="Codul de bare"
+          aria-invalid={error ? true : undefined}
+          aria-describedby={error ? "cod-sfat cod-eroare" : "cod-sfat"}
+          className="mt-3 min-h-touch w-full rounded-control bg-panel px-4 text-lg tabular-nums text-fg placeholder:text-fg-muted"
+        />
+      </div>
       {error ? (
         <p id="cod-eroare" className="mt-2 text-danger">
           {error}

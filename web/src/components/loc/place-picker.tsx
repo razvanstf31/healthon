@@ -1,11 +1,17 @@
 "use client";
 
-import { CheckIcon, CrosshairIcon, MapPinIcon } from "@phosphor-icons/react";
+import { CaretRightIcon, CheckIcon } from "@phosphor-icons/react";
 import { useState } from "react";
 import { gpsPlace } from "@/lib/places";
 import type { Place } from "@/lib/types";
 
-const ROW = "flex min-h-touch w-full items-center gap-3 rounded-control px-3 py-2 text-left text-lg font-medium active:bg-raised";
+const ROW = "flex min-h-[56px] w-full items-center gap-3 py-2 text-left text-[17px] active:bg-raised";
+
+/** „Stoenești, Olt” → „Stoenești” și „Olt” la dreapta (Figma 0b1); „București” rămâne un singur cuvânt. */
+function split(place: Place): [string, string] {
+  const tail = `, ${place.county}`;
+  return place.county && place.name.endsWith(tail) ? [place.name.slice(0, -tail.length), place.county] : [place.name, ""];
+}
 
 /** „Unde locuiești?”: locurile demonstrației și GPS-ul, cerut doar la atingere (§5). */
 export function PlacePicker({ places, current, onPick }: { places: Place[]; current?: Place; onPick: (place: Place) => void }) {
@@ -30,24 +36,31 @@ export function PlacePicker({ places, current, onPick }: { places: Place[]; curr
     );
   }
 
-  const check = (id: string) => (current?.id === id ? <CheckIcon size={22} weight="bold" aria-hidden className="shrink-0 text-primary" /> : null);
+  const end = (id: string) =>
+    current?.id === id ? (
+      <CheckIcon size={20} weight="bold" aria-hidden className="shrink-0 text-primary" />
+    ) : (
+      <CaretRightIcon size={16} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
+    );
   return (
     <div>
-      <ul>
-        {places.map((place) => (
-          <li key={place.id}>
-            <button type="button" className={ROW} onClick={() => onPick(place)} aria-current={current?.id === place.id ? "true" : undefined}>
-              <MapPinIcon size={24} aria-hidden className="shrink-0 text-primary" />
-              <span className="flex-1">{place.name}</span>
-              {check(place.id)}
-            </button>
-          </li>
-        ))}
+      <ul className="divide-y divide-line">
+        {places.map((place) => {
+          const [name, county] = split(place);
+          return (
+            <li key={place.id}>
+              <button type="button" className={ROW} onClick={() => onPick(place)} aria-current={current?.id === place.id ? "true" : undefined}>
+                <span className="flex-1">{name}</span>
+                {county ? <span className="text-fg-muted">{county}</span> : null}
+                {end(place.id)}
+              </button>
+            </li>
+          );
+        })}
         <li>
           <button type="button" className={ROW} onClick={locate} disabled={locating} aria-current={current?.id === "gps" ? "true" : undefined}>
-            <CrosshairIcon size={24} aria-hidden className="shrink-0 text-primary" />
             <span className="flex-1">{locating ? "Caut unde ești…" : "Unde sunt acum"}</span>
-            {check("gps")}
+            {end("gps")}
           </button>
         </li>
       </ul>

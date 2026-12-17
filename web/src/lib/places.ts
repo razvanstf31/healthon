@@ -10,7 +10,17 @@ export type TeamPlace = {
   lat: number;
   lon: number;
   verdict: { strat: string; nivel: string; titlu: string; actiune: string; detaliu: string; buton: string };
-  straturi: { strat: string; eticheta: string; nivel: string; certitudine: string; explicatie: string; perioada: string | null; sursa: string | null }[];
+  straturi: {
+    strat: string;
+    eticheta: string;
+    nivel: string;
+    certitudine: string;
+    explicatie: string;
+    valoare?: number | null;
+    unitate?: string | null;
+    perioada: string | null;
+    sursa: string | null;
+  }[];
   de_ce: string;
 };
 
@@ -74,6 +84,12 @@ export function stationLine(t?: TeamPlace): string {
   const water = t?.straturi.find((s) => s.strat === "apa");
   const km = water?.sursa ? /(\d+(?:,\d+)?) km/.exec(water.explicatie)?.[1] : undefined;
   return km ? `Am date de la o stație la ${km} km.` : "Aici nu avem încă o stație aproape.";
+}
+
+/** „Valoarea” din foaia „De ce?”: numărul și unitatea echipei, cu virgulă zecimală. Fără valoare, nimic. */
+export function layerValue(t: TeamPlace | undefined, layer: string): string | null {
+  const s = t?.straturi.find((x) => x.strat === layer);
+  return s?.valoare == null || !s.unitate ? null : `${String(s.valoare).replace(".", ",")} ${s.unitate}`;
 }
 
 /** „Unde sunt acum”: coordonatele vin rotunjite la ~1 km, ca să nu păstrăm casa omului (ML.md §10). */

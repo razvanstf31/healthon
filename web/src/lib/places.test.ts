@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { gpsFisa, stationLine, teamFisa, type TeamPlace } from "./places.ts";
+import { gpsFisa, layerValue, stationLine, teamFisa, type TeamPlace } from "./places.ts";
 
 // Sursa unică a datelor demo (copiată în public/data la pornire).
 const TEAM: TeamPlace[] = JSON.parse(readFileSync(new URL("../../../demo/date.json", import.meta.url), "utf8")).locuri;
@@ -50,4 +50,11 @@ test("replica bufniței: distanța vine din datele echipei, altfel fără număr
   assert.equal(stationLine(byId("nereju")), "Aici nu avem încă o stație aproape."); // stația e la 34 km, fără sursă
   assert.equal(stationLine(byId("bucuresti")), "Aici nu avem încă o stație aproape.");
   assert.equal(stationLine(undefined), "Aici nu avem încă o stație aproape.");
+});
+
+test("valoarea din „De ce?” vine din fișier, cu virgulă, și lipsește când nu există", () => {
+  const stoenesti = TEAM.find((t) => t.id === "stoenesti");
+  assert.equal(layerValue(stoenesti, "apa"), "125,5 mg/l nitrați");
+  assert.equal(layerValue(stoenesti, "radon"), null);
+  assert.equal(layerValue(undefined, "apa"), null);
 });

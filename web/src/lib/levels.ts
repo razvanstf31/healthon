@@ -1,11 +1,11 @@
 import type { Level } from "./types.ts";
 
 /** Clasele sunt scrise întregi ca să le vadă tailwind. */
-export const LEVELS: Record<Level, { word: string; text: string; soft: string; border: string }> = {
-  ridicat: { word: "ridicat", text: "text-danger", soft: "bg-danger/10", border: "border-danger"},
-  moderat: { word: "moderat", text: "text-warn", soft: "bg-warn/10", border: "border-warn"},
-  scazut: { word: "scăzut", text: "text-ok", soft: "bg-ok/10", border: "border-ok"},
-  necunoscut: { word: "necunoscut", text: "text-unknown", soft: "bg-unknown/10", border: "border-unknown"},
+export const LEVELS: Record<Level, { word: string; text: string }> = {
+  ridicat: { word: "ridicat", text: "text-danger" },
+  moderat: { word: "moderat", text: "text-warn" },
+  scazut: { word: "scăzut", text: "text-ok" },
+  necunoscut: { word: "necunoscut", text: "text-unknown" },
 };
 
 // „Necunoscut” stă deasupra lui „scăzut”: ce nu știm nu e sigur.

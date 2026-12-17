@@ -17,6 +17,7 @@ export type FlowResult = { place: Place | null; household: Household; people: Pe
 const STEPS = ["Loc", "Fântână", "Cine e acasă", "Fișa ta"];
 const TITLES = ["", "Unde locuiești?", "Ai fântână?", "Cine e acasă?", "Fișa ta"];
 const ROMANIA: [number, number] = [24.97, 45.94];
+const COUNTRY_ZOOM = 4.5; // the whole country in the 200 px band (MapLibre tiles are 512 px)
 const TEXT_BTN = "inline-flex min-h-touch items-center px-1 text-[17px] font-semibold text-primary";
 const PEOPLE: { id: Person; label: string; Icon: typeof BabyIcon }[] = [
   { id: "bebelus", label: "Un bebeluș", Icon: BabyIcon },
@@ -57,26 +58,52 @@ export function Onboarding({
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(timer.current), []);
 
+  // Gestul „înapoi” al telefonului duce la pasul anterior: fiecare pas înainte lasă o intrare în istoric (fără alt URL).
+  const pushed = useRef(0);
+  useEffect(() => {
+    const back = () => {
+      if (pushed.current === 0) return;
+      pushed.current -= 1;
+      clearTimeout(timer.current);
+      setReply(null);
+      setStep((s) => Math.max(0, s - 1));
+    };
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, []);
+
   const household: Household = { fantana, vulnerabil: people.length > 0 ? true : nobody ? false : null };
   const result: FlowResult = { place, household, people };
 
   function go(next: number) {
     clearTimeout(timer.current);
     setReply(null);
+    if (next > step && next < 4) {
+      window.history.pushState(null, "");
+      pushed.current += 1;
+    }
     setStep(next);
   }
 
-  /** Reacția la un răspuns: saltul, replica, apoi pasul următor după o clipă (imediat cu mișcare redusă). */
-  function answered(text: string, pose: "multumit" | "nu-stiu", next: number) {
+  /** La ieșire, intrările pașilor se scot din istoric, ca „înapoi” de pe fișă să nu calce pe loc. */
+  function close(r: FlowResult) {
+    const n = pushed.current;
+    pushed.current = 0;
+    if (n) window.history.go(-n);
+    onClose(r);
+  }
+
+  /** Reacția la un răspuns: saltul, replica, apoi pasul următor după o clipă (`wait`; imediat cu mișcare redusă). */
+  function answered(text: string, pose: "multumit" | "nu-stiu", next: number, wait = 700) {
     setReply({ text, pose });
     setHop((n) => n + 1);
     clearTimeout(timer.current);
-    timer.current = setTimeout(() => go(next), reducedMotion() ? 0 : 700);
+    timer.current = setTimeout(() => go(next), reducedMotion() ? 0 : wait);
   }
 
   function finish() {
     go(4);
-    timer.current = setTimeout(() => onClose(result), reducedMotion() ? 0 : 600);
+    timer.current = setTimeout(() => close(result), reducedMotion() ? 0 : 600);
   }
 
   function toggle(id: Person) {
@@ -107,7 +134,7 @@ export function Onboarding({
     <Layer>
       <div className="flex min-h-touch justify-end">
         {step < 4 ? (
-          <button type="button" className={TEXT_BTN} onClick={() => onClose(result)}>
+          <button type="button" className={TEXT_BTN} onClick={() => close(result)}>
             Sari peste
           </button>
         ) : null}
@@ -160,8 +187,9 @@ export function Onboarding({
 
       {step === 1 ? (
         <>
-          <div className="-mx-4 mt-4 h-[200px] bg-raised">
-            <ExpoMap key={place ? String(place.center) : "ro"} variant="embedded" center={place?.center ?? ROMANIA} zoom={place ? 11 : 5.3} className="h-[200px]" />
+          <div className="-mx-4 mt-4 h-[200px] bg-raised [&_.expo-credit]:bottom-7">
+            {/* Aceeași hartă zboară de la țară la loc (900 ms), apoi apare acul. */}
+            <ExpoMap variant="plain" center={place?.center ?? ROMANIA} zoom={place ? 11 : COUNTRY_ZOOM} pin={place !== null} className="h-[200px]" />
           </div>
           <div className="relative z-10 -mx-4 -mt-5 flex-1 rounded-t-panel bg-panel px-4 pb-6 pt-3">
             <PlacePicker
@@ -170,7 +198,8 @@ export function Onboarding({
               onPick={(p) => {
                 setPlace(p);
                 const line = lineFor(p);
-                answered(line, line.startsWith("Aici nu") ? "nu-stiu" : "multumit", 2);
+                // Mai lung decât la ceilalți pași: zborul hărții (900 ms) plus timp de citit replica.
+                answered(line, line.startsWith("Aici nu") ? "nu-stiu" : "multumit", 2, 1800);
               }}
             />
           </div>

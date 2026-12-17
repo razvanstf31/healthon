@@ -29,8 +29,15 @@ export type ExpoMapProps = {
   zoom: number;
   /** Stratul activ la deschidere. Unul singur activ o dată (docs/INTERFATA.md §2). */
   initialLayer?: MapLayerId;
-  /** "hero": sus pe ecranul principal, lipită de margini; pagina pune pastila locului în colțul de sus-stânga. "embedded": în foaia „De ce?”. */
-  variant?: "hero" | "embedded";
+  /**
+   * "hero": sus pe ecranul principal, lipită de margini; pagina pune pastila locului în colțul de sus-stânga.
+   * "embedded": cu comenzi, straturi și legendă. "plain": doar fundalul și acul, fără atingere (prima deschidere, foaia „De ce?”).
+   */
+  variant?: "hero" | "embedded" | "plain";
+  /** Acul locului. În "plain" apare abia după zbor (Figma › Mișcare). */
+  pin?: boolean;
+  /** Stratul „Industrie” apare doar când există public/data/industrie.geojson (îl verifică pagina, pe server). */
+  industry?: boolean;
   className?: string;
 };
 
@@ -136,8 +143,10 @@ function levelImage(level: Level): ImageData {
 const PANEL_BUTTON =
   "grid h-touch w-touch place-items-center text-fg focus-visible:outline-offset-[-3px] active:bg-fg/5 disabled:opacity-40";
 
-export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = "embedded", className }: ExpoMapProps) {
+export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = "embedded", pin = true, industry = false, className }: ExpoMapProps) {
   const hero = variant === "hero";
+  const plain = variant === "plain";
+  const layers = industry ? LAYERS : LAYERS.filter((layer) => layer.id !== "industrie");
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const placeMarker = useRef<Marker | null>(null);
@@ -168,8 +177,10 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
           center,
           zoom,
           maxZoom: 18,
+          interactive: !plain,
           // Compact credits: open on arrival (as the OpenStreetMap licence asks), folded to an (i) after the first drag.
-          attributionControl: { compact: true },
+          // "plain" can't be tapped, so the folding control would stay open over the page: it draws its own short credit.
+          attributionControl: plain ? false : { compact: true },
           // On the home screen one finger scrolls the page, two move the map.
           cooperativeGestures: hero,
           dragRotate: false,
@@ -191,6 +202,15 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
           if (!m.hasImage(id)) m.addImage(id, { width: 1, height: 1, data: new Uint8Array(4) });
         });
         placeMarker.current = new maplibre.Marker({ color: token("primary") }).setLngLat(center).addTo(m);
+        if (plain) {
+          placeMarker.current.getElement().style.visibility = "hidden";
+          // No data layers here: the style is enough to fly, no need to wait for every tile ("load").
+          m.once("style.load", () => {
+            mapRef.current = m;
+            setReady(true);
+          });
+          return;
+        }
         m.on("load", () => {
           for (const level of ORDER) m.addImage(`nivel-${level}`, levelImage(level), { pixelRatio: 2 });
           const grouped = ["has", "point_count"] as ["has", string];
@@ -281,12 +301,20 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
     const map = mapRef.current;
     if (!ready || !map) return;
     // MapLibre turns flyTo into an instant jump under prefers-reduced-motion (maplibre-gl › Map.flyTo).
-    map.flyTo({ center: [lng, lat], zoom });
-    placeMarker.current?.setLngLat([lng, lat]);
-  }, [ready, lng, lat, zoom]);
+    map.flyTo({ center: [lng, lat], zoom, duration: 900 });
+    const marker = placeMarker.current;
+    marker?.setLngLat([lng, lat]);
+    if (!plain || !marker) return;
+    // "plain": the pin lands once the flight is over; a jump (reduced motion, same place) ends before `once` would hear it.
+    const show = () => (marker.getElement().style.visibility = pin ? "visible" : "hidden");
+    marker.getElement().style.visibility = "hidden";
+    if (!map.isMoving()) return void show();
+    map.once("moveend", show);
+    return () => void map.off("moveend", show);
+  }, [ready, lng, lat, zoom, plain, pin]);
 
   useEffect(() => {
-    if (requested.current.has(active)) return;
+    if (plain || requested.current.has(active)) return;
     requested.current.add(active);
     const id = active;
     LAYERS.find((layer) => layer.id === id)!
@@ -302,7 +330,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
 
   useEffect(() => {
     const map = mapRef.current;
-    if (!ready || !map) return;
+    if (!ready || !map || plain) return;
     for (const { id } of LAYERS) {
       for (const layer of mapLayers(id)) map.setLayoutProperty(layer, "visibility", id === active ? "visible" : "none");
       const points = data[id];
@@ -385,26 +413,46 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
     </button>
   );
 
+  const loadingNote = ready ? null : (
+    <p className="absolute inset-0 grid place-items-center px-6 text-center text-fg-muted">
+      {failed ? "Harta nu se poate încărca acum. Verifică internetul." : "Harta se încarcă…"}
+    </p>
+  );
+
+  if (plain) {
+    return (
+      <div className={`relative isolate overflow-hidden bg-raised ${className ?? "h-48"}`}>
+        <div ref={container} className="h-full w-full" />
+        {loadingNote}
+        {/* The parent moves it with [&_.expo-credit]:… when something covers the bottom edge. */}
+        <a
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noreferrer"
+          className="expo-credit absolute bottom-1.5 right-2 z-10 rounded-[6px] bg-panel/75 px-1.5 text-xs text-fg-muted"
+        >
+          © OpenMapTiles © OpenStreetMap
+        </a>
+      </div>
+    );
+  }
+
   return (
     <div
       className={`relative isolate overflow-hidden bg-raised ${
         // The page's verdict card covers the bottom 40 px of the hero: the map credits go up, above it.
-        hero ? "[&_.maplibregl-ctrl-bottom-right]:bottom-10" : "rounded-card"
+        hero ? "[&_.maplibregl-ctrl-bottom-right]:bottom-10" : ""
       } ${className ?? (hero ? "h-[300px]" : "h-80")}`}
     >
       {/* Not `absolute inset-0`: maplibre-gl.css sets this element to position: relative, and it would collapse to 0 px. */}
       <div ref={container} className="h-full w-full" />
-      {!ready ? (
-        <p className="absolute inset-0 grid place-items-center px-6 text-center text-fg-muted">
-          {failed ? "Harta nu se poate încărca acum. Verifică internetul." : "Harta se încarcă…"}
-        </p>
-      ) : null}
+      {loadingNote}
 
       {/* Sus-dreapta: sus-stânga e a pastilei locului în „hero”. Acolo, ciupitul ține loc de +/−. */}
       {hero ? (
-        <div className="glass absolute right-3 top-3 z-10 overflow-hidden rounded-full">{locateButton}</div>
+        <div className="glass absolute right-3 top-3 z-10 overflow-hidden rounded-control">{locateButton}</div>
       ) : (
-        <div className="glass absolute right-3 top-3 z-10 flex flex-col divide-y divide-fg/10 overflow-hidden rounded-full">
+        <div className="glass absolute right-3 top-3 z-10 flex flex-col divide-y divide-fg/10 overflow-hidden rounded-control">
           <button type="button" aria-label="Mărește harta" className={PANEL_BUTTON} disabled={!ready} onClick={() => mapRef.current?.zoomIn()}>
             <Plus size={22} />
           </button>
@@ -421,7 +469,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         aria-label="Ce arată harta"
         className={`glass absolute left-3 z-10 flex rounded-full p-1 ${hero ? "bottom-[78px]" : "top-3"}`}
       >
-        {LAYERS.map(({ id, label }) => (
+        {layers.map(({ id, label }) => (
           <button
             key={id}
             type="button"
@@ -473,7 +521,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         </div>
       ) : hero ? null : (
         // One row, never wrapped; only in the sheet (on the home screen the verdict card says the level in words).
-        <p className="glass absolute bottom-[58px] left-3 z-10 flex items-center gap-2.5 whitespace-nowrap rounded-full px-3 py-1.5 text-sm">
+        <p className="glass absolute bottom-[58px] left-3 z-10 flex items-center gap-2.5 whitespace-nowrap rounded-[12px] px-3 py-1.5 text-sm">
           {points === undefined ? (
             "Se încarcă datele…"
           ) : (

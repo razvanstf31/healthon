@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+<g id="corp"><path d="M100 160H300C304 190 306 212 306 230H94C94 212 96 190 100 160Z" fill="#0A66C8"/></g>
+<g id="cap" transform="translate(0 -22)">
+<path d="M116 78C140 98 166 108 200 108C236 108 262 96 290 70C300 100 306 130 306 166C306 216 262 248 200 248C138 248 94 216 94 166C94 128 102 100 116 78Z" fill="#0A66C8"/>
+<g id="ochi"><circle cx="158" cy="170" r="43" fill="#FFFFFF"/><circle cx="162" cy="172" r="19" fill="#0A2540"/><circle cx="168.8" cy="165.2" r="5.7" fill="#FFFFFF"/><circle cx="242" cy="170" r="43" fill="#FFFFFF"/><circle cx="238" cy="172" r="19" fill="#0A2540"/><circle cx="244.8" cy="165.2" r="5.7" fill="#FFFFFF"/><g id="pleoape" fill="#0A66C8"></g></g>
+<g id="sprancene" fill="none" stroke="#0A2540" stroke-width="6" stroke-linecap="round"><path d="M128 110Q150 101 172 110"/><path d="M228 106Q250 97 272 106"/></g>
+<path id="cioc" d="M188 204Q200 199 212 204Q208 222 200 230Q192 222 188 204Z" fill="#F08A4B"/>
+</g>
+<g id="aripa-dreapta"><path d="M66 230C64 214 74 204 86 206C90 198 102 197 107 204C114 200 126 204 128 214C130 220 130 226 129 230Z" fill="#0A2540"/></g>
+<g id="aripa-stanga"><path d="M334 230C336 214 326 204 314 206C310 198 298 197 293 204C286 200 274 204 272 214C270 220 270 226 271 230Z" fill="#0A2540"/></g>
+</svg>

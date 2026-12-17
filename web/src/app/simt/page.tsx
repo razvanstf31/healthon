@@ -50,7 +50,7 @@ export default function CumMaSimt() {
     return (
       <div className="pt-8">
         <h1 className={`${TITLE} text-danger`}>Sună acum la 112</h1>
-        <p className="mt-2 text-xl leading-snug">Spune ce simți și unde ești.</p>
+        <p className="mt-2 text-xl font-semibold leading-snug">Spune ce simți și unde ești.</p>
         {/* Singurul buton roșu din aplicație: aici culoarea de pericol e chiar acțiunea. */}
         <a href="tel:112" className="mt-6 inline-flex min-h-[60px] w-full items-center justify-center gap-2 rounded-full bg-danger px-6 text-xl font-semibold text-primary-fg">
           <PhoneIcon size={24} weight="fill" aria-hidden />
@@ -67,8 +67,8 @@ export default function CumMaSimt() {
     return (
       <div className="verdict-in pt-8" aria-live="polite">
         <Mascot pose="multumit" size={112} />
-        <h1 className={`${TITLE} mt-4`}>Mulțumim</h1>
-        <p className="mt-2 text-xl leading-snug">
+        <h1 className={`${TITLE} mt-4`}>Mulțumim.</h1>
+        <p className="mt-2 text-xl font-semibold leading-snug">
           {saved ? "Raportul a rămas pe telefonul tău. În versiunea demo nu e trimis nimănui." : "Raportul nu a putut fi păstrat pe acest telefon."}
         </p>
         <p className="mt-3 text-fg-muted">Dacă te simți mai rău, sună medicul de familie.</p>

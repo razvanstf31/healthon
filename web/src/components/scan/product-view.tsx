@@ -1,11 +1,14 @@
 "use client";
 
-import { ArrowClockwiseIcon, BarcodeIcon, CaretRightIcon, WarningIcon } from "@phosphor-icons/react";
-import { useEffect, useRef, type ReactNode } from "react";
-import { BTN_PRIMARY, BTN_SECONDARY, VerdictCard } from "@/components/ui/verdict-card";
+import { ArrowClockwiseIcon, ArrowLeftIcon, CaretRightIcon, WarningIcon } from "@phosphor-icons/react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { LevelShape } from "@/components/ui/level";
+import { Mascot } from "@/components/ui/mascot";
+import { Sheet } from "@/components/ui/sheet";
+import { SourcesList } from "@/components/ui/sources-list";
+import { BTN_PRIMARY, VerdictCard } from "@/components/ui/verdict-card";
 import { NO_DATA } from "@/lib/food/demo";
 import type { BetterOption, ProductResult, ProductSummary } from "@/lib/food/types";
-import { Mascot } from "@/components/ui/mascot";
 import { LabelPhoto } from "./label-photo";
 
 const NOVA_WORDS = { 1: "neprocesat sau puțin procesat", 2: "ingredient de bucătărie", 3: "procesat", 4: "ultraprocesat" } as const;
@@ -17,7 +20,7 @@ export function formatDay(isoDate: string, month: "long" | "short" = "long"): st
   return date.toLocaleDateString("ro-RO", { day: "numeric", month, year: month === "long" ? "numeric" : undefined });
 }
 
-/** Ecranul după scanare: verdict, „Nu avem date” sau eroare. Un singur buton principal pe ecran. */
+/** Ecranul după scanare (Figma 6 și 7): verdict, „Nu avem date” sau eroare. Întoarcerea la cameră e linkul de sus. */
 export function ProductView({
   result,
   onScanAgain,
@@ -37,16 +40,17 @@ export function ProductView({
       {text}
     </h1>
   );
-  const scanAgain = (primary: boolean) => (
-    <button type="button" onClick={onScanAgain} className={`${primary ? BTN_PRIMARY : `${BTN_SECONDARY} w-full`} mt-6`}>
-      <BarcodeIcon size={22} weight="bold" aria-hidden />
-      Scanează alt produs
+  const back = (
+    <button type="button" onClick={onScanAgain} className="-ml-0.5 mb-2 inline-flex min-h-touch items-center gap-1.5 font-semibold text-primary">
+      <ArrowLeftIcon size={20} weight="bold" aria-hidden />
+      Scanează altul
     </button>
   );
 
   if (result.status === "error")
     return (
       <article>
+        {back}
         {title("Nu am putut verifica produsul")}
         <p className="mt-3">{result.message}</p>
         {result.code ? (
@@ -55,24 +59,28 @@ export function ProductView({
             Încearcă din nou
           </button>
         ) : null}
-        {scanAgain(!result.code)}
       </article>
     );
 
   if (result.status === "found")
     return (
       <article>
+        {back}
         <Header product={result}>{title(result.name)}</Header>
         <ModelNotes product={result} />
         <div className="mt-5">
-          <VerdictCard verdict={result.verdict}>{result.verdict.why ? <p className="text-fg-muted">{result.verdict.why}</p> : null}</VerdictCard>
+          {/* Minusurile și plusurile stau în același card cu verdictul: sunt „de ce”-ul lui. */}
+          <VerdictCard verdict={result.verdict}>
+            {result.verdict.why ? <p className="text-fg-muted">{result.verdict.why}</p> : null}
+            <ul className={`-mx-5 -mb-2 ${result.verdict.why ? "mt-3" : ""}`}>
+              <Facts sign="−" tone="text-danger" label="Minus" items={result.minuses} />
+              <Facts sign="+" tone="text-ok" label="Plus" items={result.pluses} />
+              <Facts items={result.neutral} />
+            </ul>
+          </VerdictCard>
         </div>
-        <Facts heading="Minusuri" sign="−" tone="text-danger" items={result.minuses} />
-        <Facts heading="Plusuri" sign="+" tone="text-ok" items={result.pluses} />
-        <Facts heading="Bine de știut" items={result.neutral} />
         <Better options={result.better} onOpen={onOpen} />
         <Source product={result} certainty={result.verdict.certainty} />
-        {scanAgain(true)}
       </article>
     );
 
@@ -80,6 +88,7 @@ export function ProductView({
   const texts = result.status === "no_data" ? result : NO_DATA;
   return (
     <article>
+      {back}
       {result.status === "no_data" ? (
         <Header product={result}>{title(result.name)}</Header>
       ) : (
@@ -89,15 +98,20 @@ export function ProductView({
         </>
       )}
       {result.status === "no_data" ? <ModelNotes product={result} /> : null}
-      <Mascot pose="nu-stiu" size={96} className="mt-5" />
-      <div className="mt-3">
-        <VerdictCard
-          verdict={{ level: "necunoscut", title: texts.title, action: texts.message, note: "Asta nu înseamnă că e bun sau rău: lipsesc datele.", why: "" }}
-          cta={<LabelPhoto label={texts.button} />}
-        />
-      </div>
+      <Mascot pose="nu-stiu" size={96} className="mt-6" />
+      {/* Blocul hașurat stă direct pe pagină, fără card (Figma 7). */}
+      <section className="verdict-in mt-4" aria-live="polite">
+        <h2 className="flex items-center gap-2.5 text-[22px] font-bold leading-tight text-unknown">
+          <LevelShape level="necunoscut" size={26} />
+          {texts.title}
+        </h2>
+        <p className="mt-2">{texts.message}</p>
+        <p className="mt-1.5 text-fg-muted">Asta nu înseamnă că e bun sau rău: lipsesc datele.</p>
+        <div className="mt-6">
+          <LabelPhoto label={texts.button} />
+        </div>
+      </section>
       {result.status === "no_data" ? <Source product={result} /> : null}
-      {scanAgain(false)}
     </article>
   );
 }
@@ -116,33 +130,24 @@ function Header({ product, children }: { product: ProductSummary; children: Reac
   );
 }
 
-/** Listă grupată: un singur card alb, rânduri de 56 px despărțite de un fir. Semnul e text, nu doar culoare. */
-function Facts({ heading, sign, tone, items }: { heading: string; sign?: string; tone?: string; items: string[] }) {
-  if (items.length === 0) return null;
-  return (
-    <section className="mt-6">
-      <h2 className="px-4 pb-1.5 text-base font-semibold text-fg-muted">{heading}</h2>
-      <ul className="divide-y divide-line rounded-card bg-panel">
-        {items.map((item) => (
-          <li key={item} className="flex min-h-[56px] items-center gap-3 px-4 py-2 tabular-nums">
-            {sign ? (
-              <span aria-hidden className={`w-4 shrink-0 text-center text-xl font-bold ${tone}`}>
-                {sign}
-              </span>
-            ) : null}
-            {item}
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
+/** Rândurile din cardul verdictului, despărțite de un fir. Semnul e text (citit ca „Minus”/„Plus”), nu doar culoare. */
+function Facts({ sign, tone, label, items }: { sign?: string; tone?: string; label?: string; items: string[] }) {
+  return items.map((item) => (
+    <li key={item} className="ml-5 flex min-h-[56px] items-center gap-3 border-t border-line py-2 pr-5 tabular-nums">
+      <span aria-hidden className={`w-4 shrink-0 text-center text-xl font-bold ${tone ?? ""}`}>
+        {sign}
+      </span>
+      {label ? <span className="sr-only">{label}: </span> : null}
+      {item}
+    </li>
+  ));
 }
 
 function Better({ options, onOpen }: { options: BetterOption[]; onOpen: (code: string) => void }) {
   if (options.length === 0) return null;
   return (
-    <section className="mt-6">
-      <h2 className="px-4 pb-1.5 text-base font-semibold text-fg-muted">Mai bune de pe același raft</h2>
+    <section className="mt-7">
+      <h2 className="pb-2 text-base font-semibold text-fg-muted">Mai bune de pe același raft</h2>
       <ul className="divide-y divide-line rounded-card bg-panel">
         {options.map((option) => (
           <li key={option.code}>
@@ -151,6 +156,7 @@ function Better({ options, onOpen }: { options: BetterOption[]; onOpen: (code: s
                 <span className="block font-medium">{option.name}</span>
                 {option.brand ? <span className="block text-fg-muted">{option.brand}</span> : null}
               </span>
+              {/* Pentru alternative fișierul echipei dă doar Nutri-Score, nu verdictul nostru: nu-l traducem în „bun”. */}
               {option.nutriscore ? <span className="shrink-0 text-fg-muted">Nutri-Score {option.nutriscore}</span> : null}
               <CaretRightIcon size={18} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
             </button>
@@ -193,16 +199,24 @@ function ModelNotes({ product }: { product: ProductSummary }) {
   );
 }
 
+/** Sursa într-o propoziție; atingerea ei deschide foaia „Surse”, cu licențele și linkul spre produs. */
 function Source({ product, certainty }: { product: ProductSummary; certainty?: string }) {
+  const [open, setOpen] = useState(false);
+  const details = [certainty ? `Verdict ${certainty} din eticheta produsului.` : "", product.updated ? `Actualizat în Open Food Facts la ${formatDay(product.updated)}.` : ""].filter(Boolean).join(" ");
   return (
-    <div className="mt-6 px-4 text-fg-muted">
-      <p>
-        Sursa: {product.source}.{product.updated ? ` Actualizat la ${formatDay(product.updated)}.` : ""}
-        {certainty ? ` Verdict ${certainty} din eticheta produsului.` : ""}
-      </p>
-      <a href={`https://world.openfoodfacts.org/product/${product.code}`} target="_blank" rel="noopener noreferrer" className={TEXT_BUTTON}>
-        Vezi produsul în Open Food Facts
-      </a>
-    </div>
+    <>
+      <button type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" className="mt-4 min-h-touch py-2 text-left text-fg-muted">
+        Sursa: <span className="underline decoration-line-strong underline-offset-4">{product.source}</span>.
+      </button>
+      <Sheet open={open} onClose={() => setOpen(false)} title="Surse">
+        {details ? <p className="text-fg-muted">{details}</p> : null}
+        <a href={`https://world.openfoodfacts.org/product/${product.code}`} target="_blank" rel="noopener noreferrer" className={TEXT_BUTTON}>
+          Vezi produsul în Open Food Facts
+        </a>
+        <div className="mt-4">
+          <SourcesList />
+        </div>
+      </Sheet>
+    </>
   );
 }

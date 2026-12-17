@@ -1,16 +1,17 @@
 "use client";
 
-import { CaretDownIcon, CaretRightIcon, CloudSlashIcon } from "@phosphor-icons/react";
+import { ArrowLeftIcon, ArrowsOutIcon, CaretDownIcon, CaretRightIcon, CloudSlashIcon } from "@phosphor-icons/react";
 import dynamic from "next/dynamic";
 import { useEffect, useId, useState, type ReactNode } from "react";
 import type { MapLayerId } from "@/components/map/expo-map";
 import { LevelRow } from "@/components/ui/level";
 import { Onboarding, type FlowResult } from "@/components/onboarding/onboarding";
+import { MascotPeek } from "@/components/ui/mascot";
 import { Sheet } from "@/components/ui/sheet";
-import { BTN_PRIMARY, BTN_SECONDARY, VerdictCard, VerdictSkeleton } from "@/components/ui/verdict-card";
+import { BTN_PRIMARY, VerdictCard, VerdictSkeleton } from "@/components/ui/verdict-card";
 import { fetchAir, formatTime, isAirReading, type AirReading } from "@/lib/air";
-import type { Person } from "@/lib/household";
-import { gpsFisa, gpsPlace, placeOf, stationLine, teamFisa, type TeamPlace } from "@/lib/places";
+import { householdSummary, type Person } from "@/lib/household";
+import { gpsFisa, gpsPlace, layerValue, placeOf, stationLine, teamFisa, type TeamPlace } from "@/lib/places";
 import type { Exposure, Household, Place } from "@/lib/types";
 // Datele precalculate ale echipei (demo/date.json, copiat în public/data de scripts/copy-maplibre.mjs). Intră în bundle: merg și fără rețea.
 import team from "../../../public/data/date.json";
@@ -65,13 +66,22 @@ function restore(value: unknown): Saved | null {
 }
 
 /** Ecranul „Locul meu” (INTERFATA.md §4): harta sus, verdictul, apoi fișa. Fără scor general. */
-export function LocScreen() {
+export function LocScreen({ industry = false }: { industry?: boolean }) {
   const [saved, setSaved] = useState<Saved | null | undefined>(undefined);
   const [air, setAir] = useState<Air>({ key: "", status: "loading" });
   const [open, setOpen] = useState<Open>(null);
   const [message, setMessage] = useState("");
   /** Pasul primei deschideri, sau null când e închisă. */
   const [flow, setFlow] = useState<number | null>(null);
+  /** Harta pe tot ecranul (Figma, pagina Hartă). „Înapoi”, din buton sau din gestul telefonului, o închide. */
+  const [fullMap, setFullMap] = useState(false);
+  useEffect(() => {
+    if (!fullMap) return;
+    window.history.pushState(null, "");
+    const back = () => setFullMap(false);
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, [fullMap]);
   const place = saved?.place;
 
   // localStorage se citește după montare, ca serverul și clientul să deseneze la fel prima dată.
@@ -168,12 +178,9 @@ export function LocScreen() {
     ? gpsFisa(p.center, reading, airNow.status === "live", household)
     : teamFisa(TEAM.find((t) => t.id === p.id) ?? TEAM[0], household);
   const cta = fisa.cta;
-  const question =
-    household.fantana === null
-      ? { key: "fantana" as const, text: "Ai fântână?" }
-      : household.vulnerabil === null
-        ? { key: "vulnerabil" as const, text: "E un bebeluș, o gravidă sau un astmatic în casă?" }
-        : null;
+  const team = TEAM.find((t) => t.id === p.id);
+  const hasAnswers = household.fantana !== null || household.vulnerabil !== null;
+  const answer = (key: keyof Household, yes: boolean) => save({ ...saved, household: { ...household, [key]: yes } });
 
   async function share() {
     const text = `${fisa.verdict.title} (${isGps ? "locul meu" : p.name}). ${fisa.verdict.action}${isGps ? "" : ` ${PRECOMPUTED}.`}`;
@@ -217,15 +224,15 @@ export function LocScreen() {
         title: "Surse",
         body: (
           <>
-            <ul className="divide-y divide-line">
+            <ul className="space-y-5">
               {fisa.rows.map((e) => (
-                <li key={e.id} className="py-4 first:pt-0">
-                  <h3 className="font-semibold">{e.label}</h3>
-                  <Facts exposure={e} />
+                <li key={e.id}>
+                  <h3 className="mb-2 font-semibold">{e.label}</h3>
+                  <Facts exposure={e} value={layerValue(team, e.id)} />
                 </li>
               ))}
             </ul>
-            <p className="mt-2 text-fg-muted">
+            <p className="mt-4 text-fg-muted">
               Datele despre aer vin de la{" "}
               <a href="https://open-meteo.com/" className="font-semibold text-primary underline">
                 Open-Meteo.com
@@ -236,20 +243,16 @@ export function LocScreen() {
         ),
       };
     }
+    // Figma 22:338: o propoziție, harta mică cu acul, apoi rândurile de date.
     const e = fisa.rows.find((r) => r.id === open.id) ?? fisa.rows[0];
-    const layer = LAYER[e.id];
+    const main = e.id === fisa.layer;
     return {
-      title: `${e.label}: de ce?`,
+      title: main ? "De ce?" : `${e.label}: de ce?`,
       body: (
-        <div className="space-y-3 text-[17px] tabular-nums">
-          {e.id === fisa.layer && fisa.deCe ? <p>{fisa.deCe}</p> : null}
-          <p>{e.why}</p>
-          {layer ? (
-            <div className="h-64 overflow-hidden rounded-card bg-raised">
-              <ExpoMap center={p.center} zoom={p.zoom} initialLayer={layer} className="h-64" />
-            </div>
-          ) : null}
-          <Facts exposure={e} />
+        <div className="space-y-4 text-[17px] tabular-nums">
+          <p>{main && fisa.deCe ? fisa.deCe : e.why}</p>
+          <ExpoMap variant="plain" center={p.center} zoom={p.zoom + 1} className="h-48 rounded-control" />
+          <Facts exposure={e} value={layerValue(team, e.id)} />
         </div>
       ),
     };
@@ -258,7 +261,7 @@ export function LocScreen() {
 
   return (
     <>
-      <Hero center={p.center} zoom={p.zoom} layer={LAYER[fisa.layer]} showMap={!loading}>
+      <Hero center={p.center} zoom={p.zoom} layer={LAYER[fisa.layer]} showMap={!loading} industry={industry}>
         <button
           type="button"
           onClick={() => setOpen({ kind: "loc" })}
@@ -269,11 +272,30 @@ export function LocScreen() {
           <span className="truncate">{p.name}</span>
           <CaretDownIcon size={18} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
         </button>
+        {loading ? null : (
+          <button
+            type="button"
+            aria-label="Deschide harta pe tot ecranul"
+            onClick={() => setFullMap(true)}
+            className="glass absolute right-3 top-[68px] z-10 grid h-touch w-touch place-items-center rounded-control text-fg"
+          >
+            <ArrowsOutIcon size={22} aria-hidden />
+          </button>
+        )}
       </Hero>
 
       <h1 className="sr-only">Locul meu: {p.name}</h1>
 
-      <div className="relative z-10 -mt-10 space-y-3">
+      {/* Cu răspunsuri, fundalul paginii urcă peste hartă cu rândul-rezumat; cardul nu mai plutește, deci fără umbră. */}
+      <div className={hasAnswers ? "relative z-10 -mx-4 -mt-10 space-y-2 rounded-t-panel bg-bg px-4 pt-1" : "relative z-10 -mt-10 space-y-3"}>
+        {hasAnswers ? (
+          <div className="flex items-center gap-2">
+            <p className="min-w-0 flex-1 leading-snug text-fg-muted">{householdSummary(p.name, household, saved.people)}</p>
+            <button type="button" className={`${LINK} -mr-3`} onClick={() => setFlow(2)}>
+              Schimbă
+            </button>
+          </div>
+        ) : null}
         {airNow.status === "cached" ? (
           <p role="status" className="flex items-start gap-2 rounded-card bg-panel px-4 py-3 font-medium tabular-nums shadow-float">
             <CloudSlashIcon size={22} aria-hidden className="mt-0.5 shrink-0 text-fg-muted" />
@@ -281,7 +303,7 @@ export function LocScreen() {
           </p>
         ) : null}
         {/* Verdictul plutește peste marginea hărții: doar el primește umbra. */}
-        <div className="rounded-card shadow-float">
+        <div className={hasAnswers ? "" : "rounded-card shadow-float"}>
           {loading ? (
             <VerdictSkeleton />
           ) : (
@@ -300,16 +322,38 @@ export function LocScreen() {
                   </button>
                 ) : undefined
               }
-            />
+            >
+              <div className="-mx-3 -my-2 flex">
+                <button type="button" className={LINK} aria-haspopup="dialog" onClick={() => setOpen({ kind: "why", id: fisa.layer })}>
+                  De ce?
+                </button>
+                <button type="button" className={LINK} aria-haspopup="dialog" onClick={() => setOpen({ kind: "surse" })}>
+                  Surse
+                </button>
+                <button type="button" className={LINK} onClick={share}>
+                  Trimite
+                </button>
+              </div>
+              <p role="status" className="font-medium empty:hidden">
+                {message}
+              </p>
+            </VerdictCard>
           )}
         </div>
       </div>
 
       {loading ? null : (
         <>
-          {/* Întrebările vin abia după rezultat, sub card, una câte una (§5). */}
-          {question ? (
-            <Question key={question.key} text={question.text} onAnswer={(yes) => save({ ...saved, household: { ...household, [question.key]: yes } })} />
+          {/* Întrebările vin abia după rezultat, sub card (§5); le vede cine a sărit peste prima deschidere. */}
+          {household.fantana === null || household.vulnerabil === null ? (
+            <section aria-label="Două întrebări" className="relative mt-14 rounded-card bg-panel px-4 pb-1 pt-4">
+              <MascotPeek />
+              <p className="text-fg-muted">Două răspunsuri și fișa devine a ta.</p>
+              <ul className="divide-y divide-line">
+                <Question text="Ai fântână?" value={household.fantana} onAnswer={(yes) => answer("fantana", yes)} />
+                <Question text="Ai acasă un bebeluș, o gravidă sau pe cineva cu astm?" value={household.vulnerabil} onAnswer={(yes) => answer("vulnerabil", yes)} />
+              </ul>
+            </section>
           ) : null}
 
           <ul className="mt-4 divide-y divide-line overflow-hidden rounded-card bg-panel" aria-label="Fișa locului">
@@ -328,31 +372,21 @@ export function LocScreen() {
             ))}
           </ul>
 
-          <div className="mt-2 flex justify-center gap-2">
-            <button type="button" className={LINK} aria-haspopup="dialog" onClick={() => setOpen({ kind: "why", id: fisa.layer })}>
-              De ce?
-            </button>
-            <button type="button" className={LINK} aria-haspopup="dialog" onClick={() => setOpen({ kind: "surse" })}>
-              Surse
-            </button>
-            <button type="button" className={LINK} onClick={share}>
-              Trimite
-            </button>
-          </div>
-          <p role="status" className="text-center font-medium">
-            {message}
-          </p>
-
           {isGps ? null : <p className="mt-4 text-center tabular-nums text-fg-muted">{PRECOMPUTED}</p>}
-          {household.fantana !== null || household.vulnerabil !== null ? (
-            <div className="text-center">
-              <button type="button" className={LINK} onClick={() => setFlow(1)}>
-                Schimbă răspunsurile
-              </button>
-            </div>
-          ) : null}
         </>
       )}
+
+      {fullMap ? (
+        <div role="dialog" aria-modal="true" aria-label={`Harta: ${p.name}`} className="fixed inset-0 z-50 flex flex-col bg-bg pb-[env(safe-area-inset-bottom)] pt-[env(safe-area-inset-top)]">
+          <div className="flex items-center gap-1 px-2 py-1">
+            <button type="button" aria-label="Înapoi" onClick={() => window.history.back()} className="grid h-touch w-touch shrink-0 place-items-center rounded-control active:bg-raised">
+              <ArrowLeftIcon size={24} aria-hidden />
+            </button>
+            <h2 className="truncate text-[20px] font-bold">{p.name}</h2>
+          </div>
+          <ExpoMap variant="embedded" center={p.center} zoom={p.zoom} initialLayer={LAYER[fisa.layer]} industry={industry} className="min-h-0 flex-1" />
+        </div>
+      ) : null}
 
       <Sheet open={sheet !== null} onClose={() => setOpen(null)} title={sheet?.title ?? ""}>
         {sheet?.body}
@@ -363,55 +397,71 @@ export function LocScreen() {
 }
 
 /** Harta pe toată lățimea, sus; controalele plutesc peste ea. */
-function Hero({ center, zoom, layer, showMap = true, children }: { center: [number, number]; zoom: number; layer?: MapLayerId; showMap?: boolean; children?: ReactNode }) {
+function Hero({
+  center,
+  zoom,
+  layer,
+  showMap = true,
+  industry,
+  children,
+}: {
+  center: [number, number];
+  zoom: number;
+  layer?: MapLayerId;
+  showMap?: boolean;
+  industry?: boolean;
+  children?: ReactNode;
+}) {
   return (
     <div className="relative -mx-4 -mt-4 h-[300px] bg-raised">
       {/* `key`: alt loc sau alt strat cere o hartă nouă, fiindcă centrul și stratul sunt doar inițiale. */}
-      {showMap ? <ExpoMap key={`${center}:${layer}`} variant="hero" center={center} zoom={zoom} initialLayer={layer} className="h-[300px]" /> : null}
+      {showMap ? <ExpoMap key={`${center}:${layer}`} variant="hero" center={center} zoom={zoom} initialLayer={layer} industry={industry} className="h-[300px]" /> : null}
       {children}
     </div>
   );
 }
 
-function Question({ text, onAnswer }: { text: string; onAnswer: (yes: boolean) => void }) {
+/** Un rând: întrebarea la stânga, un control cu două segmente la dreapta (Figma › Segment 12:29). */
+function Question({ text, value, onAnswer }: { text: string; value: boolean | null; onAnswer: (yes: boolean) => void }) {
   const id = useId();
   return (
-    <div role="group" aria-labelledby={id} className="mt-4 rounded-card bg-panel p-4">
-      <p id={id} className="text-lg font-semibold">
+    <li role="group" aria-labelledby={id} className="flex items-center gap-4 py-3">
+      <p id={id} className="flex-1 text-[17px] font-semibold leading-snug">
         {text}
       </p>
-      <div className="mt-3 grid grid-cols-2 gap-3">
-        <button type="button" className={BTN_SECONDARY} onClick={() => onAnswer(true)}>
-          Da
-        </button>
-        <button type="button" className={BTN_SECONDARY} onClick={() => onAnswer(false)}>
-          Nu
-        </button>
+      <div className="flex shrink-0 rounded-control bg-raised p-0.5">
+        {[true, false].map((yes) => (
+          <button
+            key={String(yes)}
+            type="button"
+            aria-pressed={value === yes}
+            onClick={() => onAnswer(yes)}
+            className={`h-12 w-14 rounded-[12px] text-[17px] font-semibold transition-colors duration-100 ${value === yes ? "bg-panel text-primary" : "text-fg active:bg-fg/5"}`}
+          >
+            {yes ? "Da" : "Nu"}
+          </button>
+        ))}
       </div>
-    </div>
+    </li>
   );
 }
 
-/** Datele unui rând, pe câte două linii: sursa, când și cât de sigur. Ce lipsește nu se afișează. */
-function Facts({ exposure: e }: { exposure: Exposure }) {
+/** Datele unui rând, ca tabel cu două coloane (Figma 22:338). Ce lipsește nu se afișează. */
+function Facts({ exposure: e, value }: { exposure: Exposure; value: string | null }) {
+  const rows = [
+    ["Sursa", e.source],
+    ["Valoarea", value],
+    ["Perioada", e.asOf],
+    ["Certitudine", e.certainty],
+  ].filter((row): row is [string, string] => Boolean(row[1]));
   return (
-    <dl className="mt-2 space-y-2 tabular-nums">
-      <div>
-        <dt className="text-fg-muted">Sursa</dt>
-        <dd>{e.source}</dd>
-      </div>
-      {e.asOf ? (
-        <div>
-          <dt className="text-fg-muted">Când</dt>
-          <dd>{e.asOf}</dd>
+    <dl className="divide-y divide-line rounded-control bg-raised px-4 tabular-nums">
+      {rows.map(([label, text]) => (
+        <div key={label} className="grid grid-cols-[7rem_1fr] gap-3 py-3">
+          <dt className="text-fg-muted">{label}</dt>
+          <dd>{text}</dd>
         </div>
-      ) : null}
-      {e.certainty ? (
-        <div>
-          <dt className="text-fg-muted">Certitudine</dt>
-          <dd>{e.certainty}</dd>
-        </div>
-      ) : null}
+      ))}
     </dl>
   );
 }
