@@ -346,12 +346,7 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
           peek={peek}
           header={
             hasAnswers ? (
-              <div className="flex items-center gap-2 pb-2">
-                <p className="min-w-0 flex-1 leading-snug text-fg-muted">{homeSummary(family)}</p>
-                <button type="button" className={`${LINK} -mr-3`} onClick={() => setFlow(2)}>
-                  Schimbă
-                </button>
-              </div>
+              <p className="pb-2 leading-snug text-fg-muted">{homeSummary(family)}</p>
             ) : null
           }
         >

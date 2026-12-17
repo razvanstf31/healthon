@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 // Cinci locuri, simetrice: scanarea în mijloc, câte două de fiecare parte. Locurile de la margini sunt mai late, pentru „Cum mă simt” și „Locul meu”, ca etichetele de 12 px să încapă pe un rând până la 320 px.
-const TAB = "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full text-xs font-semibold leading-tight tracking-[-0.03em] min-[360px]:tracking-[-0.01em] transition-opacity duration-100 active:opacity-60";
+const TAB = "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full text-xs font-semibold leading-tight tracking-[-0.03em] min-[360px]:tracking-[-0.01em] transition-[opacity,color] duration-200 active:opacity-60";
 
 const LEFT = [
   { href: "/", label: "Locul meu", Icon: MapPinIcon },
