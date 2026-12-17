@@ -1,7 +1,8 @@
 "use client";
 
-import { ArrowLeftIcon, ArrowsOutIcon, CaretDownIcon, CaretRightIcon, CloudSlashIcon } from "@phosphor-icons/react";
+import { ArrowLeftIcon, ArrowsOutIcon, CaretRightIcon, CloudSlashIcon } from "@phosphor-icons/react";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import type { MapLayerId } from "@/components/map/expo-map";
 import { LevelRow } from "@/components/ui/level";
@@ -39,7 +40,7 @@ const LINK = "inline-flex min-h-touch items-center rounded-control px-3 text-[17
 type Legacy = { place: Place; household: Household; people: Person[] };
 /** Aerul live, doar pentru „Unde sunt acum”. `key` = coordonatele citite, ca o citire veche să nu treacă drept a locului nou. */
 type Air = { key: string; status: "loading" | "failed" } | { key: string; status: "live" | "cached"; reading: AirReading };
-type Open = { kind: "loc" } | { kind: "surse" } | { kind: "why"; id: Exposure["id"] } | { kind: "ghid"; guide: keyof typeof GUIDES; title: string } | null;
+type Open = { kind: "surse" } | { kind: "why"; id: Exposure["id"] } | { kind: "ghid"; guide: keyof typeof GUIDES; title: string } | null;
 
 function read(key: string): unknown {
   try {
@@ -162,10 +163,9 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
     write(FAMILY_KEY, next);
   }
 
-  /** Alt loc pe „Locul meu” e locul casei; cine are alt loc al lui îl păstrează. */
+  /** Doar pentru întrebarea „Unde locuiți?” (familie fără loc): după aceea locul casei se schimbă numai din /familie. */
   function pick(next: Place) {
     save({ ...(family ?? NO_FAMILY), loc: next });
-    setOpen(null);
     setMessage("");
     setLand((n) => n + 1);
   }
@@ -266,7 +266,6 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
 
   function sheetContent(): { title: string; body: ReactNode } | null {
     if (!open) return null;
-    if (open.kind === "loc") return { title: "Alege locul", body: <PlacePicker places={PLACES} current={p} onPick={pick} /> };
     if (open.kind === "ghid") {
       return {
         title: open.title,
@@ -327,16 +326,6 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
     <>
       <Stage>
         <Hero center={p.center} zoom={p.zoom} layer={layer} showMap={!loading} industry={industry} inset={dockY} compact={stop === 0}>
-          <button
-            type="button"
-            onClick={() => setOpen({ kind: "loc" })}
-            aria-haspopup="dialog"
-            aria-label={`Schimbă locul. Acum: ${p.name}`}
-            className="glass absolute left-4 top-[calc(env(safe-area-inset-top)_+_12px)] z-10 inline-flex min-h-touch max-w-[calc(100%_-_2rem)] items-center gap-1.5 rounded-control px-3.5 text-[20px] font-bold"
-          >
-            <span className="truncate">{p.name}</span>
-            <CaretDownIcon size={18} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
-          </button>
           {loading || stop === 0 ? null : (
             <button
               type="button"
@@ -413,9 +402,9 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
                 <section className="rounded-card bg-panel p-5">
                   <h2 className="text-[22px] font-bold leading-[1.22]">Nu avem date</h2>
                   <p className="mt-2 text-[17px] leading-snug text-fg-muted">{UNKNOWN}</p>
-                  <button type="button" className={`${BTN_PRIMARY} mt-4`} aria-haspopup="dialog" onClick={() => setOpen({ kind: "loc" })}>
-                    Alege alt loc
-                  </button>
+                  <Link href="/familie" className={`${LINK} -ml-3 mt-2`}>
+                    Schimbă locul în Familia
+                  </Link>
                 </section>
               )}
             </div>

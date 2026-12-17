@@ -473,7 +473,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
       <div
         role="group"
         aria-label="Ce arată harta"
-        className={`glass absolute left-3 z-10 rounded-full p-1 ${compact ? "hidden" : "flex"} ${hero ? "bottom-[40px]" : "top-3"}`}
+        className={`glass absolute left-3 z-10 rounded-full p-1 ${compact ? "hidden" : "flex"} ${hero ? "bottom-3" : "top-3"}`}
       >
         {layers.map(({ id, label }) => (
           <button
@@ -497,7 +497,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         <div
           role="status"
           className={`absolute left-3 z-10 flex items-start gap-2.5 rounded-card bg-panel shadow-float ${
-            hero ? "bottom-[104px] right-3 px-4 py-3" : "bottom-[58px] max-w-[calc(100%-5.25rem)] p-4"
+            hero ? "bottom-[76px] right-3 px-4 py-3" : "bottom-[58px] max-w-[calc(100%-5.25rem)] p-4"
           }`}
         >
           {gpsNote ? null : (
