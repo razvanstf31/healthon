@@ -9,6 +9,16 @@ const REPER: Record<Strat['strat'], string> = {
   radon: '',
 }
 
+/** Pe HTTP (demo prin Wi-Fi) telefonul nu oferă navigator.clipboard, deci copiem printr-un câmp temporar. */
+async function copiaza(text: string) {
+  if (navigator.clipboard) { await navigator.clipboard.writeText(text); return true }
+  const t = document.createElement('textarea')
+  t.value = text; t.readOnly = true; t.style.position = 'fixed'; t.style.opacity = '0'
+  document.body.appendChild(t); t.select(); t.setSelectionRange(0, text.length)
+  const ok = document.execCommand('copy'); t.remove()
+  return ok
+}
+
 function UndeTestez() {
   return (
     <div className="panou-pasi" id="unde-testez">
@@ -72,7 +82,7 @@ export function LocMeu({ locuri }: { locuri: Loc[] }) {
     const text = `${loc.nume}, ${loc.judet}. ${v.titlu}. ${v.actiune} ${v.detaliu} (${CERT[strat.certitudine]}${strat.sursa ? `; sursa: ${strat.sursa}` : ''}). Prototip cu date precalculate.`
     try {
       if (navigator.share) { await navigator.share({ title: `Expozom: ${loc.nume}`, text }); return }
-      await navigator.clipboard.writeText(text)
+      if (!(await copiaza(text))) throw new Error('copiere')
       setMsg('Copiat. Îl poți lipi într-un mesaj.')
     } catch (e) {
       if ((e as Error).name === 'AbortError') return
