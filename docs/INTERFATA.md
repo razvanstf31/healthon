@@ -51,6 +51,8 @@ Fonturi: Outfit la titluri, Inter la text, JetBrains Mono la cifre tehnice. Asoc
 
 ## 4. Ecranele
 
+**Prioritatea acum** (detalii în [PLAN.md](PLAN.md)): căutarea de localitate, rândul cu lunile la cele 42 de orașe, punctul „test rapid” pe hartă.
+
 ### Locul meu
 ```
 ┌──────────────────────────────┐

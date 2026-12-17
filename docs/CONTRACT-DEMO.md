@@ -8,6 +8,7 @@
 | `demo/statii.geojson` | 1.355 de stații ANAR: `nume`, `nitrati_mg_l`, `nivel`, `adancime_m` |
 | `demo/goluri.geojson` | 157 de comune și orașe: `nume`, `judet`, `populatie`, `km_pana_la_statie` |
 | `demo/fise.json` | **fișa pentru toate cele 3.181 de comune și orașe**, în formatul `Loc` din `app/src/tipuri.ts`, plus populație, apă, gaze și medic raportate la INS |
+| `demo/luni_aer.json` | 42 de orașe: `oras` (fără diacritice), `pm25_2025`, `luni`. Text: „circa N luni, în medie, dacă îl respiri așa toată viața”. Certitudine: modelat |
 | `demo/cauta.js` | `cauta(fise, "stoenesti olt")`: căutare fără diacritice, cel mult 8 rezultate |
 
 `fise.json` nu e legat încă în aplicație: lipsește câmpul de căutare în `LocMeu.tsx`. Se generează cu `scripts/demo/fise.py`.
@@ -19,6 +20,7 @@
 - Niveluri: `scazut`, `moderat`, `ridicat`, `necunoscut`. Lipsa datelor e mereu `necunoscut`, niciodată `scazut`.
 - Nitrați: până la 25 mg/l scăzut, 25–50 moderat, peste 50 ridicat (limita legală).
 - Aer, PM2.5 anual: până la 5 µg/m³ scăzut (ghidul OMS), 5–15 moderat, peste 15 ridicat. Sunt pragurile noastre și aplicația spune asta.
+- Banda de nitrați („test rapid”) poate da `ridicat` sau `necunoscut`, niciodată `scazut`.
 - Mărcile nu apar pe ecran. Felul produsului e în `app/src/date.ts`, după codul de bare. La un produs nou, adăugați-l acolo.
 - Fără emoji, fără diagnostic, fără „fără risc”.
 

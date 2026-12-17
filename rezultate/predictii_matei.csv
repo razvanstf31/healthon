@@ -1,0 +1,4584 @@
+id,categorie,incredere
+0,"dietetic foods, food supplements and fortified foods",0.9722
+1,"cocoa and cocoa preparations, coffee and tea",0.9196
+2,"nuts, nut products and seeds",0.9743
+3,feed materials,0.9878
+4,fruits and vegetables,0.6076
+5,"dietetic foods, food supplements and fortified foods",0.7182
+6,"cocoa and cocoa preparations, coffee and tea",0.9999
+7,food contact materials,1.0
+8,"nuts, nut products and seeds",0.9692
+9,ices and desserts,0.97
+10,fats and oils,0.9998
+11,prepared dishes and snacks,0.9318
+12,feed materials,0.7655
+13,"dietetic foods, food supplements and fortified foods",0.9987
+14,fruits and vegetables,0.9999
+15,food additives and flavourings,0.9803
+16,cereals and bakery products,0.9414
+17,other food product / mixed,0.5619
+18,other food product / mixed,0.4443
+19,meat and meat products (other than poultry),0.9998
+20,"soups, broths, sauces and condiments",0.4253
+21,"nuts, nut products and seeds",0.9954
+22,"dietetic foods, food supplements and fortified foods",0.9812
+23,fruits and vegetables,1.0
+24,poultry meat and poultry meat products,0.5966
+25,poultry meat and poultry meat products,0.8793
+26,pet food,0.8061
+27,"dietetic foods, food supplements and fortified foods",0.9776
+28,poultry meat and poultry meat products,0.9874
+29,fruits and vegetables,0.9996
+30,fruits and vegetables,0.9999
+31,fish and fish products,0.9997
+32,poultry meat and poultry meat products,0.9971
+33,other food product / mixed,0.366
+34,milk and milk products,0.8604
+35,"nuts, nut products and seeds",0.3515
+36,"dietetic foods, food supplements and fortified foods",0.7376
+37,meat and meat products (other than poultry),0.995
+38,poultry meat and poultry meat products,0.9946
+39,other food product / mixed,0.6954
+40,meat and meat products (other than poultry),0.995
+41,meat and meat products (other than poultry),0.995
+42,fruits and vegetables,0.9946
+43,feed materials,0.8344
+44,"nuts, nut products and seeds",0.9923
+45,milk and milk products,0.9998
+46,cereals and bakery products,0.9958
+47,other food product / mixed,0.3979
+48,herbs and spices,0.6608
+49,meat and meat products (other than poultry),0.9998
+50,poultry meat and poultry meat products,0.9306
+51,"nuts, nut products and seeds",0.9091
+52,poultry meat and poultry meat products,0.9952
+53,confectionery,0.9972
+54,other food product / mixed,0.2807
+55,"dietetic foods, food supplements and fortified foods",0.8759
+56,milk and milk products,1.0
+57,non-alcoholic beverages,0.989
+58,meat and meat products (other than poultry),0.9951
+59,pet food,0.9957
+60,food contact materials,1.0
+61,cereals and bakery products,0.4764
+62,fruits and vegetables,0.7891
+63,poultry meat and poultry meat products,0.9782
+64,fruits and vegetables,0.9879
+65,"dietetic foods, food supplements and fortified foods",0.9992
+66,fish and fish products,0.4673
+67,fruits and vegetables,0.9927
+68,"dietetic foods, food supplements and fortified foods",0.8627
+69,fruits and vegetables,0.5817
+70,"cocoa and cocoa preparations, coffee and tea",0.9428
+71,cereals and bakery products,0.9999
+72,prepared dishes and snacks,0.998
+73,food contact materials,1.0
+74,herbs and spices,0.909
+75,cereals and bakery products,0.7479
+76,milk and milk products,0.9991
+77,meat and meat products (other than poultry),0.5291
+78,fruits and vegetables,0.9808
+79,herbs and spices,0.5266
+80,milk and milk products,0.4435
+81,"dietetic foods, food supplements and fortified foods",0.921
+82,fruits and vegetables,0.9999
+83,meat and meat products (other than poultry),0.6745
+84,prepared dishes and snacks,0.529
+85,other food product / mixed,0.5805
+86,fruits and vegetables,0.9591
+87,fruits and vegetables,0.9341
+88,fruits and vegetables,0.9655
+89,cereals and bakery products,0.9927
+90,"nuts, nut products and seeds",0.8689
+91,other food product / mixed,0.5944
+92,"dietetic foods, food supplements and fortified foods",0.4661
+93,fruits and vegetables,0.9604
+94,crustaceans and products thereof,0.4595
+95,poultry meat and poultry meat products,0.997
+96,fruits and vegetables,0.949
+97,confectionery,0.7216
+98,cereals and bakery products,0.9996
+99,herbs and spices,0.9901
+100,fruits and vegetables,0.7919
+101,"dietetic foods, food supplements and fortified foods",0.9919
+102,poultry meat and poultry meat products,0.9998
+103,"cocoa and cocoa preparations, coffee and tea",0.9763
+104,cereals and bakery products,0.9997
+105,fruits and vegetables,1.0
+106,"cocoa and cocoa preparations, coffee and tea",0.6882
+107,confectionery,0.971
+108,prepared dishes and snacks,0.7889
+109,"dietetic foods, food supplements and fortified foods",0.9481
+110,prepared dishes and snacks,0.6105
+111,"nuts, nut products and seeds",0.9996
+112,"dietetic foods, food supplements and fortified foods",0.6813
+113,poultry meat and poultry meat products,0.9969
+114,fruits and vegetables,0.9997
+115,fruits and vegetables,0.9978
+116,confectionery,0.9579
+117,prepared dishes and snacks,0.7396
+118,fruits and vegetables,0.976
+119,"nuts, nut products and seeds",0.9774
+120,cereals and bakery products,0.41
+121,fruits and vegetables,0.9995
+122,food contact materials,1.0
+123,fruits and vegetables,0.9875
+124,other food product / mixed,0.4446
+125,"dietetic foods, food supplements and fortified foods",0.6121
+126,"nuts, nut products and seeds",0.9692
+127,herbs and spices,0.746
+128,milk and milk products,0.3994
+129,"dietetic foods, food supplements and fortified foods",0.7782
+130,"nuts, nut products and seeds",0.9858
+131,herbs and spices,0.5241
+132,"nuts, nut products and seeds",0.4543
+133,poultry meat and poultry meat products,0.9855
+134,"dietetic foods, food supplements and fortified foods",0.9911
+135,milk and milk products,0.9999
+136,fish and fish products,1.0
+137,herbs and spices,0.9278
+138,honey and royal jelly,0.9996
+139,meat and meat products (other than poultry),0.8463
+140,cereals and bakery products,0.7654
+141,prepared dishes and snacks,0.472
+142,cereals and bakery products,0.9839
+143,"dietetic foods, food supplements and fortified foods",0.7003
+144,"nuts, nut products and seeds",0.9963
+145,confectionery,0.9305
+146,cereals and bakery products,0.4558
+147,fruits and vegetables,0.9948
+148,fats and oils,0.9919
+149,fruits and vegetables,0.9998
+150,poultry meat and poultry meat products,1.0
+151,"dietetic foods, food supplements and fortified foods",1.0
+152,"dietetic foods, food supplements and fortified foods",0.4485
+153,fruits and vegetables,0.9973
+154,food contact materials,1.0
+155,"dietetic foods, food supplements and fortified foods",0.9667
+156,"dietetic foods, food supplements and fortified foods",0.9978
+157,"nuts, nut products and seeds",0.9931
+158,"nuts, nut products and seeds",0.9867
+159,"nuts, nut products and seeds",0.9983
+160,fruits and vegetables,0.8612
+161,feed materials,0.894
+162,meat and meat products (other than poultry),0.9914
+163,other food product / mixed,0.7462
+164,confectionery,0.9601
+165,"dietetic foods, food supplements and fortified foods",0.9998
+166,other food product / mixed,0.9328
+167,milk and milk products,0.9898
+168,poultry meat and poultry meat products,0.9976
+169,fruits and vegetables,0.746
+170,fish and fish products,0.9947
+171,prepared dishes and snacks,0.5914
+172,fats and oils,0.986
+173,fruits and vegetables,0.9981
+174,crustaceans and products thereof,0.8519
+175,pet food,0.9054
+176,poultry meat and poultry meat products,0.5779
+177,milk and milk products,0.9992
+178,"soups, broths, sauces and condiments",0.9505
+179,fish and fish products,0.9981
+180,confectionery,0.7522
+181,crustaceans and products thereof,0.9895
+182,fruits and vegetables,0.6062
+183,confectionery,0.9511
+184,"cocoa and cocoa preparations, coffee and tea",0.9477
+185,meat and meat products (other than poultry),0.9989
+186,prepared dishes and snacks,0.9983
+187,cereals and bakery products,0.5011
+188,confectionery,0.9913
+189,"dietetic foods, food supplements and fortified foods",0.9982
+190,"nuts, nut products and seeds",0.9485
+191,cereals and bakery products,0.5083
+192,poultry meat and poultry meat products,0.9549
+193,bivalve molluscs and products thereof,0.9997
+194,cereals and bakery products,0.7972
+195,cereals and bakery products,0.8954
+196,poultry meat and poultry meat products,0.9345
+197,fruits and vegetables,0.9721
+198,food contact materials,1.0
+199,fish and fish products,0.9834
+200,cereals and bakery products,0.9973
+201,meat and meat products (other than poultry),0.9978
+202,poultry meat and poultry meat products,0.9997
+203,non-alcoholic beverages,0.9678
+204,non-alcoholic beverages,0.9678
+205,fruits and vegetables,0.9748
+206,poultry meat and poultry meat products,0.7361
+207,"nuts, nut products and seeds",0.6245
+208,fish and fish products,0.9983
+209,"cocoa and cocoa preparations, coffee and tea",0.8807
+210,"nuts, nut products and seeds",0.8101
+211,herbs and spices,0.895
+212,"dietetic foods, food supplements and fortified foods",0.998
+213,prepared dishes and snacks,0.3779
+214,cereals and bakery products,0.8363
+215,"cocoa and cocoa preparations, coffee and tea",0.9948
+216,confectionery,0.9996
+217,"soups, broths, sauces and condiments",0.4824
+218,fish and fish products,0.9981
+219,cereals and bakery products,0.654
+220,"nuts, nut products and seeds",0.9994
+221,fats and oils,0.7774
+222,other food product / mixed,0.4679
+223,feed materials,1.0
+224,"dietetic foods, food supplements and fortified foods",0.9969
+225,milk and milk products,0.999
+226,prepared dishes and snacks,0.9996
+227,meat and meat products (other than poultry),0.9992
+228,compound feeds,0.913
+229,fish and fish products,0.6457
+230,poultry meat and poultry meat products,0.9302
+231,prepared dishes and snacks,0.8593
+232,poultry meat and poultry meat products,0.8309
+233,crustaceans and products thereof,0.9997
+234,fruits and vegetables,0.9115
+235,non-alcoholic beverages,0.9998
+236,"cocoa and cocoa preparations, coffee and tea",0.859
+237,poultry meat and poultry meat products,0.9961
+238,fruits and vegetables,0.9877
+239,cereals and bakery products,0.9958
+240,food contact materials,0.9606
+241,fruits and vegetables,1.0
+242,crustaceans and products thereof,0.9962
+243,fruits and vegetables,0.9992
+244,herbs and spices,0.8313
+245,feed materials,0.9141
+246,prepared dishes and snacks,0.9998
+247,poultry meat and poultry meat products,0.9676
+248,fruits and vegetables,0.9998
+249,"nuts, nut products and seeds",0.7616
+250,cereals and bakery products,0.9416
+251,"cocoa and cocoa preparations, coffee and tea",0.9616
+252,"soups, broths, sauces and condiments",0.7013
+253,poultry meat and poultry meat products,1.0
+254,herbs and spices,0.9957
+255,fruits and vegetables,0.4178
+256,fish and fish products,0.9997
+257,other food product / mixed,0.9945
+258,cereals and bakery products,0.9652
+259,herbs and spices,0.9603
+260,alcoholic beverages,0.9971
+261,fruits and vegetables,0.998
+262,cereals and bakery products,0.9958
+263,other food product / mixed,0.4806
+264,fruits and vegetables,0.9994
+265,prepared dishes and snacks,0.9821
+266,prepared dishes and snacks,0.4691
+267,"nuts, nut products and seeds",0.9966
+268,"dietetic foods, food supplements and fortified foods",0.934
+269,fruits and vegetables,0.9815
+270,cereals and bakery products,0.8947
+271,"dietetic foods, food supplements and fortified foods",0.6646
+272,"dietetic foods, food supplements and fortified foods",0.9973
+273,fruits and vegetables,0.9979
+274,"nuts, nut products and seeds",0.9876
+275,fruits and vegetables,0.9997
+276,fruits and vegetables,0.978
+277,fruits and vegetables,0.9722
+278,fish and fish products,0.9996
+279,fats and oils,0.9997
+280,other food product / mixed,0.3688
+281,poultry meat and poultry meat products,0.7934
+282,bivalve molluscs and products thereof,1.0
+283,cephalopods and products thereof,1.0
+284,poultry meat and poultry meat products,0.9305
+285,cereals and bakery products,0.989
+286,cereals and bakery products,0.9175
+287,ices and desserts,0.4288
+288,"nuts, nut products and seeds",0.9997
+289,crustaceans and products thereof,0.9884
+290,poultry meat and poultry meat products,0.9792
+291,"dietetic foods, food supplements and fortified foods",0.997
+292,fruits and vegetables,0.9979
+293,"nuts, nut products and seeds",0.9556
+294,confectionery,0.9986
+295,poultry meat and poultry meat products,0.9038
+296,fruits and vegetables,0.9978
+297,fruits and vegetables,0.9989
+298,"cocoa and cocoa preparations, coffee and tea",0.974
+299,poultry meat and poultry meat products,1.0
+300,fruits and vegetables,0.999
+301,cereals and bakery products,0.8133
+302,other food product / mixed,0.5014
+303,fish and fish products,0.993
+304,prepared dishes and snacks,0.7351
+305,fruits and vegetables,0.7937
+306,fruits and vegetables,0.9972
+307,"nuts, nut products and seeds",0.9994
+308,fruits and vegetables,0.9966
+309,herbs and spices,0.5307
+310,"dietetic foods, food supplements and fortified foods",0.9743
+311,feed materials,0.8412
+312,crustaceans and products thereof,0.9995
+313,prepared dishes and snacks,0.8392
+314,"nuts, nut products and seeds",0.9943
+315,"nuts, nut products and seeds",0.9956
+316,fruits and vegetables,0.995
+317,herbs and spices,0.9949
+318,cereals and bakery products,0.4796
+319,poultry meat and poultry meat products,0.9495
+320,"nuts, nut products and seeds",0.6449
+321,fruits and vegetables,0.9988
+322,alcoholic beverages,0.6243
+323,pet food,0.9908
+324,"cocoa and cocoa preparations, coffee and tea",0.7939
+325,"cocoa and cocoa preparations, coffee and tea",0.9304
+326,fruits and vegetables,0.9771
+327,food contact materials,1.0
+328,meat and meat products (other than poultry),1.0
+329,prepared dishes and snacks,0.8323
+330,fruits and vegetables,0.995
+331,feed materials,0.5034
+332,milk and milk products,1.0
+333,"nuts, nut products and seeds",0.3873
+334,fruits and vegetables,0.999
+335,"dietetic foods, food supplements and fortified foods",0.9984
+336,meat and meat products (other than poultry),0.9769
+337,confectionery,0.9951
+338,"nuts, nut products and seeds",0.9946
+339,compound feeds,0.6226
+340,fruits and vegetables,0.9826
+341,fruits and vegetables,0.86
+342,food contact materials,1.0
+343,meat and meat products (other than poultry),0.9998
+344,herbs and spices,0.734
+345,bivalve molluscs and products thereof,0.9991
+346,"cocoa and cocoa preparations, coffee and tea",0.932
+347,"nuts, nut products and seeds",0.9959
+348,fruits and vegetables,0.9995
+349,fish and fish products,0.9999
+350,fruits and vegetables,0.9998
+351,cereals and bakery products,0.7308
+352,poultry meat and poultry meat products,0.9761
+353,prepared dishes and snacks,0.9068
+354,fruits and vegetables,0.9999
+355,"soups, broths, sauces and condiments",0.9281
+356,confectionery,0.9508
+357,fruits and vegetables,0.9803
+358,feed materials,0.9875
+359,poultry meat and poultry meat products,0.7917
+360,herbs and spices,0.7558
+361,"nuts, nut products and seeds",0.9972
+362,fruits and vegetables,0.9995
+363,herbs and spices,0.6705
+364,milk and milk products,1.0
+365,cereals and bakery products,0.9898
+366,herbs and spices,0.9955
+367,confectionery,0.9661
+368,fruits and vegetables,0.9995
+369,"nuts, nut products and seeds",0.9954
+370,poultry meat and poultry meat products,1.0
+371,fruits and vegetables,0.9996
+372,meat and meat products (other than poultry),0.6541
+373,feed materials,0.9998
+374,fruits and vegetables,0.9996
+375,"nuts, nut products and seeds",0.9979
+376,confectionery,0.9989
+377,feed materials,1.0
+378,fruits and vegetables,0.9996
+379,fruits and vegetables,0.9979
+380,fruits and vegetables,0.9993
+381,fruits and vegetables,0.3216
+382,"cocoa and cocoa preparations, coffee and tea",0.8563
+383,herbs and spices,0.9734
+384,"nuts, nut products and seeds",0.9919
+385,"dietetic foods, food supplements and fortified foods",0.9995
+386,feed materials,0.9981
+387,alcoholic beverages,0.973
+388,"dietetic foods, food supplements and fortified foods",0.9961
+389,other food product / mixed,0.3184
+390,"nuts, nut products and seeds",0.9146
+391,fats and oils,0.7757
+392,"nuts, nut products and seeds",0.9947
+393,fish and fish products,1.0
+394,meat and meat products (other than poultry),0.8639
+395,cereals and bakery products,0.9281
+396,fruits and vegetables,0.5359
+397,fruits and vegetables,0.512
+398,prepared dishes and snacks,0.5227
+399,fruits and vegetables,0.9994
+400,fruits and vegetables,0.9778
+401,poultry meat and poultry meat products,1.0
+402,"dietetic foods, food supplements and fortified foods",0.9998
+403,fruits and vegetables,1.0
+404,milk and milk products,0.9994
+405,fruits and vegetables,1.0
+406,"dietetic foods, food supplements and fortified foods",0.9944
+407,feed materials,0.4832
+408,fruits and vegetables,0.9386
+409,fruits and vegetables,0.9921
+410,prepared dishes and snacks,0.3562
+411,confectionery,0.9996
+412,fruits and vegetables,0.9999
+413,fruits and vegetables,0.8961
+414,"dietetic foods, food supplements and fortified foods",0.9914
+415,"dietetic foods, food supplements and fortified foods",0.9919
+416,fats and oils,0.9987
+417,fruits and vegetables,0.9999
+418,fruits and vegetables,0.9999
+419,food contact materials,1.0
+420,"dietetic foods, food supplements and fortified foods",0.9975
+421,food contact materials,0.9977
+422,feed materials,0.9109
+423,bivalve molluscs and products thereof,0.9999
+424,poultry meat and poultry meat products,0.996
+425,fruits and vegetables,1.0
+426,fruits and vegetables,0.9728
+427,milk and milk products,1.0
+428,poultry meat and poultry meat products,0.9727
+429,feed materials,0.8332
+430,"dietetic foods, food supplements and fortified foods",0.9962
+431,fruits and vegetables,0.9991
+432,fruits and vegetables,0.9998
+433,food contact materials,0.9848
+434,poultry meat and poultry meat products,1.0
+435,herbs and spices,0.7357
+436,cereals and bakery products,0.9878
+437,fruits and vegetables,0.9976
+438,meat and meat products (other than poultry),0.9997
+439,meat and meat products (other than poultry),1.0
+440,fruits and vegetables,0.9998
+441,feed materials,0.753
+442,fruits and vegetables,0.9988
+443,other food product / mixed,0.5665
+444,fruits and vegetables,0.9997
+445,herbs and spices,0.5899
+446,"dietetic foods, food supplements and fortified foods",0.7616
+447,feed materials,0.5057
+448,fats and oils,0.995
+449,fruits and vegetables,0.9995
+450,milk and milk products,0.9766
+451,food contact materials,1.0
+452,poultry meat and poultry meat products,0.9864
+453,prepared dishes and snacks,0.369
+454,"nuts, nut products and seeds",0.8486
+455,"cocoa and cocoa preparations, coffee and tea",0.9333
+456,poultry meat and poultry meat products,0.9712
+457,bivalve molluscs and products thereof,0.9999
+458,fruits and vegetables,1.0
+459,confectionery,0.9957
+460,"dietetic foods, food supplements and fortified foods",0.5131
+461,feed materials,0.9946
+462,animal by-products,0.4282
+463,milk and milk products,0.9555
+464,fruits and vegetables,0.9197
+465,fruits and vegetables,0.9999
+466,meat and meat products (other than poultry),0.9994
+467,bivalve molluscs and products thereof,0.9995
+468,"dietetic foods, food supplements and fortified foods",0.9789
+469,herbs and spices,0.9922
+470,fruits and vegetables,0.9998
+471,fruits and vegetables,0.9993
+472,fruits and vegetables,0.9997
+473,other food product / mixed,0.8473
+474,"dietetic foods, food supplements and fortified foods",0.9971
+475,other food product / mixed,0.4301
+476,confectionery,0.6266
+477,fruits and vegetables,0.9999
+478,crustaceans and products thereof,0.9427
+479,fruits and vegetables,0.9999
+480,fruits and vegetables,0.9992
+481,"nuts, nut products and seeds",0.8986
+482,poultry meat and poultry meat products,0.9948
+483,poultry meat and poultry meat products,1.0
+484,milk and milk products,0.9321
+485,bivalve molluscs and products thereof,0.9981
+486,other food product / mixed,0.7475
+487,fruits and vegetables,0.9998
+488,fruits and vegetables,0.9911
+489,poultry meat and poultry meat products,0.9768
+490,fruits and vegetables,0.9999
+491,confectionery,0.9972
+492,fruits and vegetables,1.0
+493,crustaceans and products thereof,0.9059
+494,milk and milk products,0.9929
+495,"dietetic foods, food supplements and fortified foods",0.9996
+496,cereals and bakery products,0.4085
+497,other food product / mixed,0.9034
+498,poultry meat and poultry meat products,0.9806
+499,other food product / mixed,0.5292
+500,meat and meat products (other than poultry),1.0
+501,"soups, broths, sauces and condiments",0.4774
+502,prepared dishes and snacks,0.7079
+503,prepared dishes and snacks,0.895
+504,meat and meat products (other than poultry),1.0
+505,fruits and vegetables,1.0
+506,"nuts, nut products and seeds",0.9844
+507,other food product / mixed,0.3171
+508,fruits and vegetables,0.9914
+509,fats and oils,0.9987
+510,"cocoa and cocoa preparations, coffee and tea",0.9633
+511,feed materials,0.5787
+512,fruits and vegetables,0.9888
+513,"cocoa and cocoa preparations, coffee and tea",0.7293
+514,fruits and vegetables,0.9719
+515,"cocoa and cocoa preparations, coffee and tea",0.5048
+516,"dietetic foods, food supplements and fortified foods",0.9936
+517,poultry meat and poultry meat products,1.0
+518,"nuts, nut products and seeds",0.9843
+519,bivalve molluscs and products thereof,0.9798
+520,food contact materials,1.0
+521,fruits and vegetables,0.9996
+522,meat and meat products (other than poultry),0.9996
+523,poultry meat and poultry meat products,0.9985
+524,fats and oils,0.9675
+525,meat and meat products (other than poultry),0.9703
+526,fruits and vegetables,0.9992
+527,bivalve molluscs and products thereof,0.9898
+528,cereals and bakery products,0.9975
+529,herbs and spices,0.4673
+530,feed materials,0.3622
+531,eggs and egg products,0.8873
+532,poultry meat and poultry meat products,0.9997
+533,cereals and bakery products,0.6763
+534,fruits and vegetables,0.9999
+535,fruits and vegetables,0.9999
+536,fish and fish products,0.8447
+537,milk and milk products,0.691
+538,other food product / mixed,0.5618
+539,other food product / mixed,0.5283
+540,bivalve molluscs and products thereof,1.0
+541,fruits and vegetables,0.864
+542,cereals and bakery products,0.7237
+543,poultry meat and poultry meat products,0.9993
+544,"soups, broths, sauces and condiments",0.7456
+545,food contact materials,1.0
+546,poultry meat and poultry meat products,0.9881
+547,prepared dishes and snacks,0.9811
+548,food contact materials,1.0
+549,meat and meat products (other than poultry),0.9994
+550,"dietetic foods, food supplements and fortified foods",0.9906
+551,honey and royal jelly,0.9809
+552,crustaceans and products thereof,0.9931
+553,"nuts, nut products and seeds",0.9927
+554,meat and meat products (other than poultry),1.0
+555,fish and fish products,0.9987
+556,confectionery,0.736
+557,prepared dishes and snacks,0.5877
+558,meat and meat products (other than poultry),1.0
+559,meat and meat products (other than poultry),1.0
+560,meat and meat products (other than poultry),1.0
+561,"cocoa and cocoa preparations, coffee and tea",0.9925
+562,fruits and vegetables,0.9997
+563,herbs and spices,0.8409
+564,"nuts, nut products and seeds",0.9205
+565,poultry meat and poultry meat products,0.9996
+566,meat and meat products (other than poultry),0.9999
+567,meat and meat products (other than poultry),1.0
+568,non-alcoholic beverages,0.9997
+569,poultry meat and poultry meat products,0.949
+570,"nuts, nut products and seeds",0.9929
+571,herbs and spices,0.9853
+572,poultry meat and poultry meat products,0.9992
+573,poultry meat and poultry meat products,0.9998
+574,food contact materials,1.0
+575,"cocoa and cocoa preparations, coffee and tea",0.746
+576,prepared dishes and snacks,0.9141
+577,prepared dishes and snacks,0.5347
+578,fruits and vegetables,0.9988
+579,fruits and vegetables,0.8824
+580,milk and milk products,0.9998
+581,fruits and vegetables,0.9847
+582,food contact materials,0.8917
+583,poultry meat and poultry meat products,0.9855
+584,fruits and vegetables,0.9962
+585,fruits and vegetables,0.5423
+586,bivalve molluscs and products thereof,0.9995
+587,poultry meat and poultry meat products,0.9998
+588,milk and milk products,0.8823
+589,fruits and vegetables,0.9815
+590,fruits and vegetables,0.9866
+591,meat and meat products (other than poultry),0.9836
+592,cephalopods and products thereof,0.6431
+593,cereals and bakery products,0.9996
+594,herbs and spices,0.8971
+595,"cocoa and cocoa preparations, coffee and tea",0.4931
+596,prepared dishes and snacks,0.9745
+597,meat and meat products (other than poultry),0.9993
+598,poultry meat and poultry meat products,0.9881
+599,poultry meat and poultry meat products,0.9723
+600,feed materials,0.9943
+601,fruits and vegetables,1.0
+602,meat and meat products (other than poultry),0.8005
+603,fruits and vegetables,0.989
+604,meat and meat products (other than poultry),0.999
+605,herbs and spices,0.9803
+606,cereals and bakery products,0.9401
+607,poultry meat and poultry meat products,0.9379
+608,cereals and bakery products,0.6879
+609,fruits and vegetables,0.9994
+610,fats and oils,0.9996
+611,bivalve molluscs and products thereof,0.9997
+612,fish and fish products,0.9998
+613,feed materials,0.7801
+614,confectionery,0.9295
+615,fruits and vegetables,0.9834
+616,poultry meat and poultry meat products,0.9915
+617,food contact materials,1.0
+618,"cocoa and cocoa preparations, coffee and tea",0.9998
+619,cereals and bakery products,0.9263
+620,poultry meat and poultry meat products,0.9982
+621,bivalve molluscs and products thereof,0.998
+622,"cocoa and cocoa preparations, coffee and tea",0.8768
+623,meat and meat products (other than poultry),0.9988
+624,herbs and spices,0.9975
+625,fish and fish products,0.8326
+626,fruits and vegetables,0.9996
+627,milk and milk products,0.7539
+628,feed materials,0.541
+629,ices and desserts,0.9983
+630,compound feeds,0.8633
+631,confectionery,0.8929
+632,fruits and vegetables,0.9996
+633,fruits and vegetables,1.0
+634,"nuts, nut products and seeds",0.9899
+635,fruits and vegetables,0.9998
+636,cereals and bakery products,0.73
+637,"cocoa and cocoa preparations, coffee and tea",0.9858
+638,fats and oils,0.949
+639,non-alcoholic beverages,0.9999
+640,bivalve molluscs and products thereof,1.0
+641,milk and milk products,1.0
+642,cephalopods and products thereof,0.9634
+643,bivalve molluscs and products thereof,0.9994
+644,pet food,0.8463
+645,fruits and vegetables,0.9993
+646,food contact materials,0.77
+647,food contact materials,0.9979
+648,other food product / mixed,0.6176
+649,poultry meat and poultry meat products,0.9998
+650,"dietetic foods, food supplements and fortified foods",0.7027
+651,milk and milk products,0.9968
+652,milk and milk products,0.9994
+653,other food product / mixed,0.6958
+654,fruits and vegetables,0.9441
+655,cereals and bakery products,0.7206
+656,"nuts, nut products and seeds",0.9892
+657,other food product / mixed,0.8584
+658,fruits and vegetables,0.9999
+659,fish and fish products,0.9684
+660,prepared dishes and snacks,0.9928
+661,fruits and vegetables,0.999
+662,cereals and bakery products,0.973
+663,herbs and spices,0.9063
+664,fruits and vegetables,0.9814
+665,prepared dishes and snacks,0.7614
+666,fruits and vegetables,0.9998
+667,other food product / mixed,0.4286
+668,poultry meat and poultry meat products,0.9096
+669,milk and milk products,0.993
+670,"dietetic foods, food supplements and fortified foods",0.9944
+671,poultry meat and poultry meat products,0.997
+672,milk and milk products,0.9999
+673,crustaceans and products thereof,0.9662
+674,"dietetic foods, food supplements and fortified foods",0.7003
+675,confectionery,0.9985
+676,meat and meat products (other than poultry),0.9985
+677,poultry meat and poultry meat products,0.9711
+678,cereals and bakery products,0.7476
+679,fruits and vegetables,0.9994
+680,fruits and vegetables,0.569
+681,fish and fish products,0.9994
+682,fruits and vegetables,0.9617
+683,"dietetic foods, food supplements and fortified foods",0.9985
+684,fruits and vegetables,0.9998
+685,fruits and vegetables,1.0
+686,fruits and vegetables,0.9484
+687,meat and meat products (other than poultry),1.0
+688,meat and meat products (other than poultry),1.0
+689,"dietetic foods, food supplements and fortified foods",0.9998
+690,"dietetic foods, food supplements and fortified foods",0.9996
+691,non-alcoholic beverages,0.9947
+692,poultry meat and poultry meat products,0.901
+693,food contact materials,1.0
+694,fruits and vegetables,0.9824
+695,other food product / mixed,0.2409
+696,fruits and vegetables,0.9613
+697,meat and meat products (other than poultry),0.9981
+698,fruits and vegetables,0.6609
+699,"soups, broths, sauces and condiments",0.6998
+700,poultry meat and poultry meat products,0.9988
+701,fruits and vegetables,0.4651
+702,"dietetic foods, food supplements and fortified foods",0.9968
+703,"nuts, nut products and seeds",0.9951
+704,meat and meat products (other than poultry),1.0
+705,"nuts, nut products and seeds",0.9971
+706,fruits and vegetables,0.9998
+707,fruits and vegetables,0.9998
+708,fruits and vegetables,0.9998
+709,meat and meat products (other than poultry),1.0
+710,"dietetic foods, food supplements and fortified foods",0.9678
+711,fruits and vegetables,0.5362
+712,"nuts, nut products and seeds",0.9032
+713,fruits and vegetables,0.9711
+714,fruits and vegetables,0.9998
+715,poultry meat and poultry meat products,0.9991
+716,fruits and vegetables,0.5537
+717,meat and meat products (other than poultry),0.9997
+718,fruits and vegetables,0.9815
+719,ices and desserts,0.7697
+720,"cocoa and cocoa preparations, coffee and tea",0.9028
+721,food contact materials,1.0
+722,fruits and vegetables,0.998
+723,fish and fish products,0.3271
+724,milk and milk products,0.9691
+725,fruits and vegetables,0.9817
+726,herbs and spices,0.9592
+727,herbs and spices,0.9424
+728,meat and meat products (other than poultry),0.5261
+729,cereals and bakery products,0.9412
+730,"dietetic foods, food supplements and fortified foods",0.9971
+731,meat and meat products (other than poultry),0.9998
+732,fruits and vegetables,0.3377
+733,poultry meat and poultry meat products,0.9525
+734,fruits and vegetables,0.9745
+735,fruits and vegetables,0.9614
+736,feed materials,0.9994
+737,bivalve molluscs and products thereof,0.6586
+738,prepared dishes and snacks,0.968
+739,feed materials,0.854
+740,fruits and vegetables,0.9997
+741,"dietetic foods, food supplements and fortified foods",0.9963
+742,"cocoa and cocoa preparations, coffee and tea",0.8535
+743,eggs and egg products,0.9956
+744,"cocoa and cocoa preparations, coffee and tea",0.9494
+745,food contact materials,1.0
+746,"nuts, nut products and seeds",0.9942
+747,"nuts, nut products and seeds",0.6204
+748,fruits and vegetables,0.9959
+749,fruits and vegetables,0.7623
+750,fruits and vegetables,0.9999
+751,fruits and vegetables,0.9999
+752,confectionery,0.5648
+753,pet food,0.9819
+754,poultry meat and poultry meat products,0.9773
+755,fruits and vegetables,1.0
+756,fruits and vegetables,0.9995
+757,"dietetic foods, food supplements and fortified foods",0.9977
+758,poultry meat and poultry meat products,0.9901
+759,crustaceans and products thereof,0.8323
+760,feed materials,0.9881
+761,crustaceans and products thereof,0.4926
+762,bivalve molluscs and products thereof,0.9597
+763,meat and meat products (other than poultry),0.9999
+764,herbs and spices,0.4604
+765,pet food,0.9878
+766,"nuts, nut products and seeds",0.9069
+767,other food product / mixed,0.9664
+768,fish and fish products,0.9977
+769,confectionery,0.8706
+770,other food product / mixed,0.7788
+771,poultry meat and poultry meat products,0.9978
+772,"dietetic foods, food supplements and fortified foods",0.997
+773,fruits and vegetables,0.9995
+774,"nuts, nut products and seeds",0.9781
+775,confectionery,0.9974
+776,meat and meat products (other than poultry),0.9999
+777,meat and meat products (other than poultry),0.9956
+778,poultry meat and poultry meat products,0.9341
+779,fruits and vegetables,0.9699
+780,crustaceans and products thereof,0.9962
+781,meat and meat products (other than poultry),1.0
+782,fruits and vegetables,0.9981
+783,cereals and bakery products,0.6309
+784,fruits and vegetables,1.0
+785,cereals and bakery products,0.9997
+786,cereals and bakery products,0.9417
+787,meat and meat products (other than poultry),0.9997
+788,fruits and vegetables,0.9892
+789,poultry meat and poultry meat products,0.9986
+790,confectionery,0.9857
+791,fruits and vegetables,0.7623
+792,"dietetic foods, food supplements and fortified foods",0.9987
+793,"nuts, nut products and seeds",0.9983
+794,"nuts, nut products and seeds",0.9675
+795,fruits and vegetables,0.9998
+796,fruits and vegetables,1.0
+797,"nuts, nut products and seeds",0.9898
+798,other food product / mixed,0.4251
+799,eggs and egg products,1.0
+800,fruits and vegetables,1.0
+801,"nuts, nut products and seeds",0.9864
+802,poultry meat and poultry meat products,0.9948
+803,confectionery,0.9986
+804,"nuts, nut products and seeds",0.9941
+805,"dietetic foods, food supplements and fortified foods",0.8436
+806,fruits and vegetables,0.999
+807,poultry meat and poultry meat products,0.9876
+808,feed materials,0.6435
+809,poultry meat and poultry meat products,0.9843
+810,herbs and spices,0.849
+811,"dietetic foods, food supplements and fortified foods",0.9998
+812,other food product / mixed,0.8054
+813,prepared dishes and snacks,0.5929
+814,poultry meat and poultry meat products,0.9972
+815,crustaceans and products thereof,0.9862
+816,fish and fish products,0.9999
+817,fats and oils,0.9955
+818,fruits and vegetables,0.9981
+819,"dietetic foods, food supplements and fortified foods",0.9984
+820,herbs and spices,0.5879
+821,bivalve molluscs and products thereof,0.96
+822,confectionery,0.9956
+823,confectionery,0.7433
+824,fruits and vegetables,1.0
+825,cereals and bakery products,0.9969
+826,cereals and bakery products,0.9974
+827,prepared dishes and snacks,0.9319
+828,poultry meat and poultry meat products,0.7521
+829,bivalve molluscs and products thereof,0.9999
+830,"nuts, nut products and seeds",0.981
+831,fruits and vegetables,0.9723
+832,bivalve molluscs and products thereof,0.9997
+833,prepared dishes and snacks,0.5967
+834,cereals and bakery products,0.99
+835,fruits and vegetables,0.9964
+836,"nuts, nut products and seeds",0.9995
+837,fruits and vegetables,0.571
+838,fruits and vegetables,0.9988
+839,fruits and vegetables,0.9979
+840,fruits and vegetables,0.9847
+841,meat and meat products (other than poultry),0.5776
+842,fruits and vegetables,0.8863
+843,fish and fish products,0.9991
+844,fruits and vegetables,0.9869
+845,fruits and vegetables,0.8723
+846,cereals and bakery products,0.9476
+847,meat and meat products (other than poultry),0.781
+848,cereals and bakery products,0.9896
+849,fruits and vegetables,0.9998
+850,fruits and vegetables,0.8298
+851,fruits and vegetables,0.9999
+852,"dietetic foods, food supplements and fortified foods",0.9997
+853,"dietetic foods, food supplements and fortified foods",0.9997
+854,pet food,0.9308
+855,food contact materials,1.0
+856,wine,0.9651
+857,fruits and vegetables,0.9999
+858,"nuts, nut products and seeds",0.9607
+859,pet food,0.6881
+860,fruits and vegetables,0.9949
+861,poultry meat and poultry meat products,0.9997
+862,food contact materials,1.0
+863,crustaceans and products thereof,0.9996
+864,meat and meat products (other than poultry),0.6812
+865,fish and fish products,0.9999
+866,"dietetic foods, food supplements and fortified foods",0.9988
+867,"dietetic foods, food supplements and fortified foods",0.9996
+868,fruits and vegetables,0.9465
+869,food contact materials,1.0
+870,"nuts, nut products and seeds",0.9927
+871,confectionery,0.5004
+872,"nuts, nut products and seeds",0.9846
+873,cereals and bakery products,0.869
+874,milk and milk products,0.9993
+875,prepared dishes and snacks,0.5127
+876,meat and meat products (other than poultry),0.7785
+877,"dietetic foods, food supplements and fortified foods",0.9766
+878,bivalve molluscs and products thereof,0.9999
+879,meat and meat products (other than poultry),0.9987
+880,"nuts, nut products and seeds",0.9898
+881,fruits and vegetables,0.9038
+882,milk and milk products,0.9999
+883,crustaceans and products thereof,0.8872
+884,cephalopods and products thereof,0.9533
+885,meat and meat products (other than poultry),1.0
+886,"cocoa and cocoa preparations, coffee and tea",0.2723
+887,confectionery,0.5853
+888,"dietetic foods, food supplements and fortified foods",0.9844
+889,fruits and vegetables,0.434
+890,herbs and spices,0.9444
+891,prepared dishes and snacks,0.6414
+892,milk and milk products,0.9131
+893,fish and fish products,1.0
+894,cereals and bakery products,0.9569
+895,fish and fish products,0.3801
+896,"dietetic foods, food supplements and fortified foods",0.4777
+897,fruits and vegetables,1.0
+898,prepared dishes and snacks,0.5437
+899,"nuts, nut products and seeds",0.9849
+900,food additives and flavourings,0.6973
+901,fruits and vegetables,0.9877
+902,other food product / mixed,0.3834
+903,poultry meat and poultry meat products,0.9999
+904,meat and meat products (other than poultry),0.9993
+905,cereals and bakery products,0.9989
+906,compound feeds,0.9695
+907,eggs and egg products,0.9995
+908,meat and meat products (other than poultry),1.0
+909,fruits and vegetables,0.9968
+910,food contact materials,1.0
+911,"soups, broths, sauces and condiments",0.4472
+912,poultry meat and poultry meat products,0.9095
+913,confectionery,0.969
+914,non-alcoholic beverages,0.992
+915,"dietetic foods, food supplements and fortified foods",0.3276
+916,food contact materials,0.9981
+917,eggs and egg products,0.9966
+918,fruits and vegetables,0.9998
+919,"nuts, nut products and seeds",0.9741
+920,fruits and vegetables,0.5897
+921,fruits and vegetables,0.985
+922,meat and meat products (other than poultry),0.9995
+923,meat and meat products (other than poultry),0.9999
+924,"nuts, nut products and seeds",0.9034
+925,fruits and vegetables,0.7139
+926,feed materials,0.9934
+927,food additives and flavourings,0.9352
+928,feed materials,0.9976
+929,food contact materials,1.0
+930,"dietetic foods, food supplements and fortified foods",0.9922
+931,fish and fish products,0.9995
+932,food contact materials,1.0
+933,meat and meat products (other than poultry),0.9999
+934,fish and fish products,1.0
+935,poultry meat and poultry meat products,0.991
+936,fruits and vegetables,0.9992
+937,fish and fish products,0.9999
+938,prepared dishes and snacks,0.9525
+939,poultry meat and poultry meat products,0.9998
+940,eggs and egg products,0.9903
+941,eggs and egg products,0.9999
+942,"nuts, nut products and seeds",0.5241
+943,feed materials,0.993
+944,poultry meat and poultry meat products,0.9997
+945,fruits and vegetables,0.9946
+946,"dietetic foods, food supplements and fortified foods",0.6867
+947,meat and meat products (other than poultry),0.9987
+948,pet food,0.9957
+949,fruits and vegetables,0.9484
+950,prepared dishes and snacks,0.4522
+951,fats and oils,0.9834
+952,milk and milk products,0.9991
+953,bivalve molluscs and products thereof,0.9279
+954,poultry meat and poultry meat products,0.9993
+955,food contact materials,0.9969
+956,cereals and bakery products,0.4498
+957,prepared dishes and snacks,0.9806
+958,fruits and vegetables,0.9997
+959,"nuts, nut products and seeds",0.8667
+960,cereals and bakery products,0.6467
+961,compound feeds,0.5437
+962,"nuts, nut products and seeds",0.8915
+963,pet food,0.9776
+964,herbs and spices,0.9685
+965,cereals and bakery products,0.9343
+966,fruits and vegetables,0.4938
+967,confectionery,0.9778
+968,cereals and bakery products,0.9384
+969,meat and meat products (other than poultry),0.8812
+970,confectionery,0.9888
+971,"nuts, nut products and seeds",0.9468
+972,milk and milk products,0.9927
+973,"dietetic foods, food supplements and fortified foods",0.8843
+974,prepared dishes and snacks,0.9722
+975,poultry meat and poultry meat products,0.7309
+976,milk and milk products,0.9992
+977,"nuts, nut products and seeds",0.9976
+978,"dietetic foods, food supplements and fortified foods",0.995
+979,"dietetic foods, food supplements and fortified foods",0.5959
+980,meat and meat products (other than poultry),0.9999
+981,feed materials,0.7249
+982,"nuts, nut products and seeds",0.9608
+983,fruits and vegetables,0.9967
+984,poultry meat and poultry meat products,0.9997
+985,pet food,0.9245
+986,herbs and spices,0.9531
+987,fish and fish products,0.9957
+988,meat and meat products (other than poultry),0.9999
+989,poultry meat and poultry meat products,0.9998
+990,poultry meat and poultry meat products,0.9982
+991,poultry meat and poultry meat products,0.9975
+992,fruits and vegetables,0.5688
+993,fruits and vegetables,0.9395
+994,cereals and bakery products,0.9996
+995,"nuts, nut products and seeds",0.9847
+996,alcoholic beverages,0.9373
+997,cereals and bakery products,0.4393
+998,milk and milk products,0.995
+999,confectionery,0.535
+1000,feed materials,0.7282
+1001,food contact materials,0.9999
+1002,poultry meat and poultry meat products,0.9396
+1003,feed materials,0.9989
+1004,other food product / mixed,0.5194
+1005,fruits and vegetables,0.9994
+1006,fats and oils,0.9746
+1007,fruits and vegetables,0.9999
+1008,feed materials,0.9981
+1009,fruits and vegetables,0.9999
+1010,confectionery,0.9873
+1011,fruits and vegetables,0.9999
+1012,fruits and vegetables,0.9563
+1013,confectionery,0.9873
+1014,feed materials,0.9998
+1015,crustaceans and products thereof,0.9214
+1016,non-alcoholic beverages,0.9994
+1017,fruits and vegetables,0.9879
+1018,fruits and vegetables,0.8173
+1019,milk and milk products,0.7913
+1020,bivalve molluscs and products thereof,0.9999
+1021,fruits and vegetables,1.0
+1022,confectionery,0.9991
+1023,milk and milk products,0.8805
+1024,meat and meat products (other than poultry),0.7617
+1025,prepared dishes and snacks,0.9095
+1026,milk and milk products,0.7044
+1027,food contact materials,1.0
+1028,fruits and vegetables,0.9933
+1029,cereals and bakery products,0.6305
+1030,"dietetic foods, food supplements and fortified foods",0.97
+1031,fish and fish products,0.9995
+1032,"soups, broths, sauces and condiments",0.9514
+1033,wine,0.9946
+1034,cereals and bakery products,0.9908
+1035,cereals and bakery products,0.7668
+1036,other food product / mixed,0.3772
+1037,fruits and vegetables,0.9671
+1038,fruits and vegetables,0.9999
+1039,fruits and vegetables,1.0
+1040,poultry meat and poultry meat products,0.9969
+1041,fruits and vegetables,1.0
+1042,confectionery,0.8789
+1043,fish and fish products,0.9981
+1044,fruits and vegetables,0.9997
+1045,fruits and vegetables,0.9997
+1046,"nuts, nut products and seeds",0.9414
+1047,milk and milk products,0.9989
+1048,confectionery,0.983
+1049,feed materials,0.9997
+1050,eggs and egg products,0.9762
+1051,"nuts, nut products and seeds",0.995
+1052,fish and fish products,0.9746
+1053,other food product / mixed,0.5923
+1054,"dietetic foods, food supplements and fortified foods",0.9984
+1055,cereals and bakery products,0.9259
+1056,fruits and vegetables,0.9479
+1057,food additives and flavourings,0.428
+1058,ices and desserts,0.9148
+1059,cereals and bakery products,0.9246
+1060,poultry meat and poultry meat products,0.9994
+1061,confectionery,0.9971
+1062,fruits and vegetables,0.9999
+1063,fish and fish products,0.9995
+1064,non-alcoholic beverages,0.702
+1065,"cocoa and cocoa preparations, coffee and tea",0.9199
+1066,"dietetic foods, food supplements and fortified foods",0.9992
+1067,poultry meat and poultry meat products,0.9987
+1068,bivalve molluscs and products thereof,0.9788
+1069,meat and meat products (other than poultry),0.9917
+1070,cereals and bakery products,0.9726
+1071,other food product / mixed,0.8908
+1072,fruits and vegetables,0.9972
+1073,cereals and bakery products,0.9972
+1074,prepared dishes and snacks,0.4237
+1075,fruits and vegetables,0.9996
+1076,fish and fish products,0.9996
+1077,milk and milk products,0.6863
+1078,"cocoa and cocoa preparations, coffee and tea",0.9972
+1079,fish and fish products,0.5008
+1080,fish and fish products,1.0
+1081,confectionery,0.9404
+1082,fish and fish products,0.997
+1083,milk and milk products,0.9998
+1084,prepared dishes and snacks,0.5137
+1085,herbs and spices,0.676
+1086,fruits and vegetables,0.999
+1087,non-alcoholic beverages,0.8929
+1088,milk and milk products,0.9993
+1089,eggs and egg products,0.9999
+1090,herbs and spices,0.8951
+1091,"nuts, nut products and seeds",0.9884
+1092,poultry meat and poultry meat products,0.9999
+1093,fruits and vegetables,1.0
+1094,crustaceans and products thereof,0.9972
+1095,"cocoa and cocoa preparations, coffee and tea",0.8553
+1096,fruits and vegetables,0.9998
+1097,fruits and vegetables,0.9997
+1098,"nuts, nut products and seeds",0.9713
+1099,"soups, broths, sauces and condiments",0.6217
+1100,milk and milk products,0.9998
+1101,fruits and vegetables,0.9999
+1102,meat and meat products (other than poultry),1.0
+1103,poultry meat and poultry meat products,1.0
+1104,"cocoa and cocoa preparations, coffee and tea",0.9672
+1105,fruits and vegetables,1.0
+1106,fruits and vegetables,0.9981
+1107,fruits and vegetables,1.0
+1108,fruits and vegetables,0.9997
+1109,fruits and vegetables,0.9981
+1110,fruits and vegetables,0.9919
+1111,fish and fish products,0.9999
+1112,fruits and vegetables,0.9988
+1113,non-alcoholic beverages,0.9854
+1114,cereals and bakery products,0.8922
+1115,herbs and spices,0.9938
+1116,"nuts, nut products and seeds",0.9275
+1117,fruits and vegetables,1.0
+1118,herbs and spices,0.954
+1119,"dietetic foods, food supplements and fortified foods",0.9854
+1120,herbs and spices,0.9685
+1121,feed materials,0.637
+1122,fish and fish products,0.9999
+1123,meat and meat products (other than poultry),0.9988
+1124,milk and milk products,0.9991
+1125,herbs and spices,0.736
+1126,"dietetic foods, food supplements and fortified foods",0.9999
+1127,"cocoa and cocoa preparations, coffee and tea",0.9725
+1128,"dietetic foods, food supplements and fortified foods",0.9994
+1129,fruits and vegetables,0.9994
+1130,fruits and vegetables,0.9965
+1131,poultry meat and poultry meat products,0.9998
+1132,meat and meat products (other than poultry),0.9999
+1133,"nuts, nut products and seeds",0.9551
+1134,"cocoa and cocoa preparations, coffee and tea",0.9628
+1135,fruits and vegetables,0.9903
+1136,herbs and spices,0.9682
+1137,"dietetic foods, food supplements and fortified foods",0.9884
+1138,other food product / mixed,0.5678
+1139,poultry meat and poultry meat products,0.9997
+1140,"nuts, nut products and seeds",0.9845
+1141,"nuts, nut products and seeds",0.9983
+1142,fish and fish products,0.9996
+1143,"cocoa and cocoa preparations, coffee and tea",0.9861
+1144,fruits and vegetables,0.9985
+1145,prepared dishes and snacks,0.9645
+1146,cereals and bakery products,0.7626
+1147,"nuts, nut products and seeds",0.8228
+1148,herbs and spices,0.8392
+1149,meat and meat products (other than poultry),0.9408
+1150,poultry meat and poultry meat products,0.9997
+1151,cereals and bakery products,0.9633
+1152,"dietetic foods, food supplements and fortified foods",0.5028
+1153,meat and meat products (other than poultry),1.0
+1154,poultry meat and poultry meat products,0.9786
+1155,meat and meat products (other than poultry),0.7605
+1156,"cocoa and cocoa preparations, coffee and tea",0.9947
+1157,"cocoa and cocoa preparations, coffee and tea",0.9704
+1158,"nuts, nut products and seeds",0.9755
+1159,crustaceans and products thereof,0.9994
+1160,meat and meat products (other than poultry),0.9999
+1161,cereals and bakery products,0.9931
+1162,fruits and vegetables,0.8201
+1163,feed materials,0.9781
+1164,fruits and vegetables,0.9999
+1165,confectionery,0.9149
+1166,"nuts, nut products and seeds",0.9755
+1167,fruits and vegetables,1.0
+1168,"dietetic foods, food supplements and fortified foods",0.9994
+1169,fish and fish products,0.9998
+1170,cereals and bakery products,0.9993
+1171,meat and meat products (other than poultry),1.0
+1172,food contact materials,1.0
+1173,prepared dishes and snacks,0.6897
+1174,prepared dishes and snacks,0.9921
+1175,confectionery,0.9869
+1176,"nuts, nut products and seeds",0.9755
+1177,prepared dishes and snacks,0.6569
+1178,other food product / mixed,0.6388
+1179,fruits and vegetables,0.994
+1180,poultry meat and poultry meat products,0.9977
+1181,bivalve molluscs and products thereof,0.9995
+1182,meat and meat products (other than poultry),0.9998
+1183,crustaceans and products thereof,0.9996
+1184,food contact materials,1.0
+1185,poultry meat and poultry meat products,0.9999
+1186,poultry meat and poultry meat products,0.9895
+1187,cereals and bakery products,0.9658
+1188,crustaceans and products thereof,0.9936
+1189,"nuts, nut products and seeds",0.9741
+1190,fruits and vegetables,0.9295
+1191,cereals and bakery products,0.4982
+1192,herbs and spices,0.9957
+1193,fruits and vegetables,1.0
+1194,"dietetic foods, food supplements and fortified foods",0.8611
+1195,crustaceans and products thereof,0.9992
+1196,"nuts, nut products and seeds",0.9979
+1197,prepared dishes and snacks,0.6362
+1198,fruits and vegetables,0.8842
+1199,pet food,0.9932
+1200,prepared dishes and snacks,0.7382
+1201,"dietetic foods, food supplements and fortified foods",0.9586
+1202,cereals and bakery products,0.9348
+1203,prepared dishes and snacks,0.8787
+1204,"nuts, nut products and seeds",0.6664
+1205,fruits and vegetables,1.0
+1206,meat and meat products (other than poultry),0.9995
+1207,bivalve molluscs and products thereof,0.999
+1208,fruits and vegetables,1.0
+1209,fruits and vegetables,0.9998
+1210,fruits and vegetables,1.0
+1211,"nuts, nut products and seeds",0.9935
+1212,"cocoa and cocoa preparations, coffee and tea",0.8924
+1213,fish and fish products,0.9976
+1214,"nuts, nut products and seeds",0.9922
+1215,cereals and bakery products,0.4217
+1216,"nuts, nut products and seeds",0.9854
+1217,fruits and vegetables,0.9999
+1218,feed materials,1.0
+1219,"dietetic foods, food supplements and fortified foods",0.9994
+1220,"dietetic foods, food supplements and fortified foods",0.9966
+1221,fish and fish products,0.9999
+1222,"cocoa and cocoa preparations, coffee and tea",0.9752
+1223,fruits and vegetables,0.683
+1224,meat and meat products (other than poultry),1.0
+1225,fruits and vegetables,0.9998
+1226,cereals and bakery products,0.9128
+1227,milk and milk products,0.9978
+1228,"nuts, nut products and seeds",0.9875
+1229,"dietetic foods, food supplements and fortified foods",0.5622
+1230,"nuts, nut products and seeds",0.6563
+1231,fruits and vegetables,0.9966
+1232,cereals and bakery products,0.977
+1233,poultry meat and poultry meat products,0.9981
+1234,fruits and vegetables,0.9997
+1235,poultry meat and poultry meat products,0.9989
+1236,feed materials,0.8412
+1237,poultry meat and poultry meat products,0.9167
+1238,cereals and bakery products,0.996
+1239,cereals and bakery products,0.8666
+1240,"dietetic foods, food supplements and fortified foods",0.9971
+1241,other food product / mixed,0.922
+1242,feed materials,0.9741
+1243,meat and meat products (other than poultry),1.0
+1244,bivalve molluscs and products thereof,0.9808
+1245,herbs and spices,0.9464
+1246,"nuts, nut products and seeds",0.9647
+1247,fruits and vegetables,0.9989
+1248,food contact materials,1.0
+1249,fruits and vegetables,0.7271
+1250,other food product / mixed,0.3793
+1251,prepared dishes and snacks,0.4471
+1252,cereals and bakery products,0.8761
+1253,confectionery,0.8638
+1254,"nuts, nut products and seeds",0.9924
+1255,food contact materials,1.0
+1256,"nuts, nut products and seeds",0.9925
+1257,meat and meat products (other than poultry),1.0
+1258,fish and fish products,0.9962
+1259,"nuts, nut products and seeds",0.9888
+1260,poultry meat and poultry meat products,0.9517
+1261,fruits and vegetables,0.9984
+1262,fruits and vegetables,0.9675
+1263,cereals and bakery products,0.9993
+1264,alcoholic beverages,0.3307
+1265,animal by-products,0.5318
+1266,fruits and vegetables,0.9991
+1267,fruits and vegetables,0.9999
+1268,bivalve molluscs and products thereof,0.999
+1269,feed materials,0.9936
+1270,herbs and spices,0.9859
+1271,"nuts, nut products and seeds",0.9227
+1272,feed materials,0.7369
+1273,fruits and vegetables,0.651
+1274,prepared dishes and snacks,0.612
+1275,"dietetic foods, food supplements and fortified foods",0.9866
+1276,confectionery,0.9849
+1277,"nuts, nut products and seeds",0.9905
+1278,poultry meat and poultry meat products,0.9998
+1279,"cocoa and cocoa preparations, coffee and tea",0.7164
+1280,feed materials,0.9545
+1281,fish and fish products,0.9982
+1282,meat and meat products (other than poultry),1.0
+1283,fruits and vegetables,1.0
+1284,"cocoa and cocoa preparations, coffee and tea",0.7142
+1285,herbs and spices,0.9558
+1286,fruits and vegetables,0.9999
+1287,"soups, broths, sauces and condiments",0.9783
+1288,fruits and vegetables,0.9936
+1289,"dietetic foods, food supplements and fortified foods",0.9994
+1290,fruits and vegetables,0.9964
+1291,pet food,0.7005
+1292,feed materials,0.9669
+1293,other food product / mixed,0.961
+1294,"nuts, nut products and seeds",0.9801
+1295,"nuts, nut products and seeds",0.9921
+1296,prepared dishes and snacks,0.9336
+1297,herbs and spices,0.8276
+1298,herbs and spices,0.9983
+1299,fruits and vegetables,0.9986
+1300,fruits and vegetables,0.9782
+1301,fruits and vegetables,0.9998
+1302,"cocoa and cocoa preparations, coffee and tea",0.9401
+1303,meat and meat products (other than poultry),0.9998
+1304,meat and meat products (other than poultry),0.996
+1305,fruits and vegetables,0.996
+1306,food contact materials,0.7154
+1307,"nuts, nut products and seeds",0.9977
+1308,cereals and bakery products,0.6287
+1309,"nuts, nut products and seeds",0.8658
+1310,prepared dishes and snacks,0.7285
+1311,fruits and vegetables,1.0
+1312,poultry meat and poultry meat products,0.991
+1313,fruits and vegetables,0.9978
+1314,"nuts, nut products and seeds",0.909
+1315,cereals and bakery products,0.9901
+1316,"nuts, nut products and seeds",0.9954
+1317,fruits and vegetables,0.6639
+1318,"nuts, nut products and seeds",0.3694
+1319,meat and meat products (other than poultry),0.9999
+1320,poultry meat and poultry meat products,0.9955
+1321,fats and oils,0.9983
+1322,pet food,0.9868
+1323,fruits and vegetables,1.0
+1324,compound feeds,0.5822
+1325,fruits and vegetables,1.0
+1326,bivalve molluscs and products thereof,1.0
+1327,food contact materials,1.0
+1328,"dietetic foods, food supplements and fortified foods",0.9995
+1329,pet food,0.7162
+1330,poultry meat and poultry meat products,0.9953
+1331,fruits and vegetables,0.9999
+1332,fruits and vegetables,1.0
+1333,fruits and vegetables,0.9979
+1334,cereals and bakery products,0.9987
+1335,herbs and spices,0.9182
+1336,meat and meat products (other than poultry),1.0
+1337,"dietetic foods, food supplements and fortified foods",0.876
+1338,milk and milk products,0.9999
+1339,poultry meat and poultry meat products,0.9875
+1340,meat and meat products (other than poultry),0.9999
+1341,"cocoa and cocoa preparations, coffee and tea",0.9882
+1342,prepared dishes and snacks,0.839
+1343,non-alcoholic beverages,0.9772
+1344,other food product / mixed,0.4558
+1345,fish and fish products,0.9964
+1346,"soups, broths, sauces and condiments",0.6711
+1347,other food product / mixed,0.7198
+1348,confectionery,0.9991
+1349,poultry meat and poultry meat products,0.9889
+1350,"nuts, nut products and seeds",0.9975
+1351,other food product / mixed,0.7848
+1352,bivalve molluscs and products thereof,0.4816
+1353,fats and oils,0.5142
+1354,fish and fish products,0.9982
+1355,meat and meat products (other than poultry),0.4813
+1356,prepared dishes and snacks,0.8938
+1357,fruits and vegetables,0.8422
+1358,poultry meat and poultry meat products,0.9999
+1359,meat and meat products (other than poultry),1.0
+1360,fruits and vegetables,0.9999
+1361,fruits and vegetables,1.0
+1362,fruits and vegetables,1.0
+1363,feed materials,0.781
+1364,fruits and vegetables,1.0
+1365,fruits and vegetables,0.9919
+1366,"nuts, nut products and seeds",0.7518
+1367,milk and milk products,0.8599
+1368,"nuts, nut products and seeds",0.9913
+1369,feed materials,0.633
+1370,fruits and vegetables,0.9997
+1371,fruits and vegetables,1.0
+1372,meat and meat products (other than poultry),0.6532
+1373,feed materials,0.9874
+1374,milk and milk products,1.0
+1375,food contact materials,0.7028
+1376,"dietetic foods, food supplements and fortified foods",0.996
+1377,bivalve molluscs and products thereof,0.9969
+1378,fruits and vegetables,0.9904
+1379,"nuts, nut products and seeds",0.8455
+1380,"soups, broths, sauces and condiments",0.9857
+1381,poultry meat and poultry meat products,0.9963
+1382,"nuts, nut products and seeds",0.998
+1383,"dietetic foods, food supplements and fortified foods",0.3254
+1384,milk and milk products,0.731
+1385,fruits and vegetables,0.9967
+1386,fruits and vegetables,0.9999
+1387,meat and meat products (other than poultry),0.9999
+1388,prepared dishes and snacks,0.8104
+1389,fruits and vegetables,1.0
+1390,fruits and vegetables,1.0
+1391,honey and royal jelly,0.9893
+1392,other food product / mixed,0.7747
+1393,cereals and bakery products,0.5168
+1394,feed materials,0.9125
+1395,fruits and vegetables,0.8085
+1396,poultry meat and poultry meat products,0.999
+1397,"nuts, nut products and seeds",0.9957
+1398,poultry meat and poultry meat products,0.9771
+1399,food contact materials,1.0
+1400,fruits and vegetables,0.9995
+1401,fruits and vegetables,0.9937
+1402,meat and meat products (other than poultry),0.996
+1403,"dietetic foods, food supplements and fortified foods",0.9947
+1404,cereals and bakery products,0.6392
+1405,meat and meat products (other than poultry),0.9973
+1406,fruits and vegetables,0.9999
+1407,fruits and vegetables,0.9996
+1408,fish and fish products,1.0
+1409,cereals and bakery products,0.9974
+1410,"cocoa and cocoa preparations, coffee and tea",0.996
+1411,"nuts, nut products and seeds",0.9656
+1412,fish and fish products,1.0
+1413,confectionery,0.7627
+1414,herbs and spices,0.9425
+1415,"nuts, nut products and seeds",0.9038
+1416,"nuts, nut products and seeds",0.9954
+1417,prepared dishes and snacks,0.8102
+1418,bivalve molluscs and products thereof,0.9992
+1419,cereals and bakery products,0.8911
+1420,milk and milk products,1.0
+1421,eggs and egg products,0.9999
+1422,poultry meat and poultry meat products,0.998
+1423,fish and fish products,0.9954
+1424,"nuts, nut products and seeds",0.7094
+1425,"dietetic foods, food supplements and fortified foods",0.9981
+1426,poultry meat and poultry meat products,0.9997
+1427,fruits and vegetables,0.9996
+1428,poultry meat and poultry meat products,0.9096
+1429,fats and oils,0.9769
+1430,milk and milk products,0.9505
+1431,cereals and bakery products,0.9987
+1432,feed materials,0.7119
+1433,fruits and vegetables,0.9963
+1434,meat and meat products (other than poultry),0.9926
+1435,prepared dishes and snacks,0.7165
+1436,other food product / mixed,0.9568
+1437,prepared dishes and snacks,0.6196
+1438,"nuts, nut products and seeds",0.9984
+1439,"nuts, nut products and seeds",0.762
+1440,feed materials,0.7969
+1441,"nuts, nut products and seeds",0.9976
+1442,"nuts, nut products and seeds",0.9974
+1443,poultry meat and poultry meat products,0.9997
+1444,"nuts, nut products and seeds",0.9961
+1445,bivalve molluscs and products thereof,0.9965
+1446,poultry meat and poultry meat products,0.5653
+1447,food contact materials,1.0
+1448,crustaceans and products thereof,0.9991
+1449,poultry meat and poultry meat products,0.999
+1450,meat and meat products (other than poultry),1.0
+1451,meat and meat products (other than poultry),1.0
+1452,meat and meat products (other than poultry),1.0
+1453,fish and fish products,0.9777
+1454,other food product / mixed,0.8733
+1455,fruits and vegetables,0.9985
+1456,other food product / mixed,0.8758
+1457,prepared dishes and snacks,0.4672
+1458,fruits and vegetables,0.5965
+1459,fruits and vegetables,0.999
+1460,cereals and bakery products,0.9801
+1461,cereals and bakery products,0.9913
+1462,milk and milk products,0.9998
+1463,fruits and vegetables,0.9999
+1464,"soups, broths, sauces and condiments",0.5032
+1465,fruits and vegetables,0.9888
+1466,cereals and bakery products,0.8438
+1467,"cocoa and cocoa preparations, coffee and tea",0.9996
+1468,pet food,0.9996
+1469,"nuts, nut products and seeds",0.4609
+1470,confectionery,0.9981
+1471,"nuts, nut products and seeds",0.947
+1472,meat and meat products (other than poultry),1.0
+1473,gastropods,0.7215
+1474,fats and oils,0.9987
+1475,"nuts, nut products and seeds",0.9177
+1476,cereals and bakery products,0.9052
+1477,"dietetic foods, food supplements and fortified foods",0.999
+1478,herbs and spices,0.7432
+1479,meat and meat products (other than poultry),0.9999
+1480,fruits and vegetables,0.9602
+1481,fruits and vegetables,0.7203
+1482,fruits and vegetables,0.4856
+1483,bivalve molluscs and products thereof,0.9999
+1484,prepared dishes and snacks,0.9769
+1485,fruits and vegetables,0.9995
+1486,fish and fish products,0.9997
+1487,cereals and bakery products,0.5983
+1488,poultry meat and poultry meat products,0.5779
+1489,ices and desserts,0.9995
+1490,milk and milk products,0.9999
+1491,food contact materials,1.0
+1492,fruits and vegetables,0.9096
+1493,food contact materials,1.0
+1494,food contact materials,1.0
+1495,poultry meat and poultry meat products,0.9771
+1496,fruits and vegetables,0.4774
+1497,fruits and vegetables,0.932
+1498,cephalopods and products thereof,0.9947
+1499,"nuts, nut products and seeds",0.9931
+1500,"nuts, nut products and seeds",0.9906
+1501,cereals and bakery products,0.9974
+1502,poultry meat and poultry meat products,0.9354
+1503,milk and milk products,0.9927
+1504,food contact materials,1.0
+1505,fruits and vegetables,0.988
+1506,fruits and vegetables,0.9235
+1507,pet food,0.9371
+1508,eggs and egg products,1.0
+1509,food contact materials,1.0
+1510,fruits and vegetables,0.9991
+1511,food contact materials,1.0
+1512,food contact materials,1.0
+1513,compound feeds,0.3163
+1514,fruits and vegetables,0.9998
+1515,herbs and spices,0.7181
+1516,non-alcoholic beverages,0.9921
+1517,poultry meat and poultry meat products,0.9986
+1518,"soups, broths, sauces and condiments",0.9057
+1519,herbs and spices,0.9564
+1520,food contact materials,1.0
+1521,prepared dishes and snacks,0.8896
+1522,"soups, broths, sauces and condiments",0.494
+1523,poultry meat and poultry meat products,0.9706
+1524,"soups, broths, sauces and condiments",0.7856
+1525,confectionery,0.9654
+1526,"soups, broths, sauces and condiments",0.989
+1527,milk and milk products,0.9999
+1528,feed materials,0.7813
+1529,fish and fish products,0.9999
+1530,fruits and vegetables,0.9996
+1531,fish and fish products,1.0
+1532,meat and meat products (other than poultry),0.678
+1533,food contact materials,1.0
+1534,confectionery,0.687
+1535,feed materials,0.9783
+1536,meat and meat products (other than poultry),0.9998
+1537,fish and fish products,1.0
+1538,fruits and vegetables,0.998
+1539,milk and milk products,0.4209
+1540,fruits and vegetables,0.9999
+1541,feed materials,0.9936
+1542,poultry meat and poultry meat products,0.9748
+1543,fruits and vegetables,0.9329
+1544,fruits and vegetables,0.9995
+1545,fruits and vegetables,0.716
+1546,compound feeds,0.9869
+1547,meat and meat products (other than poultry),1.0
+1548,food contact materials,1.0
+1549,poultry meat and poultry meat products,0.9979
+1550,milk and milk products,0.4097
+1551,prepared dishes and snacks,0.9993
+1552,poultry meat and poultry meat products,0.999
+1553,fruits and vegetables,0.9999
+1554,meat and meat products (other than poultry),0.9836
+1555,poultry meat and poultry meat products,0.9845
+1556,poultry meat and poultry meat products,0.9671
+1557,fats and oils,0.995
+1558,"dietetic foods, food supplements and fortified foods",0.5907
+1559,fruits and vegetables,0.9999
+1560,milk and milk products,0.9995
+1561,"dietetic foods, food supplements and fortified foods",1.0
+1562,poultry meat and poultry meat products,0.999
+1563,poultry meat and poultry meat products,0.999
+1564,cereals and bakery products,0.9996
+1565,milk and milk products,0.9982
+1566,fruits and vegetables,1.0
+1567,"nuts, nut products and seeds",0.5118
+1568,fruits and vegetables,0.9974
+1569,herbs and spices,0.9948
+1570,ices and desserts,0.9757
+1571,poultry meat and poultry meat products,0.9991
+1572,water for human consumption (other),0.8437
+1573,cereals and bakery products,0.997
+1574,fruits and vegetables,0.9867
+1575,poultry meat and poultry meat products,0.9994
+1576,compound feeds,0.6029
+1577,poultry meat and poultry meat products,0.9985
+1578,other food product / mixed,0.7365
+1579,compound feeds,0.6308
+1580,eggs and egg products,0.9922
+1581,meat and meat products (other than poultry),0.9999
+1582,food contact materials,0.5388
+1583,"nuts, nut products and seeds",0.9938
+1584,poultry meat and poultry meat products,0.9998
+1585,poultry meat and poultry meat products,0.9998
+1586,meat and meat products (other than poultry),0.825
+1587,feed materials,0.5012
+1588,cereals and bakery products,0.9072
+1589,"soups, broths, sauces and condiments",0.9992
+1590,fruits and vegetables,0.9976
+1591,"soups, broths, sauces and condiments",0.9797
+1592,fruits and vegetables,0.8214
+1593,"cocoa and cocoa preparations, coffee and tea",0.5468
+1594,fruits and vegetables,1.0
+1595,poultry meat and poultry meat products,0.6364
+1596,herbs and spices,0.9874
+1597,prepared dishes and snacks,0.7925
+1598,"dietetic foods, food supplements and fortified foods",0.9957
+1599,fish and fish products,0.9996
+1600,feed materials,1.0
+1601,fish and fish products,0.9995
+1602,"dietetic foods, food supplements and fortified foods",0.999
+1603,meat and meat products (other than poultry),0.9999
+1604,"cocoa and cocoa preparations, coffee and tea",0.6798
+1605,milk and milk products,0.9302
+1606,"soups, broths, sauces and condiments",0.811
+1607,fish and fish products,0.9996
+1608,"nuts, nut products and seeds",0.9992
+1609,fruits and vegetables,0.9998
+1610,"nuts, nut products and seeds",0.9573
+1611,"nuts, nut products and seeds",0.9938
+1612,confectionery,0.9991
+1613,bivalve molluscs and products thereof,1.0
+1614,"dietetic foods, food supplements and fortified foods",0.8992
+1615,herbs and spices,0.7245
+1616,poultry meat and poultry meat products,0.9993
+1617,fruits and vegetables,0.9985
+1618,fruits and vegetables,0.9998
+1619,"nuts, nut products and seeds",0.8838
+1620,"nuts, nut products and seeds",0.8827
+1621,cereals and bakery products,0.9993
+1622,prepared dishes and snacks,0.7031
+1623,poultry meat and poultry meat products,0.9992
+1624,milk and milk products,0.9965
+1625,other food product / mixed,0.4827
+1626,poultry meat and poultry meat products,0.4544
+1627,milk and milk products,0.9998
+1628,meat and meat products (other than poultry),0.9999
+1629,bivalve molluscs and products thereof,0.6289
+1630,cereals and bakery products,0.944
+1631,fruits and vegetables,1.0
+1632,fruits and vegetables,1.0
+1633,feed materials,0.7696
+1634,"soups, broths, sauces and condiments",0.9913
+1635,fruits and vegetables,1.0
+1636,fruits and vegetables,0.7299
+1637,fruits and vegetables,0.9985
+1638,milk and milk products,0.9601
+1639,fruits and vegetables,0.9652
+1640,feed materials,0.9938
+1641,meat and meat products (other than poultry),0.9998
+1642,fish and fish products,0.9982
+1643,"dietetic foods, food supplements and fortified foods",0.9864
+1644,"cocoa and cocoa preparations, coffee and tea",0.969
+1645,poultry meat and poultry meat products,0.9964
+1646,poultry meat and poultry meat products,0.9978
+1647,"nuts, nut products and seeds",0.9408
+1648,poultry meat and poultry meat products,0.9674
+1649,"nuts, nut products and seeds",0.8515
+1650,"dietetic foods, food supplements and fortified foods",0.9954
+1651,"dietetic foods, food supplements and fortified foods",0.9957
+1652,"dietetic foods, food supplements and fortified foods",0.6571
+1653,"nuts, nut products and seeds",0.9918
+1654,prepared dishes and snacks,0.573
+1655,fruits and vegetables,1.0
+1656,cereals and bakery products,0.9985
+1657,fruits and vegetables,0.9682
+1658,cereals and bakery products,0.9775
+1659,fruits and vegetables,0.9852
+1660,"nuts, nut products and seeds",0.9914
+1661,cereals and bakery products,0.9997
+1662,poultry meat and poultry meat products,0.9882
+1663,fats and oils,0.9614
+1664,crustaceans and products thereof,0.9797
+1665,meat and meat products (other than poultry),0.9992
+1666,milk and milk products,0.9993
+1667,"cocoa and cocoa preparations, coffee and tea",0.8543
+1668,herbs and spices,0.799
+1669,milk and milk products,0.9826
+1670,pet food,0.9038
+1671,cereals and bakery products,0.9996
+1672,fruits and vegetables,0.9999
+1673,bivalve molluscs and products thereof,0.5354
+1674,fruits and vegetables,0.5581
+1675,milk and milk products,0.9998
+1676,cereals and bakery products,0.9974
+1677,cereals and bakery products,0.9881
+1678,cereals and bakery products,0.3414
+1679,other food product / mixed,0.8173
+1680,fruits and vegetables,0.9998
+1681,"soups, broths, sauces and condiments",0.9645
+1682,"soups, broths, sauces and condiments",0.9982
+1683,fruits and vegetables,0.9995
+1684,prepared dishes and snacks,0.8335
+1685,meat and meat products (other than poultry),0.9967
+1686,meat and meat products (other than poultry),0.9997
+1687,poultry meat and poultry meat products,0.9999
+1688,food contact materials,1.0
+1689,meat and meat products (other than poultry),1.0
+1690,"dietetic foods, food supplements and fortified foods",0.9904
+1691,poultry meat and poultry meat products,0.9977
+1692,fruits and vegetables,0.9998
+1693,feed materials,0.941
+1694,fruits and vegetables,0.5562
+1695,"nuts, nut products and seeds",0.9575
+1696,fruits and vegetables,1.0
+1697,"soups, broths, sauces and condiments",0.8478
+1698,herbs and spices,0.7392
+1699,meat and meat products (other than poultry),0.9999
+1700,"nuts, nut products and seeds",0.9901
+1701,"dietetic foods, food supplements and fortified foods",0.8274
+1702,meat and meat products (other than poultry),1.0
+1703,food contact materials,1.0
+1704,"nuts, nut products and seeds",0.9921
+1705,food additives and flavourings,0.9802
+1706,fish and fish products,0.9978
+1707,herbs and spices,0.9725
+1708,milk and milk products,0.9999
+1709,fruits and vegetables,1.0
+1710,"soups, broths, sauces and condiments",0.9934
+1711,"dietetic foods, food supplements and fortified foods",0.6455
+1712,fruits and vegetables,0.9415
+1713,fruits and vegetables,1.0
+1714,fruits and vegetables,0.9998
+1715,"nuts, nut products and seeds",0.5032
+1716,confectionery,0.7807
+1717,fruits and vegetables,0.6526
+1718,prepared dishes and snacks,0.8362
+1719,fish and fish products,0.9471
+1720,milk and milk products,0.9993
+1721,"nuts, nut products and seeds",0.9962
+1722,prepared dishes and snacks,0.9765
+1723,poultry meat and poultry meat products,0.9999
+1724,fruits and vegetables,0.9998
+1725,"nuts, nut products and seeds",0.9407
+1726,milk and milk products,0.9855
+1727,other food product / mixed,0.4835
+1728,other food product / mixed,0.7093
+1729,meat and meat products (other than poultry),1.0
+1730,"soups, broths, sauces and condiments",0.9524
+1731,fruits and vegetables,0.9924
+1732,fish and fish products,0.3835
+1733,"cocoa and cocoa preparations, coffee and tea",0.9976
+1734,food contact materials,1.0
+1735,fruits and vegetables,0.6422
+1736,"soups, broths, sauces and condiments",0.9991
+1737,"dietetic foods, food supplements and fortified foods",0.9846
+1738,prepared dishes and snacks,0.819
+1739,cereals and bakery products,0.5319
+1740,"nuts, nut products and seeds",0.9364
+1741,"dietetic foods, food supplements and fortified foods",0.9989
+1742,cereals and bakery products,0.5474
+1743,poultry meat and poultry meat products,0.9881
+1744,"dietetic foods, food supplements and fortified foods",0.9988
+1745,"nuts, nut products and seeds",0.9947
+1746,"nuts, nut products and seeds",0.9731
+1747,"dietetic foods, food supplements and fortified foods",0.9627
+1748,"dietetic foods, food supplements and fortified foods",0.9994
+1749,poultry meat and poultry meat products,0.9201
+1750,fruits and vegetables,1.0
+1751,milk and milk products,0.7452
+1752,poultry meat and poultry meat products,0.9999
+1753,herbs and spices,0.9557
+1754,poultry meat and poultry meat products,0.9993
+1755,fruits and vegetables,0.9993
+1756,fruits and vegetables,0.6526
+1757,herbs and spices,0.4713
+1758,pet food,0.913
+1759,non-alcoholic beverages,0.9956
+1760,confectionery,0.998
+1761,fruits and vegetables,0.8941
+1762,poultry meat and poultry meat products,0.9856
+1763,herbs and spices,0.9755
+1764,fruits and vegetables,1.0
+1765,"dietetic foods, food supplements and fortified foods",0.9997
+1766,other food product / mixed,0.5506
+1767,fruits and vegetables,0.9999
+1768,fruits and vegetables,0.9999
+1769,milk and milk products,0.9999
+1770,"nuts, nut products and seeds",0.9657
+1771,prepared dishes and snacks,0.3324
+1772,ices and desserts,0.9762
+1773,"dietetic foods, food supplements and fortified foods",0.8167
+1774,"nuts, nut products and seeds",0.8715
+1775,bivalve molluscs and products thereof,0.9948
+1776,fruits and vegetables,0.9973
+1777,fruits and vegetables,0.9404
+1778,poultry meat and poultry meat products,0.9724
+1779,poultry meat and poultry meat products,0.9997
+1780,meat and meat products (other than poultry),0.9999
+1781,meat and meat products (other than poultry),0.9791
+1782,herbs and spices,0.9709
+1783,poultry meat and poultry meat products,0.8628
+1784,fruits and vegetables,0.8348
+1785,prepared dishes and snacks,0.9874
+1786,poultry meat and poultry meat products,0.9994
+1787,milk and milk products,1.0
+1788,non-alcoholic beverages,0.9998
+1789,prepared dishes and snacks,0.7446
+1790,cereals and bakery products,0.9543
+1791,herbs and spices,0.975
+1792,cereals and bakery products,0.9029
+1793,feed materials,0.9385
+1794,cereals and bakery products,0.4567
+1795,feed materials,0.4946
+1796,"dietetic foods, food supplements and fortified foods",0.996
+1797,meat and meat products (other than poultry),0.8369
+1798,poultry meat and poultry meat products,0.9961
+1799,"nuts, nut products and seeds",0.9762
+1800,poultry meat and poultry meat products,0.9986
+1801,poultry meat and poultry meat products,0.9796
+1802,fruits and vegetables,0.9961
+1803,confectionery,0.9967
+1804,meat and meat products (other than poultry),1.0
+1805,fruits and vegetables,0.7014
+1806,meat and meat products (other than poultry),0.9999
+1807,"nuts, nut products and seeds",0.9992
+1808,feed materials,0.9793
+1809,"cocoa and cocoa preparations, coffee and tea",0.9438
+1810,fruits and vegetables,0.9759
+1811,"dietetic foods, food supplements and fortified foods",0.8486
+1812,fruits and vegetables,0.9848
+1813,feed materials,0.7782
+1814,poultry meat and poultry meat products,0.9999
+1815,poultry meat and poultry meat products,0.9773
+1816,"dietetic foods, food supplements and fortified foods",0.9512
+1817,fruits and vegetables,0.9996
+1818,"dietetic foods, food supplements and fortified foods",0.9998
+1819,herbs and spices,0.9712
+1820,"cocoa and cocoa preparations, coffee and tea",0.6925
+1821,"dietetic foods, food supplements and fortified foods",0.9987
+1822,"dietetic foods, food supplements and fortified foods",0.9996
+1823,"cocoa and cocoa preparations, coffee and tea",0.9969
+1824,fish and fish products,0.9999
+1825,"cocoa and cocoa preparations, coffee and tea",0.9853
+1826,"dietetic foods, food supplements and fortified foods",0.9943
+1827,confectionery,0.9613
+1828,fruits and vegetables,0.997
+1829,feed materials,0.9161
+1830,fruits and vegetables,0.625
+1831,honey and royal jelly,0.9934
+1832,cereals and bakery products,0.9913
+1833,milk and milk products,0.9838
+1834,"dietetic foods, food supplements and fortified foods",0.8842
+1835,"cocoa and cocoa preparations, coffee and tea",0.995
+1836,poultry meat and poultry meat products,0.9997
+1837,"dietetic foods, food supplements and fortified foods",0.9995
+1838,poultry meat and poultry meat products,0.9884
+1839,compound feeds,0.9054
+1840,herbs and spices,0.9854
+1841,crustaceans and products thereof,0.8267
+1842,prepared dishes and snacks,0.8939
+1843,poultry meat and poultry meat products,0.9996
+1844,food contact materials,1.0
+1845,poultry meat and poultry meat products,0.9994
+1846,"nuts, nut products and seeds",0.9802
+1847,fruits and vegetables,0.9998
+1848,poultry meat and poultry meat products,0.9965
+1849,fruits and vegetables,0.9995
+1850,poultry meat and poultry meat products,0.9714
+1851,"nuts, nut products and seeds",0.9918
+1852,fish and fish products,0.9982
+1853,fruits and vegetables,1.0
+1854,poultry meat and poultry meat products,0.9966
+1855,"dietetic foods, food supplements and fortified foods",0.5521
+1856,fruits and vegetables,1.0
+1857,"dietetic foods, food supplements and fortified foods",1.0
+1858,fruits and vegetables,0.9996
+1859,"nuts, nut products and seeds",0.4227
+1860,feed materials,0.9923
+1861,cereals and bakery products,0.471
+1862,"nuts, nut products and seeds",0.976
+1863,"dietetic foods, food supplements and fortified foods",0.9942
+1864,fish and fish products,0.9998
+1865,fish and fish products,0.9999
+1866,cereals and bakery products,0.9985
+1867,"cocoa and cocoa preparations, coffee and tea",0.9978
+1868,"dietetic foods, food supplements and fortified foods",0.9993
+1869,"cocoa and cocoa preparations, coffee and tea",0.9995
+1870,fruits and vegetables,0.9972
+1871,"nuts, nut products and seeds",0.992
+1872,fruits and vegetables,1.0
+1873,fish and fish products,0.9983
+1874,poultry meat and poultry meat products,0.9945
+1875,fish and fish products,0.9988
+1876,fruits and vegetables,0.7538
+1877,"dietetic foods, food supplements and fortified foods",0.9975
+1878,"nuts, nut products and seeds",0.986
+1879,fish and fish products,0.9989
+1880,cephalopods and products thereof,0.9697
+1881,cereals and bakery products,0.9681
+1882,fruits and vegetables,0.9964
+1883,cereals and bakery products,0.985
+1884,fruits and vegetables,0.7322
+1885,milk and milk products,0.994
+1886,meat and meat products (other than poultry),0.8401
+1887,herbs and spices,0.7473
+1888,herbs and spices,0.9561
+1889,poultry meat and poultry meat products,0.9999
+1890,bivalve molluscs and products thereof,0.2422
+1891,milk and milk products,0.6303
+1892,"nuts, nut products and seeds",0.9974
+1893,poultry meat and poultry meat products,0.9325
+1894,poultry meat and poultry meat products,0.6176
+1895,poultry meat and poultry meat products,0.979
+1896,meat and meat products (other than poultry),0.9559
+1897,meat and meat products (other than poultry),1.0
+1898,"nuts, nut products and seeds",0.9966
+1899,"nuts, nut products and seeds",0.997
+1900,herbs and spices,0.8474
+1901,other food product / mixed,0.9306
+1902,fruits and vegetables,1.0
+1903,cereals and bakery products,0.9715
+1904,poultry meat and poultry meat products,0.9998
+1905,meat and meat products (other than poultry),1.0
+1906,poultry meat and poultry meat products,0.9817
+1907,fruits and vegetables,0.8785
+1908,"soups, broths, sauces and condiments",0.9982
+1909,prepared dishes and snacks,0.9697
+1910,cereals and bakery products,0.9834
+1911,fruits and vegetables,1.0
+1912,"dietetic foods, food supplements and fortified foods",0.9035
+1913,other food product / mixed,0.9457
+1914,crustaceans and products thereof,0.9999
+1915,feed additives,0.7242
+1916,fish and fish products,0.9999
+1917,poultry meat and poultry meat products,0.959
+1918,poultry meat and poultry meat products,0.9998
+1919,fruits and vegetables,1.0
+1920,poultry meat and poultry meat products,0.9988
+1921,compound feeds,0.6686
+1922,honey and royal jelly,0.9031
+1923,milk and milk products,0.5791
+1924,poultry meat and poultry meat products,0.971
+1925,poultry meat and poultry meat products,0.9998
+1926,"dietetic foods, food supplements and fortified foods",0.9768
+1927,confectionery,0.9999
+1928,poultry meat and poultry meat products,0.9996
+1929,"nuts, nut products and seeds",0.9933
+1930,fats and oils,0.9989
+1931,fruits and vegetables,0.6219
+1932,fish and fish products,0.907
+1933,food additives and flavourings,0.8874
+1934,meat and meat products (other than poultry),0.9982
+1935,fruits and vegetables,0.9924
+1936,fruits and vegetables,0.9444
+1937,crustaceans and products thereof,0.9184
+1938,"dietetic foods, food supplements and fortified foods",0.9485
+1939,meat and meat products (other than poultry),0.3313
+1940,herbs and spices,0.7909
+1941,"dietetic foods, food supplements and fortified foods",0.8994
+1942,food contact materials,1.0
+1943,fish and fish products,0.9866
+1944,poultry meat and poultry meat products,0.9698
+1945,"dietetic foods, food supplements and fortified foods",0.9934
+1946,milk and milk products,0.9993
+1947,"nuts, nut products and seeds",0.9667
+1948,fruits and vegetables,0.9993
+1949,fish and fish products,0.9998
+1950,poultry meat and poultry meat products,0.9938
+1951,fruits and vegetables,0.9999
+1952,milk and milk products,0.999
+1953,pet food,0.9873
+1954,feed additives,0.992
+1955,"dietetic foods, food supplements and fortified foods",0.9995
+1956,"dietetic foods, food supplements and fortified foods",0.9988
+1957,fruits and vegetables,1.0
+1958,poultry meat and poultry meat products,0.9991
+1959,fruits and vegetables,0.9975
+1960,meat and meat products (other than poultry),0.9989
+1961,milk and milk products,0.9993
+1962,meat and meat products (other than poultry),0.9992
+1963,poultry meat and poultry meat products,0.9381
+1964,milk and milk products,0.5055
+1965,cereals and bakery products,0.9974
+1966,fats and oils,0.9986
+1967,fruits and vegetables,0.6284
+1968,"nuts, nut products and seeds",0.9372
+1969,herbs and spices,0.9713
+1970,"dietetic foods, food supplements and fortified foods",0.9993
+1971,fruits and vegetables,0.9153
+1972,poultry meat and poultry meat products,0.9999
+1973,bivalve molluscs and products thereof,0.9224
+1974,other food product / mixed,0.995
+1975,other food product / mixed,0.9971
+1976,fruits and vegetables,0.9975
+1977,other food product / mixed,0.7523
+1978,confectionery,0.9997
+1979,fish and fish products,0.9987
+1980,poultry meat and poultry meat products,0.9697
+1981,"soups, broths, sauces and condiments",0.9923
+1982,herbs and spices,0.3731
+1983,food contact materials,1.0
+1984,meat and meat products (other than poultry),0.997
+1985,cereals and bakery products,0.9974
+1986,herbs and spices,0.5203
+1987,meat and meat products (other than poultry),0.9997
+1988,cereals and bakery products,0.9557
+1989,cephalopods and products thereof,0.9866
+1990,meat and meat products (other than poultry),0.9984
+1991,prepared dishes and snacks,0.845
+1992,poultry meat and poultry meat products,0.8764
+1993,meat and meat products (other than poultry),0.9814
+1994,food contact materials,1.0
+1995,fruits and vegetables,1.0
+1996,eggs and egg products,0.9975
+1997,fruits and vegetables,0.9964
+1998,herbs and spices,0.5127
+1999,herbs and spices,0.2939
+2000,"dietetic foods, food supplements and fortified foods",0.7343
+2001,fish and fish products,0.9993
+2002,milk and milk products,0.9999
+2003,prepared dishes and snacks,0.6733
+2004,cereals and bakery products,0.3562
+2005,meat and meat products (other than poultry),0.9998
+2006,confectionery,0.9934
+2007,fruits and vegetables,0.9998
+2008,poultry meat and poultry meat products,0.9989
+2009,milk and milk products,0.6599
+2010,fruits and vegetables,1.0
+2011,"dietetic foods, food supplements and fortified foods",1.0
+2012,poultry meat and poultry meat products,0.9867
+2013,fruits and vegetables,0.9998
+2014,poultry meat and poultry meat products,0.9999
+2015,cereals and bakery products,0.9032
+2016,prepared dishes and snacks,0.9871
+2017,herbs and spices,0.9943
+2018,fruits and vegetables,0.9999
+2019,herbs and spices,0.8475
+2020,fruits and vegetables,0.9994
+2021,other food product / mixed,0.5541
+2022,"nuts, nut products and seeds",0.4538
+2023,cereals and bakery products,0.9255
+2024,cereals and bakery products,0.9972
+2025,poultry meat and poultry meat products,1.0
+2026,poultry meat and poultry meat products,0.9985
+2027,poultry meat and poultry meat products,0.7957
+2028,other food product / mixed,0.567
+2029,fish and fish products,0.9859
+2030,meat and meat products (other than poultry),0.9775
+2031,confectionery,0.9171
+2032,poultry meat and poultry meat products,0.9998
+2033,other food product / mixed,0.6078
+2034,fruits and vegetables,0.9993
+2035,poultry meat and poultry meat products,0.9994
+2036,other food product / mixed,0.6906
+2037,"nuts, nut products and seeds",0.9876
+2038,fish and fish products,0.8855
+2039,other food product / mixed,0.3969
+2040,"nuts, nut products and seeds",0.996
+2041,cephalopods and products thereof,0.9811
+2042,fruits and vegetables,0.9967
+2043,natural mineral waters,0.9999
+2044,"dietetic foods, food supplements and fortified foods",0.9939
+2045,other food product / mixed,0.77
+2046,cereals and bakery products,0.9634
+2047,fish and fish products,0.9985
+2048,other food product / mixed,0.9541
+2049,poultry meat and poultry meat products,0.9894
+2050,poultry meat and poultry meat products,0.9996
+2051,cereals and bakery products,0.9054
+2052,meat and meat products (other than poultry),0.9999
+2053,pet food,0.9768
+2054,"cocoa and cocoa preparations, coffee and tea",0.7787
+2055,fish and fish products,0.9999
+2056,"cocoa and cocoa preparations, coffee and tea",0.9903
+2057,feed materials,0.4783
+2058,pet food,0.8182
+2059,fruits and vegetables,0.9996
+2060,fruits and vegetables,0.9998
+2061,fish and fish products,0.4271
+2062,fish and fish products,0.9994
+2063,prepared dishes and snacks,0.4143
+2064,cereals and bakery products,0.9927
+2065,poultry meat and poultry meat products,0.9921
+2066,"nuts, nut products and seeds",0.8228
+2067,cereals and bakery products,0.5051
+2068,fruits and vegetables,0.987
+2069,fruits and vegetables,0.9932
+2070,fish and fish products,1.0
+2071,"nuts, nut products and seeds",0.9666
+2072,poultry meat and poultry meat products,0.9991
+2073,"cocoa and cocoa preparations, coffee and tea",0.5021
+2074,fruits and vegetables,1.0
+2075,"nuts, nut products and seeds",0.9967
+2076,"nuts, nut products and seeds",0.8441
+2077,"nuts, nut products and seeds",0.9787
+2078,poultry meat and poultry meat products,0.9983
+2079,"nuts, nut products and seeds",0.9929
+2080,meat and meat products (other than poultry),0.7547
+2081,poultry meat and poultry meat products,0.994
+2082,crustaceans and products thereof,0.9687
+2083,"dietetic foods, food supplements and fortified foods",0.9767
+2084,poultry meat and poultry meat products,0.9861
+2085,fruits and vegetables,1.0
+2086,"dietetic foods, food supplements and fortified foods",0.9998
+2087,poultry meat and poultry meat products,0.5534
+2088,fruits and vegetables,0.6498
+2089,fruits and vegetables,1.0
+2090,fruits and vegetables,0.9965
+2091,fruits and vegetables,0.9998
+2092,"dietetic foods, food supplements and fortified foods",0.9993
+2093,fruits and vegetables,0.9913
+2094,fruits and vegetables,0.9875
+2095,milk and milk products,0.9968
+2096,fish and fish products,0.9967
+2097,"dietetic foods, food supplements and fortified foods",0.9847
+2098,prepared dishes and snacks,0.4305
+2099,fruits and vegetables,0.9997
+2100,confectionery,0.6191
+2101,"cocoa and cocoa preparations, coffee and tea",0.9931
+2102,prepared dishes and snacks,0.5137
+2103,poultry meat and poultry meat products,0.9997
+2104,non-alcoholic beverages,0.4995
+2105,prepared dishes and snacks,0.921
+2106,cereals and bakery products,0.9781
+2107,poultry meat and poultry meat products,0.9962
+2108,"dietetic foods, food supplements and fortified foods",0.9999
+2109,"nuts, nut products and seeds",0.9053
+2110,other food product / mixed,0.5911
+2111,milk and milk products,0.848
+2112,confectionery,0.8778
+2113,poultry meat and poultry meat products,0.9984
+2114,meat and meat products (other than poultry),0.6764
+2115,prepared dishes and snacks,0.7061
+2116,fruits and vegetables,0.9999
+2117,herbs and spices,0.6154
+2118,fruits and vegetables,1.0
+2119,bivalve molluscs and products thereof,0.9996
+2120,"nuts, nut products and seeds",0.9919
+2121,fruits and vegetables,0.9993
+2122,"dietetic foods, food supplements and fortified foods",0.9516
+2123,"cocoa and cocoa preparations, coffee and tea",0.9795
+2124,fruits and vegetables,0.9076
+2125,"soups, broths, sauces and condiments",0.7106
+2126,"dietetic foods, food supplements and fortified foods",0.9978
+2127,herbs and spices,0.2848
+2128,"dietetic foods, food supplements and fortified foods",0.8062
+2129,confectionery,0.5122
+2130,pet food,0.9788
+2131,meat and meat products (other than poultry),0.9192
+2132,poultry meat and poultry meat products,0.9997
+2133,feed materials,0.8541
+2134,natural mineral waters,0.9999
+2135,milk and milk products,0.9939
+2136,fruits and vegetables,1.0
+2137,"nuts, nut products and seeds",0.9948
+2138,"cocoa and cocoa preparations, coffee and tea",0.9327
+2139,"dietetic foods, food supplements and fortified foods",0.9929
+2140,fruits and vegetables,0.8707
+2141,herbs and spices,0.3003
+2142,poultry meat and poultry meat products,0.9999
+2143,fruits and vegetables,1.0
+2144,fruits and vegetables,0.8662
+2145,pet food,0.8013
+2146,herbs and spices,0.9379
+2147,milk and milk products,0.9998
+2148,milk and milk products,0.9876
+2149,fruits and vegetables,0.9372
+2150,poultry meat and poultry meat products,0.7988
+2151,fruits and vegetables,1.0
+2152,"dietetic foods, food supplements and fortified foods",0.9999
+2153,fruits and vegetables,0.9993
+2154,herbs and spices,0.9925
+2155,"dietetic foods, food supplements and fortified foods",0.9998
+2156,"soups, broths, sauces and condiments",0.9736
+2157,bivalve molluscs and products thereof,0.9991
+2158,"dietetic foods, food supplements and fortified foods",0.9995
+2159,other food product / mixed,0.6767
+2160,milk and milk products,0.9964
+2161,fruits and vegetables,0.9316
+2162,eggs and egg products,0.9994
+2163,fruits and vegetables,1.0
+2164,"dietetic foods, food supplements and fortified foods",0.9999
+2165,"dietetic foods, food supplements and fortified foods",0.998
+2166,other food product / mixed,0.5246
+2167,"dietetic foods, food supplements and fortified foods",0.9977
+2168,prepared dishes and snacks,0.9805
+2169,fruits and vegetables,0.9984
+2170,other food product / mixed,0.3904
+2171,poultry meat and poultry meat products,0.9996
+2172,fish and fish products,1.0
+2173,fruits and vegetables,0.9848
+2174,"dietetic foods, food supplements and fortified foods",0.9992
+2175,herbs and spices,0.7567
+2176,"dietetic foods, food supplements and fortified foods",0.9958
+2177,fruits and vegetables,0.9999
+2178,confectionery,0.547
+2179,prepared dishes and snacks,0.519
+2180,"dietetic foods, food supplements and fortified foods",0.9938
+2181,"nuts, nut products and seeds",0.8104
+2182,meat and meat products (other than poultry),0.9994
+2183,fruits and vegetables,0.9999
+2184,bivalve molluscs and products thereof,0.9996
+2185,"dietetic foods, food supplements and fortified foods",0.999
+2186,cereals and bakery products,0.8945
+2187,"dietetic foods, food supplements and fortified foods",0.915
+2188,bivalve molluscs and products thereof,0.9999
+2189,cereals and bakery products,0.5325
+2190,feed materials,0.9658
+2191,fruits and vegetables,0.9999
+2192,"cocoa and cocoa preparations, coffee and tea",0.6199
+2193,water for human consumption (other),0.4657
+2194,cereals and bakery products,0.7726
+2195,fish and fish products,0.9887
+2196,herbs and spices,0.5081
+2197,eggs and egg products,0.9999
+2198,meat and meat products (other than poultry),0.9992
+2199,"nuts, nut products and seeds",0.9829
+2200,meat and meat products (other than poultry),0.9985
+2201,fruits and vegetables,1.0
+2202,food contact materials,0.7197
+2203,"dietetic foods, food supplements and fortified foods",1.0
+2204,meat and meat products (other than poultry),0.9055
+2205,fish and fish products,0.9992
+2206,meat and meat products (other than poultry),0.9973
+2207,"dietetic foods, food supplements and fortified foods",0.9888
+2208,honey and royal jelly,0.969
+2209,herbs and spices,0.9696
+2210,fruits and vegetables,0.9997
+2211,"nuts, nut products and seeds",0.9833
+2212,other food product / mixed,0.7026
+2213,"dietetic foods, food supplements and fortified foods",0.9943
+2214,herbs and spices,0.91
+2215,cereals and bakery products,0.9966
+2216,other food product / mixed,0.7026
+2217,other food product / mixed,0.7026
+2218,cereals and bakery products,0.9977
+2219,other food product / mixed,0.7026
+2220,food additives and flavourings,0.8418
+2221,other food product / mixed,0.9555
+2222,other food product / mixed,0.6284
+2223,herbs and spices,0.9694
+2224,meat and meat products (other than poultry),0.9352
+2225,prepared dishes and snacks,0.9389
+2226,fruits and vegetables,0.9923
+2227,fruits and vegetables,0.9998
+2228,"nuts, nut products and seeds",0.9755
+2229,fruits and vegetables,0.9435
+2230,"nuts, nut products and seeds",0.9899
+2231,"cocoa and cocoa preparations, coffee and tea",0.9379
+2232,"dietetic foods, food supplements and fortified foods",0.7402
+2233,meat and meat products (other than poultry),0.5683
+2234,meat and meat products (other than poultry),0.9987
+2235,"nuts, nut products and seeds",0.9953
+2236,fruits and vegetables,0.5288
+2237,poultry meat and poultry meat products,1.0
+2238,milk and milk products,0.4445
+2239,"dietetic foods, food supplements and fortified foods",0.9997
+2240,poultry meat and poultry meat products,0.9898
+2241,food contact materials,1.0
+2242,meat and meat products (other than poultry),0.9979
+2243,"dietetic foods, food supplements and fortified foods",0.9994
+2244,poultry meat and poultry meat products,0.9628
+2245,feed materials,0.9995
+2246,confectionery,0.9739
+2247,fats and oils,0.9991
+2248,fruits and vegetables,0.9988
+2249,non-alcoholic beverages,0.59
+2250,meat and meat products (other than poultry),0.9956
+2251,feed materials,0.8235
+2252,fruits and vegetables,0.42
+2253,meat and meat products (other than poultry),0.9465
+2254,crustaceans and products thereof,0.9999
+2255,water for human consumption (other),0.7118
+2256,other food product / mixed,0.4891
+2257,milk and milk products,0.9995
+2258,fish and fish products,0.998
+2259,"dietetic foods, food supplements and fortified foods",0.9892
+2260,prepared dishes and snacks,0.8503
+2261,fruits and vegetables,0.9998
+2262,herbs and spices,0.9193
+2263,fruits and vegetables,0.9994
+2264,"dietetic foods, food supplements and fortified foods",0.4241
+2265,fruits and vegetables,0.9906
+2266,herbs and spices,0.9002
+2267,cereals and bakery products,0.9469
+2268,poultry meat and poultry meat products,0.9998
+2269,meat and meat products (other than poultry),0.9951
+2270,other food product / mixed,0.7026
+2271,meat and meat products (other than poultry),0.9993
+2272,confectionery,0.9968
+2273,herbs and spices,0.994
+2274,poultry meat and poultry meat products,0.9996
+2275,"dietetic foods, food supplements and fortified foods",0.9983
+2276,milk and milk products,0.9957
+2277,"nuts, nut products and seeds",0.9869
+2278,fish and fish products,0.9998
+2279,fruits and vegetables,1.0
+2280,fruits and vegetables,0.9991
+2281,food contact materials,1.0
+2282,"cocoa and cocoa preparations, coffee and tea",0.9825
+2283,"dietetic foods, food supplements and fortified foods",0.5497
+2284,"dietetic foods, food supplements and fortified foods",0.9917
+2285,fish and fish products,0.9962
+2286,crustaceans and products thereof,0.9918
+2287,"cocoa and cocoa preparations, coffee and tea",0.822
+2288,fish and fish products,0.9987
+2289,feed premixtures,0.3624
+2290,fruits and vegetables,0.9965
+2291,fruits and vegetables,0.9958
+2292,fruits and vegetables,0.9992
+2293,"nuts, nut products and seeds",0.9457
+2294,cereals and bakery products,0.4928
+2295,herbs and spices,0.9964
+2296,"dietetic foods, food supplements and fortified foods",1.0
+2297,fruits and vegetables,0.8516
+2298,poultry meat and poultry meat products,0.9965
+2299,fruits and vegetables,0.9999
+2300,fruits and vegetables,0.9792
+2301,cereals and bakery products,0.9968
+2302,"nuts, nut products and seeds",0.9973
+2303,fruits and vegetables,1.0
+2304,feed materials,0.999
+2305,milk and milk products,0.8892
+2306,"nuts, nut products and seeds",0.9648
+2307,cereals and bakery products,0.9331
+2308,"cocoa and cocoa preparations, coffee and tea",0.9473
+2309,fruits and vegetables,0.9979
+2310,"dietetic foods, food supplements and fortified foods",0.9969
+2311,poultry meat and poultry meat products,0.9963
+2312,fruits and vegetables,0.9981
+2313,fruits and vegetables,0.9879
+2314,fruits and vegetables,0.9118
+2315,prepared dishes and snacks,0.8721
+2316,confectionery,0.9922
+2317,herbs and spices,0.7567
+2318,poultry meat and poultry meat products,1.0
+2319,fruits and vegetables,0.9342
+2320,poultry meat and poultry meat products,0.9911
+2321,poultry meat and poultry meat products,0.9909
+2322,confectionery,0.9989
+2323,poultry meat and poultry meat products,0.9865
+2324,feed materials,0.9999
+2325,poultry meat and poultry meat products,0.9973
+2326,"soups, broths, sauces and condiments",0.9994
+2327,prepared dishes and snacks,0.5015
+2328,poultry meat and poultry meat products,0.9896
+2329,feed materials,0.8684
+2330,poultry meat and poultry meat products,0.9971
+2331,fruits and vegetables,0.9984
+2332,crustaceans and products thereof,0.379
+2333,"cocoa and cocoa preparations, coffee and tea",0.8932
+2334,fruits and vegetables,0.9699
+2335,food contact materials,1.0
+2336,pet food,0.4621
+2337,herbs and spices,0.9862
+2338,"dietetic foods, food supplements and fortified foods",0.9953
+2339,feed materials,0.9996
+2340,cereals and bakery products,0.9464
+2341,"nuts, nut products and seeds",0.9993
+2342,poultry meat and poultry meat products,0.981
+2343,prepared dishes and snacks,0.7382
+2344,prepared dishes and snacks,0.7382
+2345,"soups, broths, sauces and condiments",0.6826
+2346,milk and milk products,0.9998
+2347,fruits and vegetables,0.9902
+2348,"nuts, nut products and seeds",0.4683
+2349,fish and fish products,0.9973
+2350,bivalve molluscs and products thereof,0.9982
+2351,food contact materials,0.9996
+2352,prepared dishes and snacks,0.9642
+2353,fish and fish products,0.989
+2354,herbs and spices,0.9342
+2355,poultry meat and poultry meat products,0.9997
+2356,cereals and bakery products,0.9904
+2357,fish and fish products,0.999
+2358,fats and oils,0.579
+2359,milk and milk products,0.9857
+2360,"dietetic foods, food supplements and fortified foods",0.9948
+2361,fruits and vegetables,1.0
+2362,poultry meat and poultry meat products,0.9988
+2363,poultry meat and poultry meat products,0.9911
+2364,"nuts, nut products and seeds",0.9978
+2365,fruits and vegetables,0.9996
+2366,"dietetic foods, food supplements and fortified foods",0.9997
+2367,food contact materials,1.0
+2368,"dietetic foods, food supplements and fortified foods",0.996
+2369,poultry meat and poultry meat products,1.0
+2370,prepared dishes and snacks,0.9203
+2371,meat and meat products (other than poultry),1.0
+2372,poultry meat and poultry meat products,0.9737
+2373,confectionery,0.9958
+2374,"dietetic foods, food supplements and fortified foods",0.9977
+2375,milk and milk products,0.9946
+2376,milk and milk products,0.9997
+2377,"dietetic foods, food supplements and fortified foods",0.6864
+2378,"dietetic foods, food supplements and fortified foods",0.9999
+2379,poultry meat and poultry meat products,0.9998
+2380,"dietetic foods, food supplements and fortified foods",0.9999
+2381,meat and meat products (other than poultry),0.9996
+2382,"nuts, nut products and seeds",0.8805
+2383,prepared dishes and snacks,0.9879
+2384,crustaceans and products thereof,0.9906
+2385,"dietetic foods, food supplements and fortified foods",0.9999
+2386,prepared dishes and snacks,0.8084
+2387,cereals and bakery products,0.9974
+2388,fruits and vegetables,0.9993
+2389,milk and milk products,0.9978
+2390,meat and meat products (other than poultry),0.9775
+2391,fruits and vegetables,1.0
+2392,"nuts, nut products and seeds",0.9983
+2393,poultry meat and poultry meat products,0.9836
+2394,feed materials,0.9754
+2395,"nuts, nut products and seeds",0.9964
+2396,herbs and spices,0.7732
+2397,"nuts, nut products and seeds",0.5226
+2398,feed materials,0.5507
+2399,"cocoa and cocoa preparations, coffee and tea",0.8585
+2400,confectionery,0.9986
+2401,"dietetic foods, food supplements and fortified foods",0.6372
+2402,prepared dishes and snacks,0.9935
+2403,ices and desserts,0.9777
+2404,"nuts, nut products and seeds",0.9974
+2405,fruits and vegetables,0.9965
+2406,"dietetic foods, food supplements and fortified foods",0.9885
+2407,poultry meat and poultry meat products,0.9998
+2408,poultry meat and poultry meat products,0.9875
+2409,"cocoa and cocoa preparations, coffee and tea",0.9614
+2410,"soups, broths, sauces and condiments",0.884
+2411,fruits and vegetables,0.9424
+2412,bivalve molluscs and products thereof,0.9986
+2413,poultry meat and poultry meat products,0.9993
+2414,"cocoa and cocoa preparations, coffee and tea",0.9356
+2415,"nuts, nut products and seeds",0.978
+2416,cereals and bakery products,0.9959
+2417,"nuts, nut products and seeds",0.9954
+2418,"cocoa and cocoa preparations, coffee and tea",0.96
+2419,cereals and bakery products,0.9792
+2420,feed materials,0.9986
+2421,fruits and vegetables,0.5943
+2422,"cocoa and cocoa preparations, coffee and tea",0.946
+2423,"soups, broths, sauces and condiments",0.9946
+2424,fruits and vegetables,0.9992
+2425,poultry meat and poultry meat products,0.9985
+2426,fruits and vegetables,0.999
+2427,meat and meat products (other than poultry),0.9951
+2428,milk and milk products,0.5145
+2429,"nuts, nut products and seeds",0.9984
+2430,fish and fish products,0.9999
+2431,fruits and vegetables,0.998
+2432,meat and meat products (other than poultry),1.0
+2433,herbs and spices,0.995
+2434,herbs and spices,0.6113
+2435,poultry meat and poultry meat products,0.9961
+2436,wine,0.4524
+2437,poultry meat and poultry meat products,0.9811
+2438,fish and fish products,0.9006
+2439,fish and fish products,0.9998
+2440,"dietetic foods, food supplements and fortified foods",0.9969
+2441,"soups, broths, sauces and condiments",0.9154
+2442,poultry meat and poultry meat products,0.9911
+2443,"dietetic foods, food supplements and fortified foods",1.0
+2444,"dietetic foods, food supplements and fortified foods",0.9988
+2445,ices and desserts,0.9433
+2446,non-alcoholic beverages,0.9951
+2447,fruits and vegetables,0.933
+2448,meat and meat products (other than poultry),0.9999
+2449,confectionery,0.8661
+2450,fruits and vegetables,0.2856
+2451,prepared dishes and snacks,0.9735
+2452,poultry meat and poultry meat products,0.9998
+2453,poultry meat and poultry meat products,0.9792
+2454,poultry meat and poultry meat products,0.9998
+2455,fruits and vegetables,0.3576
+2456,herbs and spices,0.9301
+2457,fish and fish products,0.9999
+2458,fruits and vegetables,0.8908
+2459,fish and fish products,0.9999
+2460,non-alcoholic beverages,0.9691
+2461,food contact materials,1.0
+2462,fruits and vegetables,0.9995
+2463,feed premixtures,0.9991
+2464,fruits and vegetables,0.6305
+2465,"nuts, nut products and seeds",0.9909
+2466,fruits and vegetables,0.4466
+2467,herbs and spices,0.9974
+2468,"nuts, nut products and seeds",0.9985
+2469,"nuts, nut products and seeds",0.9754
+2470,fruits and vegetables,0.9775
+2471,poultry meat and poultry meat products,0.9777
+2472,fish and fish products,0.9998
+2473,poultry meat and poultry meat products,0.9985
+2474,poultry meat and poultry meat products,0.9998
+2475,"dietetic foods, food supplements and fortified foods",0.9993
+2476,herbs and spices,0.9208
+2477,"dietetic foods, food supplements and fortified foods",0.9939
+2478,fruits and vegetables,0.9994
+2479,herbs and spices,0.8569
+2480,fruits and vegetables,0.9814
+2481,feed materials,0.9608
+2482,fruits and vegetables,0.9999
+2483,"dietetic foods, food supplements and fortified foods",0.9991
+2484,"soups, broths, sauces and condiments",0.9972
+2485,meat and meat products (other than poultry),0.7144
+2486,"dietetic foods, food supplements and fortified foods",0.8737
+2487,poultry meat and poultry meat products,0.9997
+2488,"soups, broths, sauces and condiments",0.9993
+2489,meat and meat products (other than poultry),0.9211
+2490,feed materials,0.9983
+2491,non-alcoholic beverages,0.9146
+2492,"nuts, nut products and seeds",0.8617
+2493,"cocoa and cocoa preparations, coffee and tea",0.3636
+2494,herbs and spices,0.9959
+2495,"soups, broths, sauces and condiments",0.9966
+2496,fish and fish products,0.9991
+2497,meat and meat products (other than poultry),0.9528
+2498,confectionery,0.9542
+2499,"nuts, nut products and seeds",0.994
+2500,fish and fish products,0.7777
+2501,milk and milk products,0.9997
+2502,"nuts, nut products and seeds",0.9986
+2503,"dietetic foods, food supplements and fortified foods",0.9982
+2504,non-alcoholic beverages,0.5784
+2505,cereals and bakery products,0.8519
+2506,prepared dishes and snacks,0.8678
+2507,meat and meat products (other than poultry),0.9985
+2508,confectionery,0.7262
+2509,fruits and vegetables,0.9988
+2510,"cocoa and cocoa preparations, coffee and tea",0.9565
+2511,fruits and vegetables,0.4856
+2512,pet food,0.9492
+2513,fruits and vegetables,0.9968
+2514,fish and fish products,0.5852
+2515,poultry meat and poultry meat products,0.7857
+2516,"nuts, nut products and seeds",0.8876
+2517,"cocoa and cocoa preparations, coffee and tea",0.8043
+2518,food contact materials,1.0
+2519,food contact materials,1.0
+2520,fish and fish products,0.9999
+2521,cereals and bakery products,0.9151
+2522,"nuts, nut products and seeds",0.9955
+2523,crustaceans and products thereof,0.9952
+2524,fish and fish products,1.0
+2525,"dietetic foods, food supplements and fortified foods",0.9882
+2526,crustaceans and products thereof,0.9821
+2527,food contact materials,1.0
+2528,food contact materials,1.0
+2529,fruits and vegetables,0.997
+2530,poultry meat and poultry meat products,0.9877
+2531,meat and meat products (other than poultry),1.0
+2532,"dietetic foods, food supplements and fortified foods",0.9999
+2533,meat and meat products (other than poultry),0.7119
+2534,fish and fish products,0.9996
+2535,ices and desserts,0.9979
+2536,"dietetic foods, food supplements and fortified foods",0.9997
+2537,honey and royal jelly,0.9991
+2538,fruits and vegetables,0.9864
+2539,confectionery,0.9991
+2540,"dietetic foods, food supplements and fortified foods",0.9997
+2541,cereals and bakery products,0.9702
+2542,crustaceans and products thereof,0.9983
+2543,fruits and vegetables,0.9911
+2544,"soups, broths, sauces and condiments",0.7536
+2545,non-alcoholic beverages,0.9875
+2546,herbs and spices,0.7952
+2547,cereals and bakery products,0.9957
+2548,cereals and bakery products,0.9966
+2549,cereals and bakery products,0.9974
+2550,"nuts, nut products and seeds",0.6703
+2551,cereals and bakery products,0.9974
+2552,meat and meat products (other than poultry),0.5395
+2553,prepared dishes and snacks,0.9959
+2554,fruits and vegetables,0.9952
+2555,"dietetic foods, food supplements and fortified foods",0.9999
+2556,"dietetic foods, food supplements and fortified foods",0.9985
+2557,food contact materials,1.0
+2558,prepared dishes and snacks,0.5168
+2559,herbs and spices,0.9089
+2560,fruits and vegetables,1.0
+2561,"dietetic foods, food supplements and fortified foods",0.8868
+2562,confectionery,0.8859
+2563,food contact materials,1.0
+2564,"nuts, nut products and seeds",0.9951
+2565,other food product / mixed,0.7523
+2566,poultry meat and poultry meat products,0.9998
+2567,"dietetic foods, food supplements and fortified foods",0.999
+2568,fruits and vegetables,0.9985
+2569,poultry meat and poultry meat products,0.9982
+2570,food contact materials,1.0
+2571,prepared dishes and snacks,0.7458
+2572,"dietetic foods, food supplements and fortified foods",0.9987
+2573,meat and meat products (other than poultry),0.9947
+2574,"cocoa and cocoa preparations, coffee and tea",0.9658
+2575,"dietetic foods, food supplements and fortified foods",0.9777
+2576,poultry meat and poultry meat products,0.5265
+2577,poultry meat and poultry meat products,0.9794
+2578,cereals and bakery products,0.9997
+2579,cereals and bakery products,0.9674
+2580,cereals and bakery products,0.7931
+2581,"dietetic foods, food supplements and fortified foods",0.9974
+2582,"nuts, nut products and seeds",0.9812
+2583,meat and meat products (other than poultry),0.9997
+2584,meat and meat products (other than poultry),0.9998
+2585,milk and milk products,0.6128
+2586,"dietetic foods, food supplements and fortified foods",0.9988
+2587,fruits and vegetables,0.9952
+2588,bivalve molluscs and products thereof,1.0
+2589,fish and fish products,0.9702
+2590,other food product / mixed,0.9104
+2591,fruits and vegetables,0.9995
+2592,poultry meat and poultry meat products,0.95
+2593,fruits and vegetables,0.9998
+2594,fruits and vegetables,1.0
+2595,food contact materials,1.0
+2596,fruits and vegetables,0.9995
+2597,fruits and vegetables,0.998
+2598,"dietetic foods, food supplements and fortified foods",0.9551
+2599,meat and meat products (other than poultry),1.0
+2600,poultry meat and poultry meat products,0.9989
+2601,pet food,0.8411
+2602,poultry meat and poultry meat products,0.9988
+2603,feed materials,0.7425
+2604,other food product / mixed,0.9346
+2605,fruits and vegetables,0.9994
+2606,meat and meat products (other than poultry),1.0
+2607,cereals and bakery products,0.8623
+2608,fruits and vegetables,1.0
+2609,poultry meat and poultry meat products,0.9258
+2610,fruits and vegetables,0.3416
+2611,fruits and vegetables,0.999
+2612,poultry meat and poultry meat products,0.9998
+2613,fruits and vegetables,0.3953
+2614,poultry meat and poultry meat products,0.9998
+2615,fruits and vegetables,0.9999
+2616,fruits and vegetables,0.9991
+2617,"nuts, nut products and seeds",0.9989
+2618,milk and milk products,1.0
+2619,fruits and vegetables,0.9999
+2620,cereals and bakery products,0.9908
+2621,fish and fish products,1.0
+2622,poultry meat and poultry meat products,0.9968
+2623,fruits and vegetables,0.9975
+2624,"nuts, nut products and seeds",0.9934
+2625,fruits and vegetables,0.9999
+2626,"dietetic foods, food supplements and fortified foods",0.9934
+2627,feed materials,0.5332
+2628,milk and milk products,0.9974
+2629,poultry meat and poultry meat products,0.9826
+2630,milk and milk products,0.9896
+2631,prepared dishes and snacks,0.5619
+2632,fruits and vegetables,0.9991
+2633,poultry meat and poultry meat products,0.9838
+2634,poultry meat and poultry meat products,0.9998
+2635,poultry meat and poultry meat products,0.7524
+2636,fish and fish products,0.9949
+2637,"nuts, nut products and seeds",0.8055
+2638,"nuts, nut products and seeds",0.9959
+2639,"nuts, nut products and seeds",0.9874
+2640,"nuts, nut products and seeds",0.9807
+2641,herbs and spices,0.9211
+2642,fruits and vegetables,0.9999
+2643,ices and desserts,0.3585
+2644,feed materials,0.7466
+2645,fruits and vegetables,0.9865
+2646,"soups, broths, sauces and condiments",0.4477
+2647,fruits and vegetables,0.9995
+2648,feed materials,0.8243
+2649,fats and oils,0.9989
+2650,"dietetic foods, food supplements and fortified foods",0.9998
+2651,confectionery,0.7322
+2652,"dietetic foods, food supplements and fortified foods",0.9988
+2653,poultry meat and poultry meat products,0.998
+2654,fish and fish products,0.9955
+2655,prepared dishes and snacks,0.9145
+2656,non-alcoholic beverages,0.7644
+2657,herbs and spices,0.8373
+2658,fruits and vegetables,0.9953
+2659,poultry meat and poultry meat products,0.9929
+2660,fats and oils,0.9995
+2661,confectionery,0.8169
+2662,"nuts, nut products and seeds",0.9994
+2663,fruits and vegetables,0.9998
+2664,fruits and vegetables,0.9994
+2665,poultry meat and poultry meat products,0.9962
+2666,food contact materials,1.0
+2667,meat and meat products (other than poultry),0.9882
+2668,meat and meat products (other than poultry),0.9999
+2669,bivalve molluscs and products thereof,0.7856
+2670,meat and meat products (other than poultry),0.9999
+2671,fruits and vegetables,0.9997
+2672,poultry meat and poultry meat products,0.9973
+2673,non-alcoholic beverages,0.9802
+2674,fruits and vegetables,0.9973
+2675,prepared dishes and snacks,0.9822
+2676,prepared dishes and snacks,0.9181
+2677,prepared dishes and snacks,0.6985
+2678,"dietetic foods, food supplements and fortified foods",0.3508
+2679,"dietetic foods, food supplements and fortified foods",0.9893
+2680,crustaceans and products thereof,0.9995
+2681,"nuts, nut products and seeds",0.9215
+2682,other food product / mixed,0.7029
+2683,cereals and bakery products,0.9884
+2684,poultry meat and poultry meat products,0.9342
+2685,feed premixtures,0.6135
+2686,prepared dishes and snacks,0.6715
+2687,poultry meat and poultry meat products,0.963
+2688,meat and meat products (other than poultry),0.8547
+2689,herbs and spices,0.3687
+2690,cereals and bakery products,0.7725
+2691,fish and fish products,1.0
+2692,meat and meat products (other than poultry),1.0
+2693,meat and meat products (other than poultry),1.0
+2694,poultry meat and poultry meat products,0.9969
+2695,poultry meat and poultry meat products,0.9688
+2696,"soups, broths, sauces and condiments",0.4493
+2697,prepared dishes and snacks,0.9742
+2698,fats and oils,0.9984
+2699,"nuts, nut products and seeds",0.8569
+2700,fish and fish products,0.9927
+2701,fruits and vegetables,0.9687
+2702,fruits and vegetables,1.0
+2703,fish and fish products,0.5568
+2704,fruits and vegetables,1.0
+2705,"nuts, nut products and seeds",0.996
+2706,poultry meat and poultry meat products,0.9706
+2707,fish and fish products,0.5818
+2708,"nuts, nut products and seeds",0.9437
+2709,"nuts, nut products and seeds",0.9903
+2710,other food product / mixed,0.4252
+2711,"cocoa and cocoa preparations, coffee and tea",0.9988
+2712,fruits and vegetables,0.998
+2713,poultry meat and poultry meat products,0.9998
+2714,fish and fish products,0.9999
+2715,meat and meat products (other than poultry),0.993
+2716,"dietetic foods, food supplements and fortified foods",0.9845
+2717,poultry meat and poultry meat products,0.9378
+2718,"dietetic foods, food supplements and fortified foods",0.9983
+2719,meat and meat products (other than poultry),1.0
+2720,meat and meat products (other than poultry),1.0
+2721,cereals and bakery products,0.9887
+2722,"dietetic foods, food supplements and fortified foods",0.9999
+2723,fruits and vegetables,0.709
+2724,fruits and vegetables,0.3788
+2725,fish and fish products,0.9997
+2726,non-alcoholic beverages,0.41
+2727,meat and meat products (other than poultry),0.7802
+2728,"soups, broths, sauces and condiments",0.5561
+2729,fish and fish products,0.9999
+2730,cereals and bakery products,0.7709
+2731,"cocoa and cocoa preparations, coffee and tea",0.8483
+2732,"dietetic foods, food supplements and fortified foods",0.998
+2733,fish and fish products,0.9976
+2734,"cocoa and cocoa preparations, coffee and tea",0.8855
+2735,"nuts, nut products and seeds",0.9948
+2736,prepared dishes and snacks,0.9816
+2737,"nuts, nut products and seeds",0.9964
+2738,meat and meat products (other than poultry),0.9253
+2739,"dietetic foods, food supplements and fortified foods",0.9999
+2740,"cocoa and cocoa preparations, coffee and tea",0.2513
+2741,fruits and vegetables,0.9998
+2742,"dietetic foods, food supplements and fortified foods",0.9999
+2743,"nuts, nut products and seeds",0.9943
+2744,"nuts, nut products and seeds",0.5755
+2745,food contact materials,1.0
+2746,fruits and vegetables,0.5259
+2747,"dietetic foods, food supplements and fortified foods",0.9947
+2748,poultry meat and poultry meat products,0.9862
+2749,"dietetic foods, food supplements and fortified foods",0.9982
+2750,feed materials,0.5006
+2751,herbs and spices,0.7645
+2752,"dietetic foods, food supplements and fortified foods",0.9997
+2753,bivalve molluscs and products thereof,0.9997
+2754,fruits and vegetables,1.0
+2755,fish and fish products,0.5807
+2756,fruits and vegetables,0.6731
+2757,"dietetic foods, food supplements and fortified foods",0.9994
+2758,poultry meat and poultry meat products,0.9419
+2759,fruits and vegetables,0.9981
+2760,poultry meat and poultry meat products,0.9995
+2761,"nuts, nut products and seeds",0.9607
+2762,fruits and vegetables,0.999
+2763,fish and fish products,0.9964
+2764,poultry meat and poultry meat products,0.9971
+2765,honey and royal jelly,0.6193
+2766,poultry meat and poultry meat products,0.9784
+2767,"dietetic foods, food supplements and fortified foods",0.7106
+2768,cereals and bakery products,0.6779
+2769,"dietetic foods, food supplements and fortified foods",0.996
+2770,"dietetic foods, food supplements and fortified foods",0.9984
+2771,"dietetic foods, food supplements and fortified foods",0.9996
+2772,cereals and bakery products,0.8426
+2773,herbs and spices,0.9597
+2774,poultry meat and poultry meat products,0.9945
+2775,fruits and vegetables,0.6745
+2776,poultry meat and poultry meat products,1.0
+2777,fats and oils,0.9995
+2778,fish and fish products,1.0
+2779,fruits and vegetables,0.9729
+2780,eggs and egg products,0.9718
+2781,poultry meat and poultry meat products,0.991
+2782,feed materials,0.9999
+2783,fruits and vegetables,0.9994
+2784,herbs and spices,0.7801
+2785,poultry meat and poultry meat products,1.0
+2786,"dietetic foods, food supplements and fortified foods",0.996
+2787,fruits and vegetables,0.9202
+2788,feed additives,0.989
+2789,"nuts, nut products and seeds",0.9947
+2790,fruits and vegetables,0.993
+2791,"nuts, nut products and seeds",0.6246
+2792,"dietetic foods, food supplements and fortified foods",0.997
+2793,fruits and vegetables,0.9996
+2794,poultry meat and poultry meat products,0.9939
+2795,fish and fish products,0.9998
+2796,other food product / mixed,0.6335
+2797,meat and meat products (other than poultry),0.9984
+2798,meat and meat products (other than poultry),0.9997
+2799,"dietetic foods, food supplements and fortified foods",0.9999
+2800,fruits and vegetables,0.9999
+2801,"nuts, nut products and seeds",0.9931
+2802,"dietetic foods, food supplements and fortified foods",0.9987
+2803,"dietetic foods, food supplements and fortified foods",0.999
+2804,food contact materials,0.9351
+2805,poultry meat and poultry meat products,0.9991
+2806,"nuts, nut products and seeds",0.9917
+2807,"dietetic foods, food supplements and fortified foods",0.6897
+2808,crustaceans and products thereof,0.9999
+2809,alcoholic beverages,0.8342
+2810,fruits and vegetables,1.0
+2811,"dietetic foods, food supplements and fortified foods",0.9998
+2812,"cocoa and cocoa preparations, coffee and tea",0.9762
+2813,milk and milk products,0.999
+2814,fruits and vegetables,0.9931
+2815,eggs and egg products,0.9998
+2816,"dietetic foods, food supplements and fortified foods",0.9995
+2817,"nuts, nut products and seeds",0.9993
+2818,poultry meat and poultry meat products,0.862
+2819,milk and milk products,0.9998
+2820,feed materials,0.9956
+2821,confectionery,0.998
+2822,"dietetic foods, food supplements and fortified foods",0.8743
+2823,"dietetic foods, food supplements and fortified foods",0.9986
+2824,fish and fish products,0.9999
+2825,poultry meat and poultry meat products,0.975
+2826,"dietetic foods, food supplements and fortified foods",0.996
+2827,poultry meat and poultry meat products,0.9998
+2828,poultry meat and poultry meat products,0.9998
+2829,"nuts, nut products and seeds",0.9903
+2830,poultry meat and poultry meat products,0.9337
+2831,cereals and bakery products,0.9834
+2832,"soups, broths, sauces and condiments",0.997
+2833,fruits and vegetables,0.9991
+2834,milk and milk products,0.993
+2835,"nuts, nut products and seeds",0.9859
+2836,"dietetic foods, food supplements and fortified foods",0.9412
+2837,fish and fish products,1.0
+2838,"dietetic foods, food supplements and fortified foods",0.9994
+2839,bivalve molluscs and products thereof,0.9994
+2840,herbs and spices,0.9955
+2841,"cocoa and cocoa preparations, coffee and tea",0.996
+2842,poultry meat and poultry meat products,0.9855
+2843,"dietetic foods, food supplements and fortified foods",0.991
+2844,"nuts, nut products and seeds",0.9984
+2845,poultry meat and poultry meat products,0.9579
+2846,confectionery,0.8539
+2847,non-alcoholic beverages,0.9999
+2848,poultry meat and poultry meat products,0.9984
+2849,"nuts, nut products and seeds",0.9658
+2850,confectionery,0.9994
+2851,fruits and vegetables,0.9999
+2852,"soups, broths, sauces and condiments",0.9684
+2853,fruits and vegetables,0.999
+2854,cereals and bakery products,0.926
+2855,poultry meat and poultry meat products,0.9759
+2856,meat and meat products (other than poultry),0.9999
+2857,herbs and spices,0.9601
+2858,herbs and spices,0.9901
+2859,fruits and vegetables,0.9832
+2860,"dietetic foods, food supplements and fortified foods",1.0
+2861,prepared dishes and snacks,0.9915
+2862,poultry meat and poultry meat products,0.9811
+2863,cereals and bakery products,0.8623
+2864,"nuts, nut products and seeds",0.9861
+2865,"nuts, nut products and seeds",0.6482
+2866,herbs and spices,0.8537
+2867,pet food,0.9924
+2868,"dietetic foods, food supplements and fortified foods",1.0
+2869,other food product / mixed,0.7119
+2870,herbs and spices,0.4962
+2871,herbs and spices,0.746
+2872,poultry meat and poultry meat products,0.9996
+2873,poultry meat and poultry meat products,0.9971
+2874,poultry meat and poultry meat products,0.9863
+2875,cephalopods and products thereof,0.9887
+2876,poultry meat and poultry meat products,0.9995
+2877,fruits and vegetables,1.0
+2878,feed materials,0.9471
+2879,fruits and vegetables,0.9973
+2880,poultry meat and poultry meat products,0.9985
+2881,"nuts, nut products and seeds",0.9859
+2882,"dietetic foods, food supplements and fortified foods",0.9998
+2883,fruits and vegetables,0.9963
+2884,cereals and bakery products,0.9974
+2885,"nuts, nut products and seeds",0.876
+2886,"nuts, nut products and seeds",0.9963
+2887,poultry meat and poultry meat products,0.9299
+2888,fruits and vegetables,0.9997
+2889,feed materials,0.9182
+2890,poultry meat and poultry meat products,1.0
+2891,milk and milk products,0.9891
+2892,herbs and spices,0.9838
+2893,poultry meat and poultry meat products,0.9442
+2894,"nuts, nut products and seeds",0.9441
+2895,fruits and vegetables,0.9574
+2896,fruits and vegetables,0.9778
+2897,"dietetic foods, food supplements and fortified foods",0.9994
+2898,pet food,0.9932
+2899,confectionery,0.9992
+2900,"dietetic foods, food supplements and fortified foods",0.9042
+2901,poultry meat and poultry meat products,0.9956
+2902,poultry meat and poultry meat products,0.9443
+2903,other food product / mixed,0.9451
+2904,fish and fish products,0.9999
+2905,poultry meat and poultry meat products,0.9942
+2906,feed materials,0.4529
+2907,"nuts, nut products and seeds",0.9967
+2908,fruits and vegetables,0.9113
+2909,fruits and vegetables,0.9981
+2910,eggs and egg products,0.9999
+2911,fruits and vegetables,0.9999
+2912,"dietetic foods, food supplements and fortified foods",1.0
+2913,fruits and vegetables,0.9994
+2914,fruits and vegetables,0.9677
+2915,"dietetic foods, food supplements and fortified foods",0.9874
+2916,other food product / mixed,0.454
+2917,fruits and vegetables,0.5005
+2918,cereals and bakery products,0.9998
+2919,poultry meat and poultry meat products,0.9986
+2920,"cocoa and cocoa preparations, coffee and tea",0.9928
+2921,fruits and vegetables,1.0
+2922,poultry meat and poultry meat products,0.9994
+2923,fruits and vegetables,1.0
+2924,fish and fish products,1.0
+2925,"dietetic foods, food supplements and fortified foods",0.9998
+2926,fruits and vegetables,0.9983
+2927,herbs and spices,0.9878
+2928,meat and meat products (other than poultry),0.5565
+2929,fruits and vegetables,0.9983
+2930,other food product / mixed,0.7059
+2931,poultry meat and poultry meat products,0.9897
+2932,bivalve molluscs and products thereof,0.3465
+2933,fish and fish products,0.9987
+2934,fish and fish products,0.9999
+2935,fruits and vegetables,0.9956
+2936,fruits and vegetables,0.9998
+2937,"dietetic foods, food supplements and fortified foods",0.9943
+2938,cereals and bakery products,0.9974
+2939,fruits and vegetables,0.9994
+2940,cereals and bakery products,0.6222
+2941,other food product / mixed,0.8599
+2942,fruits and vegetables,0.9984
+2943,fruits and vegetables,0.9983
+2944,"dietetic foods, food supplements and fortified foods",0.9958
+2945,poultry meat and poultry meat products,0.9907
+2946,"cocoa and cocoa preparations, coffee and tea",0.9597
+2947,fruits and vegetables,0.9996
+2948,"dietetic foods, food supplements and fortified foods",0.993
+2949,poultry meat and poultry meat products,0.9998
+2950,non-alcoholic beverages,0.9936
+2951,fruits and vegetables,0.9659
+2952,"nuts, nut products and seeds",0.9952
+2953,non-alcoholic beverages,0.9875
+2954,fruits and vegetables,1.0
+2955,feed materials,0.9992
+2956,ices and desserts,0.6575
+2957,poultry meat and poultry meat products,0.9976
+2958,herbs and spices,0.9876
+2959,feed materials,0.7982
+2960,other food product / mixed,0.3957
+2961,"dietetic foods, food supplements and fortified foods",0.991
+2962,fruits and vegetables,0.9987
+2963,cereals and bakery products,0.9996
+2964,cereals and bakery products,0.8775
+2965,"nuts, nut products and seeds",0.9967
+2966,confectionery,0.6318
+2967,fruits and vegetables,0.9946
+2968,fruits and vegetables,0.9997
+2969,"dietetic foods, food supplements and fortified foods",0.998
+2970,meat and meat products (other than poultry),0.9999
+2971,fruits and vegetables,1.0
+2972,fruits and vegetables,0.8566
+2973,"nuts, nut products and seeds",0.9474
+2974,meat and meat products (other than poultry),0.9927
+2975,non-alcoholic beverages,0.9199
+2976,confectionery,0.955
+2977,fruits and vegetables,0.9993
+2978,meat and meat products (other than poultry),0.9998
+2979,pet food,0.922
+2980,fruits and vegetables,0.9998
+2981,poultry meat and poultry meat products,0.9987
+2982,poultry meat and poultry meat products,0.9497
+2983,poultry meat and poultry meat products,0.9999
+2984,prepared dishes and snacks,0.4522
+2985,fruits and vegetables,0.959
+2986,poultry meat and poultry meat products,0.9709
+2987,fruits and vegetables,0.9995
+2988,feed materials,0.4445
+2989,cereals and bakery products,0.9867
+2990,prepared dishes and snacks,0.8278
+2991,feed materials,0.6346
+2992,fruits and vegetables,1.0
+2993,cereals and bakery products,0.9837
+2994,"nuts, nut products and seeds",0.9979
+2995,crustaceans and products thereof,0.9996
+2996,"nuts, nut products and seeds",0.9955
+2997,"nuts, nut products and seeds",0.9663
+2998,"dietetic foods, food supplements and fortified foods",0.9986
+2999,milk and milk products,0.9958
+3000,"nuts, nut products and seeds",0.9944
+3001,cereals and bakery products,0.6404
+3002,fruits and vegetables,0.9978
+3003,prepared dishes and snacks,0.7321
+3004,food contact materials,0.9997
+3005,"nuts, nut products and seeds",0.9132
+3006,fats and oils,0.9985
+3007,prepared dishes and snacks,0.9339
+3008,herbs and spices,0.6895
+3009,"dietetic foods, food supplements and fortified foods",0.9991
+3010,fruits and vegetables,0.9815
+3011,cereals and bakery products,0.4709
+3012,"nuts, nut products and seeds",0.9212
+3013,feed materials,0.9861
+3014,fruits and vegetables,0.9938
+3015,pet food,0.5941
+3016,"nuts, nut products and seeds",0.9819
+3017,crustaceans and products thereof,0.9893
+3018,cephalopods and products thereof,0.9428
+3019,"nuts, nut products and seeds",0.9943
+3020,herbs and spices,0.6938
+3021,fruits and vegetables,0.9759
+3022,"dietetic foods, food supplements and fortified foods",0.9998
+3023,"nuts, nut products and seeds",0.9819
+3024,poultry meat and poultry meat products,0.998
+3025,"nuts, nut products and seeds",0.9881
+3026,crustaceans and products thereof,0.9986
+3027,meat and meat products (other than poultry),0.9989
+3028,fruits and vegetables,0.9993
+3029,non-alcoholic beverages,0.9757
+3030,poultry meat and poultry meat products,0.944
+3031,poultry meat and poultry meat products,0.9646
+3032,crustaceans and products thereof,0.9922
+3033,fruits and vegetables,0.9975
+3034,"nuts, nut products and seeds",0.9937
+3035,"nuts, nut products and seeds",0.9852
+3036,meat and meat products (other than poultry),0.9441
+3037,"nuts, nut products and seeds",0.9946
+3038,poultry meat and poultry meat products,0.9914
+3039,prepared dishes and snacks,0.7474
+3040,"nuts, nut products and seeds",0.9863
+3041,prepared dishes and snacks,0.9905
+3042,meat and meat products (other than poultry),0.9796
+3043,bivalve molluscs and products thereof,0.9163
+3044,"dietetic foods, food supplements and fortified foods",0.9998
+3045,fruits and vegetables,0.9997
+3046,"dietetic foods, food supplements and fortified foods",0.9953
+3047,cephalopods and products thereof,0.5489
+3048,"nuts, nut products and seeds",0.9916
+3049,cereals and bakery products,0.9998
+3050,milk and milk products,0.9999
+3051,other food product / mixed,0.7446
+3052,fruits and vegetables,0.9993
+3053,"nuts, nut products and seeds",0.9515
+3054,fish and fish products,0.825
+3055,poultry meat and poultry meat products,0.997
+3056,fish and fish products,1.0
+3057,fish and fish products,0.9928
+3058,milk and milk products,0.9704
+3059,prepared dishes and snacks,0.9992
+3060,"nuts, nut products and seeds",0.9923
+3061,meat and meat products (other than poultry),0.5735
+3062,fruits and vegetables,0.9778
+3063,milk and milk products,0.9999
+3064,fruits and vegetables,0.7386
+3065,poultry meat and poultry meat products,0.9925
+3066,herbs and spices,0.9075
+3067,poultry meat and poultry meat products,0.9927
+3068,poultry meat and poultry meat products,0.9941
+3069,meat and meat products (other than poultry),0.9985
+3070,feed materials,0.8883
+3071,feed materials,0.8363
+3072,poultry meat and poultry meat products,0.9998
+3073,food contact materials,1.0
+3074,feed materials,0.8783
+3075,bivalve molluscs and products thereof,0.9869
+3076,"soups, broths, sauces and condiments",0.9983
+3077,"nuts, nut products and seeds",0.9974
+3078,ices and desserts,0.5912
+3079,"dietetic foods, food supplements and fortified foods",0.9993
+3080,poultry meat and poultry meat products,0.9592
+3081,herbs and spices,0.9932
+3082,fruits and vegetables,0.9994
+3083,fruits and vegetables,0.9409
+3084,herbs and spices,0.428
+3085,crustaceans and products thereof,0.9906
+3086,fruits and vegetables,0.9996
+3087,poultry meat and poultry meat products,0.9999
+3088,"nuts, nut products and seeds",0.9971
+3089,poultry meat and poultry meat products,0.9701
+3090,"soups, broths, sauces and condiments",0.955
+3091,fruits and vegetables,0.9839
+3092,fruits and vegetables,0.7799
+3093,"dietetic foods, food supplements and fortified foods",0.9972
+3094,"nuts, nut products and seeds",0.9834
+3095,poultry meat and poultry meat products,0.9993
+3096,cereals and bakery products,0.9456
+3097,other food product / mixed,0.6126
+3098,meat and meat products (other than poultry),0.9998
+3099,"dietetic foods, food supplements and fortified foods",0.9996
+3100,"nuts, nut products and seeds",0.8972
+3101,cereals and bakery products,0.3698
+3102,milk and milk products,0.9571
+3103,confectionery,0.9991
+3104,herbs and spices,0.9877
+3105,fruits and vegetables,0.9785
+3106,feed materials,0.7811
+3107,crustaceans and products thereof,0.9166
+3108,meat and meat products (other than poultry),1.0
+3109,alcoholic beverages,0.9747
+3110,herbs and spices,0.439
+3111,feed additives,0.9799
+3112,prepared dishes and snacks,0.548
+3113,fruits and vegetables,0.9911
+3114,prepared dishes and snacks,0.9992
+3115,poultry meat and poultry meat products,0.9998
+3116,compound feeds,0.4344
+3117,other food product / mixed,0.8493
+3118,other food product / mixed,0.7796
+3119,cereals and bakery products,0.9976
+3120,confectionery,0.9906
+3121,other food product / mixed,0.5483
+3122,milk and milk products,0.8807
+3123,poultry meat and poultry meat products,0.9999
+3124,cereals and bakery products,0.9974
+3125,bivalve molluscs and products thereof,0.9978
+3126,fruits and vegetables,1.0
+3127,fruits and vegetables,0.9999
+3128,poultry meat and poultry meat products,0.9985
+3129,fruits and vegetables,0.9681
+3130,"cocoa and cocoa preparations, coffee and tea",0.9908
+3131,fruits and vegetables,0.7398
+3132,poultry meat and poultry meat products,0.9853
+3133,"dietetic foods, food supplements and fortified foods",0.9728
+3134,"dietetic foods, food supplements and fortified foods",0.9999
+3135,food contact materials,1.0
+3136,"dietetic foods, food supplements and fortified foods",0.9379
+3137,"dietetic foods, food supplements and fortified foods",0.5665
+3138,meat and meat products (other than poultry),0.5464
+3139,crustaceans and products thereof,0.9564
+3140,other food product / mixed,0.3851
+3141,"nuts, nut products and seeds",0.4911
+3142,fruits and vegetables,1.0
+3143,fruits and vegetables,0.9835
+3144,poultry meat and poultry meat products,0.9961
+3145,cereals and bakery products,0.5186
+3146,cereals and bakery products,0.4712
+3147,food contact materials,0.9994
+3148,fish and fish products,1.0
+3149,poultry meat and poultry meat products,0.9771
+3150,poultry meat and poultry meat products,0.9999
+3151,"nuts, nut products and seeds",0.982
+3152,fats and oils,0.9997
+3153,prepared dishes and snacks,0.9734
+3154,herbs and spices,0.9786
+3155,"dietetic foods, food supplements and fortified foods",1.0
+3156,poultry meat and poultry meat products,0.9995
+3157,"dietetic foods, food supplements and fortified foods",0.997
+3158,confectionery,0.9963
+3159,"nuts, nut products and seeds",0.991
+3160,"cocoa and cocoa preparations, coffee and tea",0.9829
+3161,fruits and vegetables,0.9995
+3162,fruits and vegetables,1.0
+3163,poultry meat and poultry meat products,1.0
+3164,food contact materials,0.9982
+3165,cereals and bakery products,0.9997
+3166,fruits and vegetables,0.9945
+3167,fish and fish products,0.9978
+3168,fish and fish products,0.999
+3169,fish and fish products,0.9998
+3170,"dietetic foods, food supplements and fortified foods",0.9996
+3171,poultry meat and poultry meat products,0.9843
+3172,feed materials,0.479
+3173,fruits and vegetables,0.9992
+3174,fruits and vegetables,0.9789
+3175,herbs and spices,0.9821
+3176,bivalve molluscs and products thereof,0.9979
+3177,confectionery,0.993
+3178,confectionery,0.9995
+3179,"dietetic foods, food supplements and fortified foods",0.9924
+3180,fruits and vegetables,0.9978
+3181,poultry meat and poultry meat products,0.9964
+3182,fruits and vegetables,0.9594
+3183,poultry meat and poultry meat products,0.996
+3184,herbs and spices,0.9538
+3185,prepared dishes and snacks,0.7837
+3186,milk and milk products,0.9997
+3187,prepared dishes and snacks,0.6946
+3188,food contact materials,0.9984
+3189,"dietetic foods, food supplements and fortified foods",0.9999
+3190,poultry meat and poultry meat products,0.9953
+3191,"nuts, nut products and seeds",0.9823
+3192,alcoholic beverages,0.8526
+3193,"nuts, nut products and seeds",0.991
+3194,poultry meat and poultry meat products,0.9996
+3195,fruits and vegetables,0.9816
+3196,cereals and bakery products,0.9574
+3197,poultry meat and poultry meat products,0.991
+3198,prepared dishes and snacks,0.84
+3199,herbs and spices,0.9301
+3200,poultry meat and poultry meat products,1.0
+3201,non-alcoholic beverages,0.9977
+3202,milk and milk products,0.9987
+3203,pet food,0.9967
+3204,other food product / mixed,0.3485
+3205,"nuts, nut products and seeds",0.8745
+3206,cereals and bakery products,0.9676
+3207,poultry meat and poultry meat products,0.9998
+3208,fish and fish products,0.683
+3209,fruits and vegetables,0.9985
+3210,"nuts, nut products and seeds",0.702
+3211,fish and fish products,0.9999
+3212,fish and fish products,0.9999
+3213,prepared dishes and snacks,0.8302
+3214,poultry meat and poultry meat products,0.9995
+3215,fruits and vegetables,0.9571
+3216,"nuts, nut products and seeds",0.9821
+3217,poultry meat and poultry meat products,0.9889
+3218,"nuts, nut products and seeds",0.9907
+3219,poultry meat and poultry meat products,0.9995
+3220,cereals and bakery products,0.9983
+3221,bivalve molluscs and products thereof,0.9631
+3222,fruits and vegetables,0.9997
+3223,meat and meat products (other than poultry),0.9998
+3224,fish and fish products,0.6406
+3225,bivalve molluscs and products thereof,0.9982
+3226,fruits and vegetables,0.9988
+3227,meat and meat products (other than poultry),0.9282
+3228,"dietetic foods, food supplements and fortified foods",0.9948
+3229,cereals and bakery products,0.9759
+3230,fish and fish products,0.997
+3231,meat and meat products (other than poultry),0.9599
+3232,other food product / mixed,0.5583
+3233,prepared dishes and snacks,0.9176
+3234,fruits and vegetables,0.8535
+3235,fish and fish products,0.895
+3236,meat and meat products (other than poultry),0.9989
+3237,cereals and bakery products,0.8858
+3238,poultry meat and poultry meat products,0.9997
+3239,feed materials,0.8941
+3240,"dietetic foods, food supplements and fortified foods",0.9992
+3241,milk and milk products,0.9999
+3242,herbs and spices,0.882
+3243,"nuts, nut products and seeds",0.9802
+3244,other food product / mixed,0.6477
+3245,cereals and bakery products,0.5128
+3246,non-alcoholic beverages,0.9964
+3247,feed materials,1.0
+3248,"cocoa and cocoa preparations, coffee and tea",0.9986
+3249,food contact materials,1.0
+3250,poultry meat and poultry meat products,1.0
+3251,food contact materials,0.922
+3252,meat and meat products (other than poultry),0.9999
+3253,cereals and bakery products,0.9596
+3254,poultry meat and poultry meat products,0.9701
+3255,meat and meat products (other than poultry),0.9999
+3256,eggs and egg products,0.9999
+3257,poultry meat and poultry meat products,0.9762
+3258,poultry meat and poultry meat products,1.0
+3259,"dietetic foods, food supplements and fortified foods",0.424
+3260,"dietetic foods, food supplements and fortified foods",0.9999
+3261,fats and oils,0.9926
+3262,"cocoa and cocoa preparations, coffee and tea",0.9781
+3263,compound feeds,0.7367
+3264,"nuts, nut products and seeds",0.9783
+3265,poultry meat and poultry meat products,0.9995
+3266,pet food,0.993
+3267,fruits and vegetables,0.9915
+3268,poultry meat and poultry meat products,0.9979
+3269,meat and meat products (other than poultry),0.9456
+3270,herbs and spices,0.7617
+3271,"cocoa and cocoa preparations, coffee and tea",0.8768
+3272,fish and fish products,0.9889
+3273,fruits and vegetables,0.5325
+3274,confectionery,0.9739
+3275,other food product / mixed,0.8959
+3276,prepared dishes and snacks,0.5266
+3277,fruits and vegetables,1.0
+3278,fruits and vegetables,0.9966
+3279,food contact materials,0.9997
+3280,fruits and vegetables,1.0
+3281,fruits and vegetables,0.9997
+3282,poultry meat and poultry meat products,0.987
+3283,fruits and vegetables,0.7115
+3284,feed materials,0.9995
+3285,poultry meat and poultry meat products,0.9998
+3286,poultry meat and poultry meat products,1.0
+3287,poultry meat and poultry meat products,0.9998
+3288,fish and fish products,0.9997
+3289,confectionery,0.9661
+3290,natural mineral waters,0.9368
+3291,poultry meat and poultry meat products,0.9614
+3292,cereals and bakery products,0.9089
+3293,prepared dishes and snacks,0.9852
+3294,"cocoa and cocoa preparations, coffee and tea",0.9514
+3295,fruits and vegetables,0.9998
+3296,meat and meat products (other than poultry),1.0
+3297,fruits and vegetables,0.9999
+3298,fruits and vegetables,0.9908
+3299,confectionery,0.9861
+3300,"nuts, nut products and seeds",0.9823
+3301,fruits and vegetables,0.9995
+3302,fruits and vegetables,0.9996
+3303,fish and fish products,1.0
+3304,fish and fish products,0.9986
+3305,feed materials,0.9959
+3306,fish and fish products,0.9998
+3307,poultry meat and poultry meat products,0.9678
+3308,"nuts, nut products and seeds",0.9495
+3309,"cocoa and cocoa preparations, coffee and tea",0.5079
+3310,fruits and vegetables,1.0
+3311,poultry meat and poultry meat products,0.7162
+3312,poultry meat and poultry meat products,0.7257
+3313,non-alcoholic beverages,0.6902
+3314,cereals and bakery products,0.9868
+3315,cereals and bakery products,0.9936
+3316,"nuts, nut products and seeds",0.9868
+3317,confectionery,0.5627
+3318,"nuts, nut products and seeds",0.995
+3319,fruits and vegetables,0.9645
+3320,poultry meat and poultry meat products,0.9741
+3321,poultry meat and poultry meat products,0.9439
+3322,fish and fish products,0.8976
+3323,"nuts, nut products and seeds",0.9302
+3324,fish and fish products,1.0
+3325,food contact materials,1.0
+3326,fruits and vegetables,0.8075
+3327,crustaceans and products thereof,0.6087
+3328,"nuts, nut products and seeds",0.9989
+3329,fish and fish products,1.0
+3330,herbs and spices,0.9954
+3331,cereals and bakery products,0.9999
+3332,"soups, broths, sauces and condiments",0.5571
+3333,fruits and vegetables,1.0
+3334,meat and meat products (other than poultry),0.9299
+3335,confectionery,0.6342
+3336,fruits and vegetables,0.9974
+3337,fruits and vegetables,0.9973
+3338,fruits and vegetables,0.9333
+3339,"nuts, nut products and seeds",0.9697
+3340,fish and fish products,1.0
+3341,feed materials,1.0
+3342,other food product / mixed,0.8629
+3343,"dietetic foods, food supplements and fortified foods",0.9999
+3344,feed additives,0.9976
+3345,"nuts, nut products and seeds",0.9989
+3346,poultry meat and poultry meat products,0.9993
+3347,fish and fish products,0.9984
+3348,food contact materials,1.0
+3349,herbs and spices,0.9458
+3350,fruits and vegetables,0.9989
+3351,fruits and vegetables,0.9998
+3352,fruits and vegetables,0.9698
+3353,"nuts, nut products and seeds",0.9616
+3354,fish and fish products,0.9989
+3355,fruits and vegetables,0.9999
+3356,pet food,0.756
+3357,fruits and vegetables,0.993
+3358,"dietetic foods, food supplements and fortified foods",0.6701
+3359,"cocoa and cocoa preparations, coffee and tea",0.9816
+3360,"cocoa and cocoa preparations, coffee and tea",0.9819
+3361,fruits and vegetables,0.9984
+3362,"cocoa and cocoa preparations, coffee and tea",0.976
+3363,poultry meat and poultry meat products,0.9998
+3364,feed materials,0.9996
+3365,herbs and spices,0.6138
+3366,herbs and spices,0.9992
+3367,fruits and vegetables,0.9896
+3368,fruits and vegetables,0.9988
+3369,"cocoa and cocoa preparations, coffee and tea",0.9995
+3370,food contact materials,0.9997
+3371,meat and meat products (other than poultry),0.9997
+3372,fruits and vegetables,0.9876
+3373,crustaceans and products thereof,0.9733
+3374,poultry meat and poultry meat products,0.9983
+3375,fats and oils,0.997
+3376,fruits and vegetables,0.9983
+3377,poultry meat and poultry meat products,0.9933
+3378,"nuts, nut products and seeds",0.9936
+3379,poultry meat and poultry meat products,0.9989
+3380,cereals and bakery products,0.9865
+3381,feed materials,0.9607
+3382,meat and meat products (other than poultry),0.9116
+3383,fruits and vegetables,0.9987
+3384,"cocoa and cocoa preparations, coffee and tea",0.9996
+3385,herbs and spices,0.4471
+3386,"dietetic foods, food supplements and fortified foods",0.9998
+3387,"dietetic foods, food supplements and fortified foods",0.9956
+3388,cereals and bakery products,0.8949
+3389,"nuts, nut products and seeds",0.9156
+3390,"nuts, nut products and seeds",0.9167
+3391,fish and fish products,1.0
+3392,poultry meat and poultry meat products,0.9989
+3393,fish and fish products,0.9995
+3394,"dietetic foods, food supplements and fortified foods",0.7638
+3395,cereals and bakery products,0.8321
+3396,fish and fish products,0.9997
+3397,meat and meat products (other than poultry),0.9998
+3398,"dietetic foods, food supplements and fortified foods",0.9935
+3399,fruits and vegetables,0.9999
+3400,fruits and vegetables,0.9223
+3401,fruits and vegetables,1.0
+3402,fruits and vegetables,0.9383
+3403,"nuts, nut products and seeds",0.9787
+3404,fish and fish products,0.9979
+3405,"nuts, nut products and seeds",0.8923
+3406,"dietetic foods, food supplements and fortified foods",0.9743
+3407,"dietetic foods, food supplements and fortified foods",0.9996
+3408,confectionery,0.9531
+3409,herbs and spices,0.9925
+3410,cereals and bakery products,0.9996
+3411,cereals and bakery products,0.9974
+3412,food contact materials,1.0
+3413,milk and milk products,1.0
+3414,poultry meat and poultry meat products,0.9431
+3415,"dietetic foods, food supplements and fortified foods",0.5305
+3416,fruits and vegetables,1.0
+3417,feed materials,0.9926
+3418,fruits and vegetables,1.0
+3419,"dietetic foods, food supplements and fortified foods",0.9996
+3420,"nuts, nut products and seeds",0.9965
+3421,milk and milk products,0.9975
+3422,fruits and vegetables,0.9995
+3423,poultry meat and poultry meat products,0.9369
+3424,prepared dishes and snacks,0.8303
+3425,poultry meat and poultry meat products,0.9431
+3426,prepared dishes and snacks,0.8794
+3427,"dietetic foods, food supplements and fortified foods",0.9735
+3428,poultry meat and poultry meat products,0.9938
+3429,meat and meat products (other than poultry),1.0
+3430,cereals and bakery products,0.9515
+3431,poultry meat and poultry meat products,0.9796
+3432,"nuts, nut products and seeds",0.9733
+3433,fruits and vegetables,0.9834
+3434,fats and oils,0.9958
+3435,meat and meat products (other than poultry),0.9992
+3436,"soups, broths, sauces and condiments",0.9915
+3437,poultry meat and poultry meat products,0.977
+3438,fruits and vegetables,0.9993
+3439,fruits and vegetables,0.9997
+3440,meat and meat products (other than poultry),1.0
+3441,fish and fish products,0.9994
+3442,fruits and vegetables,0.976
+3443,meat and meat products (other than poultry),0.9998
+3444,pet food,0.9849
+3445,pet food,0.97
+3446,confectionery,0.9914
+3447,prepared dishes and snacks,0.2664
+3448,feed premixtures,0.5458
+3449,food additives and flavourings,0.5444
+3450,fruits and vegetables,0.9982
+3451,non-alcoholic beverages,0.4404
+3452,poultry meat and poultry meat products,0.9486
+3453,fruits and vegetables,0.9989
+3454,cereals and bakery products,0.7812
+3455,fruits and vegetables,0.9875
+3456,poultry meat and poultry meat products,0.9826
+3457,"dietetic foods, food supplements and fortified foods",1.0
+3458,fruits and vegetables,0.9935
+3459,poultry meat and poultry meat products,0.9926
+3460,milk and milk products,1.0
+3461,fish and fish products,0.9996
+3462,"dietetic foods, food supplements and fortified foods",0.9983
+3463,fruits and vegetables,0.9966
+3464,"dietetic foods, food supplements and fortified foods",0.9935
+3465,other food product / mixed,0.5378
+3466,herbs and spices,0.7952
+3467,herbs and spices,0.8441
+3468,"nuts, nut products and seeds",0.9403
+3469,fruits and vegetables,0.9998
+3470,"nuts, nut products and seeds",0.9995
+3471,fruits and vegetables,0.9962
+3472,prepared dishes and snacks,0.9497
+3473,poultry meat and poultry meat products,0.9975
+3474,meat and meat products (other than poultry),0.9804
+3475,poultry meat and poultry meat products,0.9786
+3476,meat and meat products (other than poultry),1.0
+3477,herbs and spices,0.9995
+3478,poultry meat and poultry meat products,0.9999
+3479,fruits and vegetables,1.0
+3480,poultry meat and poultry meat products,0.9993
+3481,poultry meat and poultry meat products,0.966
+3482,"nuts, nut products and seeds",0.6425
+3483,food contact materials,1.0
+3484,fruits and vegetables,1.0
+3485,feed materials,1.0
+3486,fruits and vegetables,0.9996
+3487,poultry meat and poultry meat products,0.9995
+3488,poultry meat and poultry meat products,0.9952
+3489,milk and milk products,1.0
+3490,meat and meat products (other than poultry),0.9995
+3491,food contact materials,1.0
+3492,prepared dishes and snacks,0.9772
+3493,"nuts, nut products and seeds",0.7473
+3494,fruits and vegetables,0.9988
+3495,poultry meat and poultry meat products,0.8577
+3496,meat and meat products (other than poultry),1.0
+3497,fruits and vegetables,0.9797
+3498,confectionery,0.9926
+3499,cephalopods and products thereof,0.9974
+3500,fruits and vegetables,1.0
+3501,"nuts, nut products and seeds",0.9937
+3502,poultry meat and poultry meat products,0.9993
+3503,fruits and vegetables,0.9993
+3504,fish and fish products,0.9998
+3505,herbs and spices,0.6553
+3506,"nuts, nut products and seeds",0.9896
+3507,fruits and vegetables,0.9998
+3508,poultry meat and poultry meat products,0.9493
+3509,fish and fish products,1.0
+3510,cereals and bakery products,0.7579
+3511,poultry meat and poultry meat products,0.9983
+3512,cereals and bakery products,0.3802
+3513,crustaceans and products thereof,0.7116
+3514,poultry meat and poultry meat products,0.9997
+3515,pet food,0.9989
+3516,poultry meat and poultry meat products,0.9998
+3517,poultry meat and poultry meat products,0.9998
+3518,honey and royal jelly,0.9995
+3519,poultry meat and poultry meat products,0.9998
+3520,cereals and bakery products,0.9996
+3521,fish and fish products,0.9976
+3522,poultry meat and poultry meat products,0.9991
+3523,meat and meat products (other than poultry),1.0
+3524,poultry meat and poultry meat products,0.9998
+3525,meat and meat products (other than poultry),1.0
+3526,honey and royal jelly,0.9997
+3527,"nuts, nut products and seeds",0.9375
+3528,meat and meat products (other than poultry),1.0
+3529,food contact materials,1.0
+3530,cereals and bakery products,0.9996
+3531,poultry meat and poultry meat products,0.9995
+3532,"dietetic foods, food supplements and fortified foods",0.999
+3533,other food product / mixed,0.7071
+3534,poultry meat and poultry meat products,0.9985
+3535,food contact materials,1.0
+3536,cereals and bakery products,0.9751
+3537,fruits and vegetables,0.9995
+3538,feed materials,0.9705
+3539,feed materials,0.8448
+3540,poultry meat and poultry meat products,0.9079
+3541,prepared dishes and snacks,0.9976
+3542,meat and meat products (other than poultry),0.9913
+3543,"soups, broths, sauces and condiments",0.9869
+3544,cereals and bakery products,0.9979
+3545,cereals and bakery products,0.9989
+3546,fruits and vegetables,0.5849
+3547,poultry meat and poultry meat products,0.9936
+3548,fruits and vegetables,0.9931
+3549,prepared dishes and snacks,0.9677
+3550,"nuts, nut products and seeds",0.4151
+3551,poultry meat and poultry meat products,0.995
+3552,alcoholic beverages,0.8912
+3553,fruits and vegetables,0.9816
+3554,poultry meat and poultry meat products,0.983
+3555,poultry meat and poultry meat products,0.9958
+3556,meat and meat products (other than poultry),0.933
+3557,"cocoa and cocoa preparations, coffee and tea",0.9963
+3558,cereals and bakery products,0.9573
+3559,fish and fish products,0.9992
+3560,meat and meat products (other than poultry),0.998
+3561,bivalve molluscs and products thereof,0.9999
+3562,poultry meat and poultry meat products,0.9899
+3563,bivalve molluscs and products thereof,0.7311
+3564,meat and meat products (other than poultry),0.9982
+3565,fruits and vegetables,0.9998
+3566,fish and fish products,1.0
+3567,cereals and bakery products,0.9839
+3568,confectionery,0.9927
+3569,fruits and vegetables,0.9993
+3570,feed materials,0.8962
+3571,fruits and vegetables,1.0
+3572,eggs and egg products,1.0
+3573,compound feeds,0.4647
+3574,meat and meat products (other than poultry),0.9887
+3575,poultry meat and poultry meat products,0.9959
+3576,fruits and vegetables,0.6192
+3577,"cocoa and cocoa preparations, coffee and tea",0.9638
+3578,fruits and vegetables,0.9999
+3579,herbs and spices,0.976
+3580,fish and fish products,0.9999
+3581,prepared dishes and snacks,0.968
+3582,pet food,0.9729
+3583,fruits and vegetables,0.9991
+3584,fruits and vegetables,0.5643
+3585,fruits and vegetables,0.9996
+3586,crustaceans and products thereof,0.9937
+3587,non-alcoholic beverages,0.9844
+3588,"dietetic foods, food supplements and fortified foods",0.994
+3589,bivalve molluscs and products thereof,0.9999
+3590,"soups, broths, sauces and condiments",0.6778
+3591,poultry meat and poultry meat products,0.9882
+3592,other food product / mixed,0.9872
+3593,confectionery,0.499
+3594,poultry meat and poultry meat products,0.9987
+3595,fruits and vegetables,0.9969
+3596,"dietetic foods, food supplements and fortified foods",0.9994
+3597,"soups, broths, sauces and condiments",0.9752
+3598,crustaceans and products thereof,0.9952
+3599,poultry meat and poultry meat products,0.9974
+3600,eggs and egg products,0.9992
+3601,"cocoa and cocoa preparations, coffee and tea",0.9668
+3602,fruits and vegetables,0.9999
+3603,meat and meat products (other than poultry),1.0
+3604,fish and fish products,1.0
+3605,poultry meat and poultry meat products,0.9982
+3606,fruits and vegetables,1.0
+3607,fruits and vegetables,0.9713
+3608,fruits and vegetables,0.9994
+3609,milk and milk products,1.0
+3610,other food product / mixed,0.8245
+3611,pet food,0.8823
+3612,herbs and spices,0.9801
+3613,feed materials,0.9486
+3614,"dietetic foods, food supplements and fortified foods",0.6954
+3615,poultry meat and poultry meat products,0.9996
+3616,fruits and vegetables,0.9426
+3617,"dietetic foods, food supplements and fortified foods",0.997
+3618,fruits and vegetables,1.0
+3619,herbs and spices,0.887
+3620,"dietetic foods, food supplements and fortified foods",0.995
+3621,fruits and vegetables,0.2265
+3622,"nuts, nut products and seeds",0.9899
+3623,"nuts, nut products and seeds",0.9206
+3624,fruits and vegetables,1.0
+3625,cereals and bakery products,0.7901
+3626,"nuts, nut products and seeds",0.9981
+3627,fish and fish products,0.9997
+3628,fish and fish products,0.9997
+3629,cereals and bakery products,0.998
+3630,crustaceans and products thereof,0.9782
+3631,"nuts, nut products and seeds",0.9588
+3632,"nuts, nut products and seeds",0.9588
+3633,prepared dishes and snacks,0.5985
+3634,"dietetic foods, food supplements and fortified foods",0.9996
+3635,poultry meat and poultry meat products,0.9982
+3636,food contact materials,0.978
+3637,prepared dishes and snacks,0.9559
+3638,fats and oils,0.9858
+3639,fish and fish products,0.9999
+3640,cereals and bakery products,0.9862
+3641,herbs and spices,0.9844
+3642,fruits and vegetables,0.9984
+3643,"soups, broths, sauces and condiments",0.9997
+3644,fruits and vegetables,0.9998
+3645,eggs and egg products,0.9999
+3646,milk and milk products,0.3337
+3647,fish and fish products,0.9916
+3648,fruits and vegetables,0.966
+3649,"nuts, nut products and seeds",0.9482
+3650,feed materials,0.9957
+3651,fruits and vegetables,0.9944
+3652,fruits and vegetables,0.9919
+3653,cereals and bakery products,0.6611
+3654,fish and fish products,0.9699
+3655,prepared dishes and snacks,0.9979
+3656,food contact materials,1.0
+3657,herbs and spices,0.9615
+3658,feed materials,0.9934
+3659,"dietetic foods, food supplements and fortified foods",0.9999
+3660,meat and meat products (other than poultry),0.8817
+3661,cereals and bakery products,0.9623
+3662,fruits and vegetables,0.625
+3663,"dietetic foods, food supplements and fortified foods",0.9818
+3664,food contact materials,1.0
+3665,fruits and vegetables,0.9922
+3666,poultry meat and poultry meat products,0.9907
+3667,herbs and spices,0.4842
+3668,fruits and vegetables,0.9959
+3669,fruits and vegetables,0.7162
+3670,"dietetic foods, food supplements and fortified foods",0.9465
+3671,fruits and vegetables,0.9997
+3672,other food product / mixed,0.5828
+3673,"dietetic foods, food supplements and fortified foods",0.6751
+3674,herbs and spices,0.9878
+3675,meat and meat products (other than poultry),0.9988
+3676,meat and meat products (other than poultry),0.9999
+3677,fruits and vegetables,0.5855
+3678,poultry meat and poultry meat products,0.9851
+3679,feed materials,0.986
+3680,bivalve molluscs and products thereof,0.9972
+3681,poultry meat and poultry meat products,0.9805
+3682,cereals and bakery products,0.9622
+3683,feed materials,0.9865
+3684,ices and desserts,0.9596
+3685,other food product / mixed,0.2893
+3686,fish and fish products,1.0
+3687,"cocoa and cocoa preparations, coffee and tea",0.5367
+3688,fruits and vegetables,0.9997
+3689,poultry meat and poultry meat products,0.9717
+3690,cereals and bakery products,0.9777
+3691,"dietetic foods, food supplements and fortified foods",0.9935
+3692,"nuts, nut products and seeds",0.9342
+3693,poultry meat and poultry meat products,0.9998
+3694,compound feeds,0.5676
+3695,herbs and spices,0.9247
+3696,meat and meat products (other than poultry),0.9999
+3697,"dietetic foods, food supplements and fortified foods",0.9983
+3698,pet food,0.6811
+3699,"nuts, nut products and seeds",0.9307
+3700,poultry meat and poultry meat products,0.3954
+3701,"soups, broths, sauces and condiments",0.9254
+3702,feed materials,0.8078
+3703,"dietetic foods, food supplements and fortified foods",0.9997
+3704,meat and meat products (other than poultry),0.9998
+3705,other food product / mixed,0.9521
+3706,fruits and vegetables,0.9993
+3707,fish and fish products,0.9997
+3708,fish and fish products,0.9997
+3709,fish and fish products,1.0
+3710,bivalve molluscs and products thereof,0.9884
+3711,cereals and bakery products,0.9894
+3712,"dietetic foods, food supplements and fortified foods",0.9135
+3713,fish and fish products,0.9999
+3714,"dietetic foods, food supplements and fortified foods",0.9994
+3715,meat and meat products (other than poultry),1.0
+3716,fruits and vegetables,0.9989
+3717,poultry meat and poultry meat products,0.9987
+3718,poultry meat and poultry meat products,0.9998
+3719,cereals and bakery products,0.8507
+3720,"dietetic foods, food supplements and fortified foods",0.9965
+3721,fruits and vegetables,0.5665
+3722,poultry meat and poultry meat products,0.9996
+3723,"soups, broths, sauces and condiments",0.9997
+3724,milk and milk products,0.8501
+3725,poultry meat and poultry meat products,0.9909
+3726,feed materials,0.9937
+3727,"dietetic foods, food supplements and fortified foods",1.0
+3728,fruits and vegetables,0.9992
+3729,fruits and vegetables,0.9977
+3730,fruits and vegetables,0.9999
+3731,food contact materials,1.0
+3732,alcoholic beverages,0.9999
+3733,feed materials,0.9997
+3734,"cocoa and cocoa preparations, coffee and tea",0.957
+3735,"dietetic foods, food supplements and fortified foods",0.9973
+3736,other food product / mixed,0.7821
+3737,poultry meat and poultry meat products,0.9202
+3738,fish and fish products,0.9995
+3739,"nuts, nut products and seeds",0.9977
+3740,fruits and vegetables,0.9862
+3741,cereals and bakery products,0.5586
+3742,herbs and spices,0.7458
+3743,bivalve molluscs and products thereof,0.9977
+3744,cereals and bakery products,0.9982
+3745,cephalopods and products thereof,0.7761
+3746,"dietetic foods, food supplements and fortified foods",0.9999
+3747,"dietetic foods, food supplements and fortified foods",0.9991
+3748,fish and fish products,0.9969
+3749,food contact materials,0.9999
+3750,fruits and vegetables,0.9999
+3751,confectionery,0.9555
+3752,bivalve molluscs and products thereof,1.0
+3753,poultry meat and poultry meat products,0.9995
+3754,herbs and spices,0.9277
+3755,poultry meat and poultry meat products,0.9991
+3756,herbs and spices,0.995
+3757,"cocoa and cocoa preparations, coffee and tea",0.986
+3758,fish and fish products,0.9999
+3759,poultry meat and poultry meat products,0.9979
+3760,fish and fish products,0.9996
+3761,bivalve molluscs and products thereof,0.9959
+3762,meat and meat products (other than poultry),0.6794
+3763,bivalve molluscs and products thereof,0.9999
+3764,feed materials,0.9998
+3765,feed materials,0.9998
+3766,eggs and egg products,0.7956
+3767,fruits and vegetables,0.9117
+3768,fruits and vegetables,0.998
+3769,cereals and bakery products,0.8976
+3770,"nuts, nut products and seeds",0.8592
+3771,feed materials,0.8548
+3772,meat and meat products (other than poultry),0.9933
+3773,"soups, broths, sauces and condiments",0.9773
+3774,fish and fish products,0.7607
+3775,food contact materials,1.0
+3776,crustaceans and products thereof,0.9986
+3777,poultry meat and poultry meat products,0.9874
+3778,fruits and vegetables,0.9768
+3779,fruits and vegetables,0.9815
+3780,fruits and vegetables,1.0
+3781,fruits and vegetables,1.0
+3782,fruits and vegetables,0.8867
+3783,cereals and bakery products,0.9496
+3784,"nuts, nut products and seeds",0.9615
+3785,"dietetic foods, food supplements and fortified foods",0.9966
+3786,herbs and spices,0.8342
+3787,fruits and vegetables,1.0
+3788,fruits and vegetables,0.3607
+3789,"soups, broths, sauces and condiments",0.7099
+3790,fish and fish products,0.9999
+3791,pet food,0.6476
+3792,fruits and vegetables,0.9563
+3793,cereals and bakery products,0.5185
+3794,herbs and spices,0.9875
+3795,prepared dishes and snacks,0.5141
+3796,fruits and vegetables,1.0
+3797,other food product / mixed,0.9549
+3798,fruits and vegetables,0.9995
+3799,poultry meat and poultry meat products,0.9984
+3800,poultry meat and poultry meat products,0.9789
+3801,"cocoa and cocoa preparations, coffee and tea",0.9496
+3802,food contact materials,0.8143
+3803,pet food,0.9859
+3804,"dietetic foods, food supplements and fortified foods",0.959
+3805,fruits and vegetables,0.9998
+3806,eggs and egg products,0.9949
+3807,fruits and vegetables,0.9992
+3808,poultry meat and poultry meat products,0.9981
+3809,meat and meat products (other than poultry),0.9911
+3810,meat and meat products (other than poultry),0.9997
+3811,bivalve molluscs and products thereof,0.9981
+3812,cereals and bakery products,0.6688
+3813,poultry meat and poultry meat products,0.9994
+3814,poultry meat and poultry meat products,1.0
+3815,feed materials,0.9874
+3816,"nuts, nut products and seeds",0.9905
+3817,bivalve molluscs and products thereof,0.9068
+3818,meat and meat products (other than poultry),0.5235
+3819,milk and milk products,0.8953
+3820,poultry meat and poultry meat products,0.9672
+3821,herbs and spices,0.9373
+3822,fruits and vegetables,0.9995
+3823,poultry meat and poultry meat products,1.0
+3824,prepared dishes and snacks,0.6911
+3825,fruits and vegetables,0.9999
+3826,prepared dishes and snacks,0.429
+3827,fruits and vegetables,0.9999
+3828,meat and meat products (other than poultry),0.998
+3829,"dietetic foods, food supplements and fortified foods",0.9999
+3830,feed materials,0.9996
+3831,fruits and vegetables,0.9999
+3832,"nuts, nut products and seeds",0.9995
+3833,"cocoa and cocoa preparations, coffee and tea",0.9958
+3834,food contact materials,0.9973
+3835,fruits and vegetables,1.0
+3836,poultry meat and poultry meat products,0.9996
+3837,cereals and bakery products,0.5774
+3838,herbs and spices,0.8466
+3839,"dietetic foods, food supplements and fortified foods",0.9997
+3840,fruits and vegetables,0.558
+3841,fruits and vegetables,0.9253
+3842,prepared dishes and snacks,0.4675
+3843,"dietetic foods, food supplements and fortified foods",0.9986
+3844,fruits and vegetables,0.9993
+3845,fruits and vegetables,1.0
+3846,cereals and bakery products,0.7017
+3847,poultry meat and poultry meat products,0.9338
+3848,feed materials,0.9998
+3849,"dietetic foods, food supplements and fortified foods",0.9108
+3850,"cocoa and cocoa preparations, coffee and tea",0.9984
+3851,poultry meat and poultry meat products,0.9655
+3852,food contact materials,1.0
+3853,crustaceans and products thereof,0.6113
+3854,"dietetic foods, food supplements and fortified foods",0.9981
+3855,fruits and vegetables,0.9999
+3856,bivalve molluscs and products thereof,0.9999
+3857,fruits and vegetables,0.9991
+3858,"soups, broths, sauces and condiments",0.9924
+3859,feed materials,0.9456
+3860,meat and meat products (other than poultry),1.0
+3861,fish and fish products,0.9999
+3862,fish and fish products,0.9992
+3863,"dietetic foods, food supplements and fortified foods",0.6433
+3864,meat and meat products (other than poultry),0.5817
+3865,fats and oils,0.9943
+3866,pet food,0.9686
+3867,fruits and vegetables,0.9999
+3868,fish and fish products,0.9964
+3869,milk and milk products,0.9996
+3870,other food product / mixed,0.5308
+3871,feed materials,0.9974
+3872,fruits and vegetables,0.9999
+3873,feed materials,1.0
+3874,poultry meat and poultry meat products,0.9989
+3875,food contact materials,0.9999
+3876,fruits and vegetables,0.9829
+3877,fruits and vegetables,0.988
+3878,"dietetic foods, food supplements and fortified foods",0.9955
+3879,milk and milk products,0.9934
+3880,confectionery,0.9979
+3881,bivalve molluscs and products thereof,0.9996
+3882,milk and milk products,0.9524
+3883,milk and milk products,0.9811
+3884,meat and meat products (other than poultry),0.9999
+3885,poultry meat and poultry meat products,0.9988
+3886,"dietetic foods, food supplements and fortified foods",0.999
+3887,"cocoa and cocoa preparations, coffee and tea",0.8201
+3888,"dietetic foods, food supplements and fortified foods",0.9173
+3889,fruits and vegetables,1.0
+3890,fruits and vegetables,0.9998
+3891,fruits and vegetables,0.9839
+3892,bivalve molluscs and products thereof,0.293
+3893,milk and milk products,0.9995
+3894,food contact materials,1.0
+3895,fruits and vegetables,0.9909
+3896,fruits and vegetables,1.0
+3897,meat and meat products (other than poultry),0.9995
+3898,meat and meat products (other than poultry),0.9856
+3899,"nuts, nut products and seeds",0.9874
+3900,cereals and bakery products,0.6223
+3901,feed materials,0.9106
+3902,fruits and vegetables,0.9997
+3903,prepared dishes and snacks,0.4868
+3904,fruits and vegetables,0.9998
+3905,poultry meat and poultry meat products,0.9998
+3906,poultry meat and poultry meat products,1.0
+3907,fruits and vegetables,0.9223
+3908,"dietetic foods, food supplements and fortified foods",0.9926
+3909,"dietetic foods, food supplements and fortified foods",0.3334
+3910,other food product / mixed,0.8556
+3911,prepared dishes and snacks,0.6349
+3912,fruits and vegetables,0.9662
+3913,fruits and vegetables,1.0
+3914,cereals and bakery products,0.5788
+3915,feed materials,0.9632
+3916,cereals and bakery products,0.9977
+3917,non-alcoholic beverages,0.903
+3918,fruits and vegetables,0.9977
+3919,"nuts, nut products and seeds",0.4669
+3920,fish and fish products,0.5451
+3921,fruits and vegetables,0.9954
+3922,fruits and vegetables,1.0
+3923,"nuts, nut products and seeds",0.9601
+3924,crustaceans and products thereof,0.9519
+3925,meat and meat products (other than poultry),0.9993
+3926,fruits and vegetables,0.9993
+3927,"cocoa and cocoa preparations, coffee and tea",0.6746
+3928,fish and fish products,0.9974
+3929,"dietetic foods, food supplements and fortified foods",0.4997
+3930,cereals and bakery products,0.9162
+3931,prepared dishes and snacks,0.9314
+3932,fish and fish products,0.999
+3933,fats and oils,0.7101
+3934,"dietetic foods, food supplements and fortified foods",1.0
+3935,feed materials,0.9998
+3936,"nuts, nut products and seeds",0.9963
+3937,fruits and vegetables,0.9636
+3938,"nuts, nut products and seeds",0.9776
+3939,feed materials,0.9998
+3940,compound feeds,0.9124
+3941,"dietetic foods, food supplements and fortified foods",0.9999
+3942,poultry meat and poultry meat products,0.9996
+3943,pet food,0.7449
+3944,feed materials,0.9998
+3945,"nuts, nut products and seeds",0.9855
+3946,"dietetic foods, food supplements and fortified foods",1.0
+3947,prepared dishes and snacks,0.6926
+3948,"nuts, nut products and seeds",0.9665
+3949,feed materials,0.9173
+3950,fish and fish products,0.9997
+3951,cereals and bakery products,0.9997
+3952,other food product / mixed,0.6539
+3953,food contact materials,0.9989
+3954,poultry meat and poultry meat products,0.837
+3955,feed materials,0.8395
+3956,cereals and bakery products,0.4605
+3957,fruits and vegetables,0.9997
+3958,prepared dishes and snacks,0.5431
+3959,feed materials,0.9998
+3960,feed materials,0.9999
+3961,prepared dishes and snacks,0.9259
+3962,poultry meat and poultry meat products,0.9994
+3963,other food product / mixed,0.7474
+3964,"dietetic foods, food supplements and fortified foods",0.993
+3965,meat and meat products (other than poultry),0.9996
+3966,"dietetic foods, food supplements and fortified foods",0.9852
+3967,pet food,0.9843
+3968,cereals and bakery products,0.9622
+3969,fish and fish products,0.9989
+3970,fruits and vegetables,0.9998
+3971,pet food,0.6596
+3972,prepared dishes and snacks,0.9339
+3973,poultry meat and poultry meat products,0.9733
+3974,"dietetic foods, food supplements and fortified foods",0.9996
+3975,poultry meat and poultry meat products,0.9995
+3976,meat and meat products (other than poultry),0.9829
+3977,prepared dishes and snacks,0.5672
+3978,"nuts, nut products and seeds",0.9765
+3979,poultry meat and poultry meat products,0.9975
+3980,poultry meat and poultry meat products,0.9003
+3981,herbs and spices,0.9745
+3982,herbs and spices,0.9796
+3983,food contact materials,1.0
+3984,fruits and vegetables,0.9657
+3985,fish and fish products,0.9996
+3986,feed materials,0.8403
+3987,fruits and vegetables,1.0
+3988,pet food,0.9186
+3989,poultry meat and poultry meat products,0.9998
+3990,crustaceans and products thereof,0.9988
+3991,fruits and vegetables,1.0
+3992,meat and meat products (other than poultry),0.9998
+3993,fish and fish products,0.9975
+3994,meat and meat products (other than poultry),0.9999
+3995,"cocoa and cocoa preparations, coffee and tea",0.7556
+3996,herbs and spices,0.9923
+3997,feed materials,0.9389
+3998,"nuts, nut products and seeds",0.9979
+3999,confectionery,0.9244
+4000,"nuts, nut products and seeds",0.9854
+4001,confectionery,0.4976
+4002,"nuts, nut products and seeds",0.9245
+4003,meat and meat products (other than poultry),0.9996
+4004,bivalve molluscs and products thereof,0.9992
+4005,"cocoa and cocoa preparations, coffee and tea",0.9948
+4006,"dietetic foods, food supplements and fortified foods",0.9736
+4007,herbs and spices,0.4288
+4008,"nuts, nut products and seeds",0.9803
+4009,"cocoa and cocoa preparations, coffee and tea",0.9812
+4010,bivalve molluscs and products thereof,0.9998
+4011,fish and fish products,0.4637
+4012,"dietetic foods, food supplements and fortified foods",0.9997
+4013,fruits and vegetables,0.974
+4014,"dietetic foods, food supplements and fortified foods",0.9946
+4015,prepared dishes and snacks,0.7662
+4016,prepared dishes and snacks,0.6991
+4017,milk and milk products,0.789
+4018,poultry meat and poultry meat products,0.9992
+4019,herbs and spices,0.9923
+4020,feed materials,0.9998
+4021,feed materials,0.9998
+4022,cereals and bakery products,0.9997
+4023,fish and fish products,0.9997
+4024,poultry meat and poultry meat products,0.9847
+4025,fruits and vegetables,0.9998
+4026,"dietetic foods, food supplements and fortified foods",0.9924
+4027,poultry meat and poultry meat products,0.9996
+4028,fruits and vegetables,0.9996
+4029,cereals and bakery products,0.9958
+4030,"nuts, nut products and seeds",0.9991
+4031,other food product / mixed,0.7474
+4032,"cocoa and cocoa preparations, coffee and tea",0.9883
+4033,cereals and bakery products,0.9493
+4034,cereals and bakery products,0.9945
+4035,"dietetic foods, food supplements and fortified foods",0.9963
+4036,non-alcoholic beverages,0.992
+4037,non-alcoholic beverages,0.9972
+4038,"dietetic foods, food supplements and fortified foods",0.9852
+4039,"cocoa and cocoa preparations, coffee and tea",0.9385
+4040,prepared dishes and snacks,0.4464
+4041,meat and meat products (other than poultry),1.0
+4042,poultry meat and poultry meat products,0.9556
+4043,poultry meat and poultry meat products,0.9924
+4044,cereals and bakery products,0.262
+4045,confectionery,0.8658
+4046,"dietetic foods, food supplements and fortified foods",0.9997
+4047,"dietetic foods, food supplements and fortified foods",0.9997
+4048,fruits and vegetables,0.9849
+4049,"dietetic foods, food supplements and fortified foods",0.9965
+4050,"dietetic foods, food supplements and fortified foods",0.9998
+4051,"dietetic foods, food supplements and fortified foods",0.9998
+4052,bivalve molluscs and products thereof,0.9995
+4053,fruits and vegetables,0.8234
+4054,poultry meat and poultry meat products,0.9958
+4055,"dietetic foods, food supplements and fortified foods",0.9986
+4056,prepared dishes and snacks,0.6864
+4057,poultry meat and poultry meat products,0.9449
+4058,herbs and spices,0.9722
+4059,bivalve molluscs and products thereof,1.0
+4060,poultry meat and poultry meat products,0.9998
+4061,fish and fish products,0.9978
+4062,prepared dishes and snacks,0.896
+4063,"dietetic foods, food supplements and fortified foods",0.7401
+4064,feed materials,0.9999
+4065,feed materials,0.9999
+4066,confectionery,0.1889
+4067,"nuts, nut products and seeds",0.9809
+4068,fruits and vegetables,1.0
+4069,cereals and bakery products,0.9425
+4070,cereals and bakery products,0.9131
+4071,prepared dishes and snacks,0.8119
+4072,"soups, broths, sauces and condiments",0.8288
+4073,poultry meat and poultry meat products,0.9784
+4074,fruits and vegetables,0.9186
+4075,"nuts, nut products and seeds",0.9919
+4076,other food product / mixed,0.9329
+4077,prepared dishes and snacks,0.9815
+4078,poultry meat and poultry meat products,0.8611
+4079,"dietetic foods, food supplements and fortified foods",0.9752
+4080,poultry meat and poultry meat products,0.9656
+4081,crustaceans and products thereof,0.9993
+4082,meat and meat products (other than poultry),0.9994
+4083,meat and meat products (other than poultry),0.9999
+4084,"cocoa and cocoa preparations, coffee and tea",0.9181
+4085,feed materials,0.9974
+4086,"dietetic foods, food supplements and fortified foods",0.9992
+4087,fruits and vegetables,0.9948
+4088,other food product / mixed,0.5069
+4089,fruits and vegetables,0.9992
+4090,fish and fish products,0.8897
+4091,fruits and vegetables,0.8427
+4092,fruits and vegetables,0.9245
+4093,fruits and vegetables,0.999
+4094,fruits and vegetables,0.6598
+4095,prepared dishes and snacks,0.342
+4096,fruits and vegetables,1.0
+4097,poultry meat and poultry meat products,1.0
+4098,eggs and egg products,1.0
+4099,poultry meat and poultry meat products,1.0
+4100,confectionery,0.9911
+4101,meat and meat products (other than poultry),0.9997
+4102,prepared dishes and snacks,0.516
+4103,milk and milk products,0.9969
+4104,poultry meat and poultry meat products,0.9341
+4105,poultry meat and poultry meat products,0.9997
+4106,fruits and vegetables,0.9999
+4107,milk and milk products,0.9992
+4108,confectionery,0.9862
+4109,fruits and vegetables,0.9997
+4110,food contact materials,1.0
+4111,fruits and vegetables,0.9999
+4112,fruits and vegetables,0.9999
+4113,poultry meat and poultry meat products,0.9918
+4114,pet food,0.9516
+4115,"nuts, nut products and seeds",0.9819
+4116,"nuts, nut products and seeds",0.9984
+4117,cereals and bakery products,0.6136
+4118,"dietetic foods, food supplements and fortified foods",0.9985
+4119,"nuts, nut products and seeds",0.9958
+4120,"nuts, nut products and seeds",0.9833
+4121,fish and fish products,1.0
+4122,herbs and spices,0.719
+4123,fruits and vegetables,0.6884
+4124,fruits and vegetables,0.6208
+4125,"nuts, nut products and seeds",0.9965
+4126,prepared dishes and snacks,0.6083
+4127,prepared dishes and snacks,0.9435
+4128,pet food,0.9706
+4129,fruits and vegetables,0.9374
+4130,"cocoa and cocoa preparations, coffee and tea",0.9889
+4131,other food product / mixed,0.9002
+4132,fruits and vegetables,1.0
+4133,fruits and vegetables,0.9999
+4134,fruits and vegetables,0.9998
+4135,eggs and egg products,0.9997
+4136,fruits and vegetables,0.9976
+4137,fruits and vegetables,0.9999
+4138,poultry meat and poultry meat products,0.9986
+4139,fruits and vegetables,0.9925
+4140,fruits and vegetables,0.9724
+4141,fruits and vegetables,0.9223
+4142,poultry meat and poultry meat products,0.9825
+4143,"nuts, nut products and seeds",0.9526
+4144,fruits and vegetables,0.9965
+4145,compound feeds,0.5425
+4146,cereals and bakery products,0.996
+4147,"cocoa and cocoa preparations, coffee and tea",0.4037
+4148,"nuts, nut products and seeds",0.9733
+4149,poultry meat and poultry meat products,0.9999
+4150,eggs and egg products,1.0
+4151,"cocoa and cocoa preparations, coffee and tea",0.9866
+4152,meat and meat products (other than poultry),0.9945
+4153,fruits and vegetables,0.9997
+4154,poultry meat and poultry meat products,0.959
+4155,"nuts, nut products and seeds",0.9658
+4156,"nuts, nut products and seeds",0.9916
+4157,herbs and spices,0.9353
+4158,fruits and vegetables,0.9996
+4159,fruits and vegetables,0.9997
+4160,fruits and vegetables,0.9995
+4161,fruits and vegetables,0.7007
+4162,meat and meat products (other than poultry),0.7381
+4163,confectionery,0.9932
+4164,meat and meat products (other than poultry),0.9997
+4165,fruits and vegetables,0.997
+4166,fruits and vegetables,0.9997
+4167,"cocoa and cocoa preparations, coffee and tea",0.9974
+4168,fruits and vegetables,0.9999
+4169,"nuts, nut products and seeds",0.9946
+4170,"dietetic foods, food supplements and fortified foods",0.9981
+4171,compound feeds,0.4706
+4172,poultry meat and poultry meat products,0.9877
+4173,poultry meat and poultry meat products,0.9986
+4174,fruits and vegetables,0.6213
+4175,"nuts, nut products and seeds",0.9604
+4176,poultry meat and poultry meat products,0.9722
+4177,feed materials,0.9894
+4178,bivalve molluscs and products thereof,0.9967
+4179,food contact materials,1.0
+4180,food contact materials,1.0
+4181,pet food,0.8576
+4182,feed materials,0.9972
+4183,feed materials,0.9397
+4184,other food product / mixed,0.5849
+4185,meat and meat products (other than poultry),0.8662
+4186,fats and oils,0.9602
+4187,crustaceans and products thereof,0.9934
+4188,food contact materials,1.0
+4189,food contact materials,1.0
+4190,poultry meat and poultry meat products,0.9637
+4191,poultry meat and poultry meat products,0.7192
+4192,"dietetic foods, food supplements and fortified foods",0.9992
+4193,pet food,0.7331
+4194,pet food,0.9234
+4195,pet food,0.9891
+4196,fish and fish products,0.9999
+4197,fish and fish products,0.8947
+4198,poultry meat and poultry meat products,0.9925
+4199,prepared dishes and snacks,0.7183
+4200,fruits and vegetables,0.8336
+4201,fruits and vegetables,0.9817
+4202,meat and meat products (other than poultry),0.6
+4203,fish and fish products,0.9994
+4204,"dietetic foods, food supplements and fortified foods",0.9925
+4205,"dietetic foods, food supplements and fortified foods",0.994
+4206,food contact materials,1.0
+4207,"nuts, nut products and seeds",0.9903
+4208,fish and fish products,1.0
+4209,other food product / mixed,0.4341
+4210,fish and fish products,0.9998
+4211,"soups, broths, sauces and condiments",0.4636
+4212,"nuts, nut products and seeds",0.9202
+4213,meat and meat products (other than poultry),1.0
+4214,herbs and spices,0.8565
+4215,other food product / mixed,0.9982
+4216,food contact materials,1.0
+4217,cereals and bakery products,0.939
+4218,"cocoa and cocoa preparations, coffee and tea",0.9876
+4219,meat and meat products (other than poultry),1.0
+4220,fruits and vegetables,1.0
+4221,cereals and bakery products,0.6442
+4222,"dietetic foods, food supplements and fortified foods",0.9989
+4223,cereals and bakery products,0.8581
+4224,other food product / mixed,0.384
+4225,"dietetic foods, food supplements and fortified foods",0.998
+4226,other food product / mixed,0.9988
+4227,crustaceans and products thereof,0.992
+4228,fruits and vegetables,0.9991
+4229,crustaceans and products thereof,0.9958
+4230,crustaceans and products thereof,0.9924
+4231,fruits and vegetables,0.9944
+4232,herbs and spices,0.4802
+4233,"nuts, nut products and seeds",0.9711
+4234,"dietetic foods, food supplements and fortified foods",0.9998
+4235,poultry meat and poultry meat products,0.9959
+4236,prepared dishes and snacks,0.9585
+4237,prepared dishes and snacks,0.9881
+4238,crustaceans and products thereof,0.9989
+4239,bivalve molluscs and products thereof,0.9968
+4240,meat and meat products (other than poultry),0.9954
+4241,"nuts, nut products and seeds",0.9977
+4242,fruits and vegetables,0.9975
+4243,poultry meat and poultry meat products,0.9959
+4244,bivalve molluscs and products thereof,1.0
+4245,confectionery,0.563
+4246,"soups, broths, sauces and condiments",0.9999
+4247,"dietetic foods, food supplements and fortified foods",0.9975
+4248,"soups, broths, sauces and condiments",0.8833
+4249,fruits and vegetables,0.9871
+4250,cereals and bakery products,0.9832
+4251,cereals and bakery products,0.8567
+4252,fruits and vegetables,0.9974
+4253,feed materials,0.5718
+4254,confectionery,0.8683
+4255,"dietetic foods, food supplements and fortified foods",0.936
+4256,fruits and vegetables,0.9995
+4257,other food product / mixed,0.3909
+4258,fruits and vegetables,0.9998
+4259,"nuts, nut products and seeds",0.9865
+4260,"cocoa and cocoa preparations, coffee and tea",0.9678
+4261,fish and fish products,0.9996
+4262,other food product / mixed,0.8235
+4263,"dietetic foods, food supplements and fortified foods",0.9993
+4264,"soups, broths, sauces and condiments",0.9785
+4265,poultry meat and poultry meat products,0.9999
+4266,"dietetic foods, food supplements and fortified foods",0.9997
+4267,"nuts, nut products and seeds",0.9964
+4268,pet food,0.986
+4269,fish and fish products,0.9994
+4270,non-alcoholic beverages,0.997
+4271,cereals and bakery products,0.8009
+4272,fruits and vegetables,0.9998
+4273,"nuts, nut products and seeds",0.9221
+4274,milk and milk products,0.9997
+4275,"cocoa and cocoa preparations, coffee and tea",0.9855
+4276,"nuts, nut products and seeds",0.9953
+4277,fruits and vegetables,0.9953
+4278,fish and fish products,1.0
+4279,meat and meat products (other than poultry),0.9997
+4280,fruits and vegetables,0.9946
+4281,prepared dishes and snacks,0.7209
+4282,fruits and vegetables,0.9997
+4283,pet food,0.9851
+4284,poultry meat and poultry meat products,0.972
+4285,milk and milk products,0.6735
+4286,fruits and vegetables,0.9992
+4287,feed materials,0.948
+4288,"dietetic foods, food supplements and fortified foods",0.9972
+4289,alcoholic beverages,0.6688
+4290,feed materials,1.0
+4291,cereals and bakery products,0.9519
+4292,poultry meat and poultry meat products,0.9814
+4293,fruits and vegetables,0.9998
+4294,"nuts, nut products and seeds",0.9912
+4295,fats and oils,0.9831
+4296,"soups, broths, sauces and condiments",0.8994
+4297,feed materials,0.5242
+4298,fruits and vegetables,0.9756
+4299,fruits and vegetables,0.4894
+4300,"soups, broths, sauces and condiments",0.5175
+4301,poultry meat and poultry meat products,0.5541
+4302,fruits and vegetables,0.5386
+4303,"cocoa and cocoa preparations, coffee and tea",0.9991
+4304,prepared dishes and snacks,0.872
+4305,fruits and vegetables,0.8102
+4306,herbs and spices,0.9152
+4307,"nuts, nut products and seeds",0.9722
+4308,"dietetic foods, food supplements and fortified foods",0.9918
+4309,cereals and bakery products,0.9851
+4310,meat and meat products (other than poultry),0.9994
+4311,poultry meat and poultry meat products,0.5781
+4312,confectionery,0.9855
+4313,meat and meat products (other than poultry),1.0
+4314,fruits and vegetables,0.9999
+4315,"dietetic foods, food supplements and fortified foods",0.9992
+4316,"dietetic foods, food supplements and fortified foods",0.9999
+4317,fish and fish products,0.9999
+4318,herbs and spices,0.8117
+4319,"dietetic foods, food supplements and fortified foods",0.9991
+4320,bivalve molluscs and products thereof,0.8057
+4321,compound feeds,0.9971
+4322,fruits and vegetables,0.9844
+4323,"dietetic foods, food supplements and fortified foods",0.999
+4324,fruits and vegetables,0.9984
+4325,fish and fish products,1.0
+4326,herbs and spices,0.9957
+4327,"nuts, nut products and seeds",0.9663
+4328,fish and fish products,1.0
+4329,poultry meat and poultry meat products,0.9179
+4330,"dietetic foods, food supplements and fortified foods",0.9931
+4331,cereals and bakery products,0.3578
+4332,other food product / mixed,0.5068
+4333,milk and milk products,0.9684
+4334,"soups, broths, sauces and condiments",0.8939
+4335,"nuts, nut products and seeds",0.9909
+4336,cereals and bakery products,0.9997
+4337,fruits and vegetables,0.9837
+4338,cereals and bakery products,0.7701
+4339,fruits and vegetables,0.9602
+4340,fruits and vegetables,1.0
+4341,fruits and vegetables,0.9999
+4342,fruits and vegetables,0.9809
+4343,prepared dishes and snacks,0.9867
+4344,"nuts, nut products and seeds",0.9951
+4345,milk and milk products,0.9506
+4346,"nuts, nut products and seeds",0.9966
+4347,confectionery,0.7853
+4348,milk and milk products,0.9992
+4349,"nuts, nut products and seeds",0.9738
+4350,poultry meat and poultry meat products,0.9996
+4351,prepared dishes and snacks,0.7111
+4352,feed materials,0.9995
+4353,poultry meat and poultry meat products,0.9962
+4354,cereals and bakery products,0.6476
+4355,prepared dishes and snacks,0.8952
+4356,meat and meat products (other than poultry),0.9982
+4357,fruits and vegetables,0.9997
+4358,meat and meat products (other than poultry),0.9996
+4359,fruits and vegetables,0.9965
+4360,feed materials,0.9915
+4361,"dietetic foods, food supplements and fortified foods",0.9991
+4362,other food product / mixed,0.3858
+4363,"cocoa and cocoa preparations, coffee and tea",0.7177
+4364,fruits and vegetables,0.9998
+4365,fish and fish products,0.9945
+4366,fruits and vegetables,1.0
+4367,poultry meat and poultry meat products,0.9917
+4368,"nuts, nut products and seeds",0.9328
+4369,"dietetic foods, food supplements and fortified foods",0.9788
+4370,prepared dishes and snacks,0.9993
+4371,"dietetic foods, food supplements and fortified foods",0.9999
+4372,milk and milk products,0.9994
+4373,"dietetic foods, food supplements and fortified foods",0.4627
+4374,other food product / mixed,0.5343
+4375,other food product / mixed,0.9745
+4376,fruits and vegetables,0.886
+4377,fruits and vegetables,0.9996
+4378,non-alcoholic beverages,0.9991
+4379,cereals and bakery products,0.8755
+4380,meat and meat products (other than poultry),0.9996
+4381,pet food,0.9381
+4382,"dietetic foods, food supplements and fortified foods",0.9937
+4383,food contact materials,0.9832
+4384,fruits and vegetables,0.9989
+4385,fruits and vegetables,0.9979
+4386,feed materials,0.9976
+4387,fruits and vegetables,0.9976
+4388,"cocoa and cocoa preparations, coffee and tea",0.9719
+4389,fruits and vegetables,0.9996
+4390,fruits and vegetables,1.0
+4391,food contact materials,0.9971
+4392,fish and fish products,0.9999
+4393,"soups, broths, sauces and condiments",0.9431
+4394,poultry meat and poultry meat products,0.9999
+4395,fruits and vegetables,0.9993
+4396,"nuts, nut products and seeds",0.9941
+4397,"dietetic foods, food supplements and fortified foods",0.998
+4398,confectionery,0.9991
+4399,pet food,0.8322
+4400,fish and fish products,0.9219
+4401,fruits and vegetables,0.935
+4402,pet food,0.7716
+4403,confectionery,0.7544
+4404,fruits and vegetables,0.9992
+4405,bivalve molluscs and products thereof,0.9991
+4406,pet food,0.9417
+4407,meat and meat products (other than poultry),1.0
+4408,compound feeds,0.8137
+4409,prepared dishes and snacks,0.7118
+4410,other food product / mixed,0.6693
+4411,eggs and egg products,0.9999
+4412,fruits and vegetables,0.4692
+4413,other food product / mixed,0.341
+4414,milk and milk products,0.9995
+4415,food contact materials,1.0
+4416,fish and fish products,0.9991
+4417,prepared dishes and snacks,0.6603
+4418,poultry meat and poultry meat products,0.999
+4419,compound feeds,0.95
+4420,poultry meat and poultry meat products,0.991
+4421,fruits and vegetables,1.0
+4422,"soups, broths, sauces and condiments",0.9212
+4423,pet food,0.9161
+4424,food contact materials,1.0
+4425,"dietetic foods, food supplements and fortified foods",0.9973
+4426,fats and oils,0.8844
+4427,poultry meat and poultry meat products,0.9737
+4428,cereals and bakery products,0.7345
+4429,feed materials,0.9973
+4430,poultry meat and poultry meat products,0.9989
+4431,meat and meat products (other than poultry),0.998
+4432,poultry meat and poultry meat products,0.974
+4433,meat and meat products (other than poultry),0.7118
+4434,prepared dishes and snacks,0.9923
+4435,poultry meat and poultry meat products,0.9996
+4436,compound feeds,0.7993
+4437,milk and milk products,0.9973
+4438,eggs and egg products,0.9874
+4439,other food product / mixed,0.3281
+4440,pet food,0.9177
+4441,fish and fish products,0.9996
+4442,"dietetic foods, food supplements and fortified foods",0.9961
+4443,fruits and vegetables,0.982
+4444,fruits and vegetables,0.8362
+4445,fruits and vegetables,0.8362
+4446,fruits and vegetables,0.8362
+4447,poultry meat and poultry meat products,0.9996
+4448,fruits and vegetables,0.9722
+4449,fruits and vegetables,0.9699
+4450,fruits and vegetables,0.8358
+4451,poultry meat and poultry meat products,0.958
+4452,fruits and vegetables,0.944
+4453,fish and fish products,0.9999
+4454,confectionery,0.7877
+4455,"dietetic foods, food supplements and fortified foods",0.9314
+4456,fruits and vegetables,0.9993
+4457,fruits and vegetables,1.0
+4458,meat and meat products (other than poultry),0.9995
+4459,fish and fish products,1.0
+4460,fruits and vegetables,1.0
+4461,prepared dishes and snacks,0.6247
+4462,poultry meat and poultry meat products,0.9994
+4463,cereals and bakery products,0.9988
+4464,fish and fish products,0.9999
+4465,fruits and vegetables,1.0
+4466,fish and fish products,1.0
+4467,"dietetic foods, food supplements and fortified foods",0.8045
+4468,cereals and bakery products,0.9285
+4469,fruits and vegetables,0.9994
+4470,fish and fish products,0.9999
+4471,fish and fish products,0.3556
+4472,poultry meat and poultry meat products,0.9962
+4473,fruits and vegetables,0.9934
+4474,"dietetic foods, food supplements and fortified foods",0.9991
+4475,poultry meat and poultry meat products,0.9461
+4476,"dietetic foods, food supplements and fortified foods",0.9995
+4477,fruits and vegetables,0.8358
+4478,fish and fish products,0.486
+4479,fats and oils,0.9992
+4480,poultry meat and poultry meat products,0.9996
+4481,poultry meat and poultry meat products,0.9289
+4482,"dietetic foods, food supplements and fortified foods",0.9938
+4483,pet food,0.9912
+4484,fruits and vegetables,0.9531
+4485,fruits and vegetables,1.0
+4486,ices and desserts,0.9906
+4487,prepared dishes and snacks,0.6497
+4488,confectionery,0.9986
+4489,feed materials,0.9025
+4490,"dietetic foods, food supplements and fortified foods",0.998
+4491,cereals and bakery products,0.9942
+4492,milk and milk products,0.627
+4493,"soups, broths, sauces and condiments",0.9994
+4494,fruits and vegetables,0.9999
+4495,meat and meat products (other than poultry),1.0
+4496,confectionery,0.5597
+4497,poultry meat and poultry meat products,0.9983
+4498,fruits and vegetables,0.9999
+4499,compound feeds,0.9052
+4500,"dietetic foods, food supplements and fortified foods",0.9996
+4501,pet food,0.9531
+4502,other food product / mixed,0.9609
+4503,food contact materials,0.9985
+4504,other food product / mixed,0.7337
+4505,fruits and vegetables,0.9996
+4506,other food product / mixed,0.9811
+4507,poultry meat and poultry meat products,0.9911
+4508,pet food,0.9666
+4509,feed materials,0.9168
+4510,"nuts, nut products and seeds",0.9698
+4511,"nuts, nut products and seeds",0.818
+4512,"cocoa and cocoa preparations, coffee and tea",0.5847
+4513,prepared dishes and snacks,0.9057
+4514,pet food,0.9752
+4515,"nuts, nut products and seeds",0.8947
+4516,"soups, broths, sauces and condiments",0.874
+4517,food contact materials,1.0
+4518,feed materials,0.3207
+4519,other food product / mixed,0.4847
+4520,feed materials,0.8067
+4521,feed materials,0.9996
+4522,"dietetic foods, food supplements and fortified foods",0.9975
+4523,milk and milk products,0.9931
+4524,feed materials,0.9939
+4525,cereals and bakery products,0.355
+4526,fish and fish products,1.0
+4527,fruits and vegetables,0.9908
+4528,milk and milk products,0.9941
+4529,"nuts, nut products and seeds",0.9976
+4530,cereals and bakery products,0.9882
+4531,crustaceans and products thereof,0.8989
+4532,poultry meat and poultry meat products,0.9358
+4533,other food product / mixed,0.5667
+4534,meat and meat products (other than poultry),0.9997
+4535,cereals and bakery products,0.7853
+4536,cereals and bakery products,0.9996
+4537,other food product / mixed,0.7197
+4538,non-alcoholic beverages,0.9696
+4539,poultry meat and poultry meat products,0.9996
+4540,fruits and vegetables,1.0
+4541,herbs and spices,0.611
+4542,fish and fish products,0.9993
+4543,poultry meat and poultry meat products,0.9972
+4544,cereals and bakery products,0.9941
+4545,fruits and vegetables,0.9976
+4546,fruits and vegetables,0.9994
+4547,ices and desserts,0.8767
+4548,fish and fish products,0.8827
+4549,fruits and vegetables,0.9724
+4550,herbs and spices,0.8307
+4551,prepared dishes and snacks,0.8472
+4552,fruits and vegetables,0.9898
+4553,pet food,0.8938
+4554,"nuts, nut products and seeds",0.9723
+4555,poultry meat and poultry meat products,0.9903
+4556,cereals and bakery products,0.35
+4557,poultry meat and poultry meat products,0.9641
+4558,compound feeds,0.4955
+4559,"dietetic foods, food supplements and fortified foods",1.0
+4560,feed premixtures,0.4072
+4561,cereals and bakery products,0.9763
+4562,poultry meat and poultry meat products,0.9223
+4563,other food product / mixed,0.409
+4564,fish and fish products,1.0
+4565,fish and fish products,1.0
+4566,fish and fish products,0.9898
+4567,fruits and vegetables,0.8828
+4568,fruits and vegetables,0.9999
+4569,"nuts, nut products and seeds",0.9826
+4570,alcoholic beverages,0.4807
+4571,prepared dishes and snacks,0.999
+4572,"dietetic foods, food supplements and fortified foods",0.9998
+4573,other food product / mixed,0.9838
+4574,poultry meat and poultry meat products,0.9992
+4575,meat and meat products (other than poultry),0.9957
+4576,non-alcoholic beverages,0.8168
+4577,"dietetic foods, food supplements and fortified foods",0.994
+4578,cereals and bakery products,0.5764
+4579,cereals and bakery products,0.9952
+4580,fruits and vegetables,0.8265
+4581,feed materials,0.952
+4582,fruits and vegetables,0.9945

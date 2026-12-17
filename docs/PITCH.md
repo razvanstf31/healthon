@@ -1,5 +1,7 @@
 # Expozom.ro: pitch
 
+**Cererea și demo-ul s-au schimbat: citiți întâi [PLAN.md](PLAN.md).**
+
 Regula documentului: fiecare cifră are sursă sau script. Ce e propunere scrie „propunere”. Nu adăugați cifre din memorie pe scenă.
 
 ## 1. Mesajul
@@ -30,6 +32,7 @@ Regula documentului: fiecare cifră are sursă sau script. Ce e propunere scrie 
 - Populația e după domiciliu, distanța e din punctul localității, iar lipsa din INS poate fi neraportare.
 
 **De rezervă**
+- **Lunile:** „Aerul din București costă, în medie, circa 19 luni de viață, dacă îl respiri așa toată viața.” Slatina 13, Tulcea 5. Calcul propriu cu metoda AQLI, pe aer modelat din 2025; `scripts/baselines/luni_aer.py`. Nu spuneți „tu pierzi 19 luni”.
 - **Aer măsurat, nu modelat:** în 2025, toate cele 37 de stații oficiale cu cel puțin 75% din zile au depășit ghidul OMS de 5 µg/m³ PM2.5, iar 33 au trecut de 10, limita UE pentru 2030. Sursa: EEA, date verificate; `scripts/baselines/aer_masurat.py`. E mai puternică decât „42 din 42”, care e modelată.
 - Controlul Inspecției Sanitare în rural, mai 2026: din 829 de probe de apă, 15% neconforme microbiologic și 13% chimic; 1.008 din 3.040 de obiective fără autorizație sanitară. Sursa: raportul MS din `datasets/apa/`.
 - RASFF: 33.972 de notificări în setul nostru, 17.670 marcate „serious”.
@@ -49,13 +52,14 @@ Aceeași familie, două expuneri, niciun loc comun unde să le vadă. *(Personaj
 „Maria face lapte praf cu apă din fântână. A fiert-o, deci crede că e sigură. Nu e neapărat așa: fierberea omoară bacteriile, dar nu scoate nitrații. Nimeni nu i-a spus.”
 
 **0:20 · Dimensiunea.**
-„Anul trecut, unul din doisprezece nou-născuți din România a venit pe lume într-o localitate fără apă distribuită raportată la INS. La una din zece stații de apă subterană, nitrații trec de limită. Și în toate cele 42 de orașe analizate, aerul depășește ghidul OMS.”
+„Anul trecut, unul din doisprezece nou-născuți din România a venit pe lume într-o localitate fără apă distribuită raportată la INS. La una din zece stații de apă subterană, nitrații trec de limită. Și în toate cele 42 de orașe analizate, aerul depășește ghidul OMS. Cel din București costă, în medie, circa 19 luni de viață, dacă îl respiri așa toată viața.”
 
 **0:45 · De ce nu se vede.**
 „Datele există. Sunt la Apele Române, la INS, la Comisia Europeană, în PDF-uri și tabele care nu vorbesc între ele. Le-am adunat.”
 
 **1:00 · Soluția, cu ecranul în față.**
-„Maria își alege satul. Nu vede un tabel. Vede o frază: «Apa: risc ridicat, estimat. Nu o folosi pentru bebeluș până nu o testezi.» Dedesubt, unde o testează. Andrei scanează un produs sau se uită la aerul de mâine. Același card, aceeași logică: ce e, de ce, ce faci.”
+*(Cereți unui jurat o localitate și deschideți-i fișa.)*
+„Asta știm despre localitatea dumneavoastră, și asta nu știm. La fel își caută și Maria satul. Nu vede un tabel. Vede o frază: «Apa: risc ridicat, estimat. Nu o folosi pentru bebeluș până nu o testezi.» Dedesubt, unde o testează. Același card și pentru aer, și pentru mâncare: ce e, de ce, ce faci.”
 
 **1:35 · Inteligența.**
 „Nu putem testa fiecare fântână. Am antrenat un prim model pe 1.355 de stații din țară și l-am verificat pe zone pe care nu le văzuse. Din 135 de probe alese la întâmplare, găsești cam 14 depășiri. Cu lista noastră, cam 40. Dar cel mai periculos loc de pe hartă nu e cel roșu. E cel gol: 157 de comune și orașe fără apă raportată și fără nicio stație la 10 kilometri.”
@@ -67,7 +71,8 @@ Aceeași familie, două expuneri, niciun loc comun unde să le vadă. *(Personaj
 „Cetățeanul nu plătește și nu vede reclame. Plătesc instituțiile care prioritizează controale și cei care cumpără o casă și vor raportul de mediu. În Marea Britanie, o companie de astfel de rapoarte, Groundsure, s-a vândut cu 170 de milioane de lire.”
 
 **2:45 · Cererea.**
-„Vă cerem un singur județ, șase luni și teste reale în fântâni. Azi estimăm ce zone din țară au risc mai mare. Vrem să învățăm care fântână. Dacă nu batem metoda de azi, ne oprim și publicăm. Maria nu trebuie să devină expertă în nitrați. Trebuie doar să afle la timp.”
+*(Arătați banda de test.)*
+„La naștere, statul verifică sângele bebelușului. Noi cerem să verifice și apa din biberon. Un județ, șase luni: un test gratuit pentru fiecare nou-născut din localitățile fără apă raportată. Fiecare test îi spune unei familii ce bea copilul și completează harta. Maria nu trebuie să devină expertă în nitrați. Trebuie doar să afle la timp.”
 
 ## 5. Slide-uri (8, cu cel mult 12 cuvinte fiecare)
 
@@ -78,7 +83,7 @@ Aceeași familie, două expuneri, niciun loc comun unde să le vadă. *(Personaj
 5. Ecranul „Ce mănânc”
 6. Harta golurilor: „135 de probe: 14 sau 40?”
 7. Cine plătește
-8. „Un județ. Șase luni.”
+8. „Testul biberonului. Un județ. Șase luni.”
 
 ## 6. De ce noi și ce există deja
 
@@ -114,6 +119,9 @@ Cetățeanul rămâne gratuit. Nu vindem date personale, nu luăm comision pe fi
 - **„Creați panică?”** Fiecare avertisment are o acțiune și un grad de certitudine. Fără roșu fără un pas următor.
 - **„Rapoartele de simptome pot fi false.”** Corect. De aceea semnalul ajunge la un epidemiolog, nu la public, și nu numim localuri.
 - **„Ce e gata?”** Datele sunt adunate și modelele de bază sunt testate. Produsul e prototip. Detecția de focare nu e validată pe date reale.
+- **„De ce nu dați direct benzi?”** Arată adesea mai puțin decât laboratorul. O folosim pe scenă ca să arătăm ideea; în pilot, rezultatul vine de la laborator.
+- **„Cât costă pilotul?”** Nu avem încă un preț. Depinde de laborator și îl stabilim cu DSP. Propunem Suceava: circa 1.000 de nou-născuți în șase luni, în 47 de localități.
+- **„Și dacă nu merge?”** Dacă modelul nu bate regula „stația cea mai apropiată”, oprim modelul și publicăm. Testele rămân utile oricum.
 - **„De ce n-ar face statul asta?”** Poate, iar datele sunt ale lui. Noi aducem legătura dintre ele și ecranul pe care îl înțelege Maria.
 
 ## 9. Ora de cod
