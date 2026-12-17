@@ -1,0 +1,14 @@
+/node_modules
+/.next/
+/out/
+/public/maplibre/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.env*.local
+.vercel
+.impeccable/
+/public/data/date.json
+/public/data/statii.geojson
+/public/data/goluri.geojson
+/public/zxing/

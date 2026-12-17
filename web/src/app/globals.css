@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Lumea vizuală: albastru deschis medical, în limbajul Apple (HIG, Liquid Glass), cu disciplina din Teralis
+ * (DESIGN_POLISH.md): trei niveluri de suprafață fără borduri, umbră și material doar pe ce plutește, o singură
+ * culoare de acțiune, o singură familie de litere. Canale RGB, ca tailwind să pună alpha.
+ * Regulile de produs rămân cele din docs/INTERFATA.md: nivelul = cuvânt + formă + culoare, „necunoscut” e gri hașurat.
+ */
+:root {
+  --c-bg: 233 242 251;
+  --c-panel: 255 255 255;
+  --c-raised: 238 244 250;
+  --c-line: 226 232 239;
+  --c-line-strong: 124 146 170;
+  --c-fg: 10 37 64;
+  --c-fg-muted: 71 97 124;
+  /* O singură culoare de acțiune (HIG). Alb pe ea: 5,6:1; ea pe tint-soft: 4,6:1. */
+  --c-primary: 10 102 200;
+  --c-primary-fg: 255 255 255;
+  --c-primary-hover: 8 86 170;
+  --c-tint-soft: 220 235 250;
+  --c-primary-line: 181 208 238; /* partea de drum încă neparcursă, la prima deschidere */
+  --c-focus: 46 155 255;
+  --c-ok: 21 122 74;
+  --c-warn: 154 87 0;
+  --c-danger: 200 38 27;
+  --c-unknown: 91 107 125;
+
+  /* Umbră doar pe ce plutește: umbră + fir de păr, ca în macOS. Cardurile de pe fundal nu au umbră. */
+  --shadow-float: 0 8px 24px rgb(10 37 64 / 0.12), 0 0 0 1px rgb(10 37 64 / 0.06);
+}
+
+html {
+  background: rgb(var(--c-bg));
+  color: rgb(var(--c-fg));
+  -webkit-text-size-adjust: 100%;
+  accent-color: rgb(var(--c-primary));
+  caret-color: rgb(var(--c-primary));
+}
+
+body {
+  /* San Francisco pe iPhone; Inter (găzduit local) în rest. */
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
+  font-size: 1.0625rem; /* 17 px, „Body” din HIG; minimum 16 px (§7) */
+  line-height: 1.45;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+/* Cifrele stau aliniate fără o familie monospace. */
+.tabular-nums,
+time {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: rgb(var(--c-focus) / 0.28);
+}
+
+:focus-visible {
+  outline: 3px solid rgb(var(--c-focus));
+  outline-offset: 2px;
+}
+
+/*
+ * Liquid Glass: doar pentru stratul de comenzi care plutește peste conținut (bara de jos, butoanele și
+ * etichetele de pe hartă sau de pe cameră). Conținutul stă pe carduri pline; niciodată sticlă peste sticlă.
+ */
+.glass {
+  background: rgb(255 255 255 / 0.72);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  box-shadow: var(--shadow-float);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: rgb(255 255 255 / 0.96);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass {
+    background: rgb(255 255 255 / 0.96);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* „Necunoscut” e gri hașurat, niciodată verde (§2). */
+.hatch {
+  background-image: repeating-linear-gradient(135deg, rgb(var(--c-unknown) / 0.55) 0 2px, transparent 2px 6px);
+}
+
+/* Singura mișcare: apariția verdictului (§7). */
+@keyframes verdict-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+.verdict-in {
+  animation: verdict-in 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Scheletul de card la încărcare (§7). */
+.skeleton {
+  border-radius: 10px;
+  background: rgb(var(--c-raised));
+  animation: skeleton 1.2s ease-in-out infinite alternate;
+}
+@keyframes skeleton {
+  to {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .verdict-in,
+  .skeleton {
+    animation: none;
+  }
+}
+
+/* Foaia de jos: <dialog> nativ, cu colțuri mari și mâner, ca foile din iOS. */
+dialog.sheet {
+  margin: auto auto 0;
+  width: 100%;
+  max-width: 32rem;
+  max-height: 90dvh;
+  border-radius: 28px 28px 0 0;
+  background: rgb(var(--c-panel));
+  color: rgb(var(--c-fg));
+  padding: 0 0 env(safe-area-inset-bottom);
+  box-shadow: var(--shadow-float);
+}
+dialog.sheet::backdrop {
+  background: rgb(10 37 64 / 0.32);
+}
+
+/* Mascota: se mișcă doar ca răspuns la ceva (un salt la un răspuns, o urcare la apariție), niciodată în buclă. */
+@keyframes mascot-hop {
+  40% {
+    transform: translateY(-10px) rotate(-4deg);
+  }
+}
+.mascot-hop {
+  animation: mascot-hop 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes mascot-peek {
+  from {
+    transform: translateY(100%);
+  }
+}
+.mascot-peek {
+  animation: mascot-peek 420ms cubic-bezier(0.2, 0.8, 0.2, 1) 300ms backwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascot-hop,
+  .mascot-peek {
+    animation: none;
+  }
+}

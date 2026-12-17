@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Barza Expozom">
+<g transform="translate(-4 4)">
+  <g id="picioare" fill="none" stroke="#F08A4B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 122 L95 184 M112 122 L114 184"/>
+    <path d="M87 186 H101 M108 186 H122"/>
+  </g>
+  <g id="corp">
+    <g fill="#BBD9F5" stroke="#BBD9F5" stroke-width="6" stroke-linejoin="round"><path d="M50 104 C60 84 104 80 128 92 C143 100 141 120 124 127 C102 135 70 129 50 104 Z" /><path d="M116 104 C119 84 128 66 131 46 L156 50 C146 64 139 82 136 106 Z" /><circle cx="144" cy="41" r="15" /></g>
+    <g fill="#FFFFFF"><path d="M50 104 C60 84 104 80 128 92 C143 100 141 120 124 127 C102 135 70 129 50 104 Z" /><path d="M116 104 C119 84 128 66 131 46 L156 50 C146 64 139 82 136 106 Z" /><circle cx="144" cy="41" r="15" /></g>
+    <path d="M70 118 C90 128 112 128 126 122 C116 131 92 134 70 118 Z" fill="#DCEBFA"/>
+  </g>
+  <g id="cap" transform="rotate(-16 144 41)">
+    <g id="cioc"><path d="M155 33 Q175 45 192 62 Q173 54 156 49 Z" fill="#F08A4B"/></g>
+    <g id="ochi"><circle cx="149" cy="36.2" r="3.4" fill="#0A2540"/><circle cx="150" cy="35" r="1" fill="#FFFFFF"/></g>
+  </g>
+  <g id="aripa" transform="rotate(20 120 102)">
+    <path d="M112 104 C96 100 70 102 34 115 C60 126 96 126 110 118 C117 114 118 107 112 104 Z" fill="#0A2540"/>
+  </g>
+</g>
+</svg>

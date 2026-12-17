@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Canarul Expozom">
+<g transform="translate(6 0)">
+  <g id="coada" transform="rotate(0 88 160)">
+    <path d="M84 152 L58 184 Q68 191 79 186 L100 164 Z" fill="#0A2540"/>
+  </g>
+  <g id="picioare" fill="none" stroke="#F08A4B" stroke-width="4" stroke-linecap="round">
+    <path d="M102 166 L100 184 M116 166 L118 184"/>
+    <path d="M93 185 H106 M112 185 H125"/>
+  </g>
+  <g id="corp">
+    <defs><clipPath id="canar-corp"><path d="M79 102 C86 84 128 80 139 106 C149 132 140 160 114 169 C94 175 75 165 70 146 C66 126 70 112 79 102 Z"/></clipPath></defs>
+    <path d="M79 102 C86 84 128 80 139 106 C149 132 140 160 114 169 C94 175 75 165 70 146 C66 126 70 112 79 102 Z" fill="#0A66C8"/>
+    <path clip-path="url(#canar-corp)" d="M128 100 C150 104 156 150 140 172 L98 176 C118 160 126 132 120 104 Z" fill="#DCEBFA"/>
+  </g>
+  <g id="aripa" transform="rotate(104 96 100)">
+    <path d="M94 98 C117 104 121 134 109 153 C101 165 87 172 70 175 C71 150 76 112 94 98 Z" fill="#0A2540"/>
+    <path d="M84 134 C90 142 96 147 103 150" fill="none" stroke="#BBD9F5" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <g id="cap" transform="rotate(-8 112 98)">
+    <circle cx="114" cy="68" r="29" fill="#0A66C8"/>
+    <g id="cioc"><path d="M139 59 Q151 63 160 69 Q151 74 139 77 Z" fill="#F08A4B"/></g>
+    <g id="ochi"><path d="M119.5 64 Q125 57 130.5 64" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/></g>
+  </g>
+</g>
+</svg>

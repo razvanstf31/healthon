@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Lina">
+  <g id="coada" data-pivot="122 168"><path d="M116 178 C146 182 168 170 172 150 C173 144 168 142 166 147 C160 160 144 162 122 158 Z" fill="#0A2540"/></g>
+  <g id="corp">
+    <path d="M62 178 C56 146 60 106 100 104 C140 106 144 146 138 178 Z" fill="#0A66C8"/>
+    <ellipse cx="100" cy="150" rx="25" ry="27" fill="#DCEBFA"/>
+    <ellipse cx="82" cy="178" rx="14" ry="6" fill="#0A2540"/><ellipse cx="118" cy="178" rx="14" ry="6" fill="#0A2540"/>
+  </g>
+  <g id="brat-stang" data-pivot="80 126"><path d="M80 126 L91 140" stroke="#0A66C8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <g id="cap" data-pivot="100 108" transform="rotate(-10 100 108)">
+    <g id="urechi"><circle cx="63" cy="64" r="8" fill="#0A66C8"/><circle cx="63" cy="64" r="3.5" fill="#0A2540"/><circle cx="137" cy="64" r="8" fill="#0A66C8"/><circle cx="137" cy="64" r="3.5" fill="#0A2540"/></g>
+    <ellipse cx="100" cy="82" rx="43" ry="31" fill="#0A66C8"/>
+    <g id="masca" fill="#DCEBFA"><circle cx="86" cy="88" r="14"/><circle cx="114" cy="88" r="14"/><ellipse cx="100" cy="100" rx="28" ry="11.5"/></g>
+    <g id="mustati" fill="#0A66C8"><circle cx="81" cy="100" r="1.7"/><circle cx="86" cy="104" r="1.7"/><circle cx="119" cy="100" r="1.7"/><circle cx="114" cy="104" r="1.7"/></g>
+    <g id="ochi" transform="translate(0 6)"><ellipse cx="87" cy="77" rx="4.6" ry="5.289999999999999" fill="#0A2540"/><circle cx="88.5" cy="75.2" r="1.4" fill="#FFFFFF"/><ellipse cx="115" cy="77" rx="4.6" ry="5.289999999999999" fill="#0A2540"/><circle cx="116.5" cy="75.2" r="1.4" fill="#FFFFFF"/></g>
+    <ellipse id="nas" cx="100" cy="94" rx="6.5" ry="4.5" fill="#0A2540"/>
+    <g id="gura" transform="translate(0 6)"><path d="M95 97 Q99 95 102 97 Q105 99 107 96" stroke="#0A2540" stroke-width="2.6" stroke-linecap="round" fill="none"/></g>
+  </g>
+  <g id="brat" data-pivot="120 126"><path d="M120 124 L132 110 L126 98" stroke="#0A66C8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</svg>

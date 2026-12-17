@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Strop">
+  <g id="unda">
+    <ellipse cx="100" cy="181" rx="64" ry="9" fill="none" stroke="#BBD9F5" stroke-width="3"/>
+    <ellipse cx="100" cy="181" rx="38" ry="5" fill="#BBD9F5"/>
+  </g>
+  <g id="corp" transform="rotate(0 100 176)">
+    <g id="brat-stang"><path d="M59 144 L52 162" stroke="#0A66C8" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+    <g id="brat" data-pivot="141 142"><path d="M141 144 L148 162" stroke="#0A66C8" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+    <path id="silueta" d="M113 30 C118 30 122 33 123 38 C120 37 116 39 116 44 C124 66 146 96 146 130 A46 46 0 0 1 54 130 C54 94 92 70 104 44 C106 36 109 30 114 30 Z" fill="#0A66C8"/>
+    <g id="luciu"><path d="M70 128 C70 112 76 100 86 90" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+    <g id="fata" transform="translate(0 0)">
+      <g id="ochi"><ellipse cx="86" cy="126" rx="5.5" ry="6.324999999999999" fill="#0A2540"/><circle cx="87.8" cy="123.8" r="1.6" fill="#FFFFFF"/><ellipse cx="114" cy="126" rx="5.5" ry="6.324999999999999" fill="#0A2540"/><circle cx="115.8" cy="123.8" r="1.6" fill="#FFFFFF"/></g>
+      
+      <g id="gura"><path d="M95 142 L105 142" stroke="#0A2540" stroke-width="3" stroke-linecap="round"/></g>
+    </g>
+  </g>
+</svg>

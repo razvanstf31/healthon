@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <g id="coada"><path d="M66 118 C50 112 32 106 21 108 C14 116 16 128 24 135 C36 138 52 137 68 134 Z" fill="#0A66C8"/></g>
+  <g id="picioare" fill="none" stroke="#F08A4B" stroke-width="5" stroke-linecap="round"><path d="M102 162 V176"/><path d="M118 162 V176"/></g>
+  <g id="corp">
+    <path d="M126 80 C146 84 162 106 158 130 C154 154 132 168 106 166 C84 164 66 152 52 136 C46 128 50 118 60 114 C80 106 100 96 112 84 C116 80 121 79 126 80 Z" fill="#BBD9F5"/>
+    <path d="M146 145 C138 139 134 133 137.5 128.5 C140.5 125 145 126 146 130 C147 126 151.5 125 154.5 128.5 C158 133 154 139 146 145 Z" fill="#FFFFFF"/>
+  </g>
+  <g id="cap" transform="rotate(-8 134 96)">
+    <ellipse cx="132" cy="90" rx="16" ry="14" fill="#BBD9F5"/>
+    <circle cx="142" cy="72" r="22" fill="#BBD9F5"/>
+    <g id="cioc"><path d="M161 66 C171 67 176 71 174 74 C172 77 167 77 162 77 Z" fill="#F08A4B"/></g>
+    <g id="ochi"><path d="M144.06 68.6 Q149 61.92 153.94 68.6" fill="none" stroke="#0A2540" stroke-width="2.8499999999999996" stroke-linecap="round"/></g>
+  </g>
+  <g id="aripa" transform="rotate(44 112 104)">
+    <path d="M114 102 C128 112 126 136 106 144 C88 150 66 140 46 124 C66 122 92 112 114 102 Z" fill="#0A66C8"/>
+  </g>
+</svg>
