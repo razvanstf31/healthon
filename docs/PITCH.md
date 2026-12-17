@@ -24,11 +24,13 @@ Regula documentului: fiecare cifră are sursă sau script. Ce e propunere scrie 
 
 > „Cel mai periculos loc de pe hartă nu e cel roșu. E cel gol.”
 
-- **157 de localități, 367.848 de oameni, 3.013 nașteri în 2025:** fără apă distribuită raportată la INS **și** fără nicio stație ANAR cu date la mai puțin de 10 km.
+- **157 de comune și orașe, 367.848 de oameni, 3.013 nașteri în 2025:** fără apă distribuită raportată la INS **și** fără nicio stație ANAR cu date la mai puțin de 10 km.
 - **Expunere cumulată:** 460 de localități (1,29 mil. de oameni) fără apă și fără gaze raportate, deci probabil cu fântână și sobe. În 95 dintre ele (175.761 de oameni) nu apare nici medic de familie.
+- **Spunem mereu „la 10 kilometri”.** Cifra ține de prag: la 15 km sunt 58, la 20 km sunt 17.
 - Populația e după domiciliu, distanța e din punctul localității, iar lipsa din INS poate fi neraportare.
 
 **De rezervă**
+- **Aer măsurat, nu modelat:** în 2025, toate cele 37 de stații oficiale cu cel puțin 75% din zile au depășit ghidul OMS de 5 µg/m³ PM2.5, iar 33 au trecut de 10, limita UE pentru 2030. Sursa: EEA, date verificate; `scripts/baselines/aer_masurat.py`. E mai puternică decât „42 din 42”, care e modelată.
 - Controlul Inspecției Sanitare în rural, mai 2026: din 829 de probe de apă, 15% neconforme microbiologic și 13% chimic; 1.008 din 3.040 de obiective fără autorizație sanitară. Sursa: raportul MS din `datasets/apa/`.
 - RASFF: 33.972 de notificări în setul nostru, 17.670 marcate „serious”.
 - București 2025: PM2.5 mediu 21 µg/m³, de peste 4 ori ghidul OMS (modelat).
@@ -56,16 +58,16 @@ Aceeași familie, două expuneri, niciun loc comun unde să le vadă. *(Personaj
 „Maria își alege satul. Nu vede un tabel. Vede o frază: «Apa: risc ridicat, estimat. Nu o folosi pentru bebeluș până nu o testezi.» Dedesubt, unde o testează. Andrei scanează un produs sau se uită la aerul de mâine. Același card, aceeași logică: ce e, de ce, ce faci.”
 
 **1:35 · Inteligența.**
-„Nu putem testa fiecare fântână. Am antrenat un prim model pe 1.355 de stații din țară și l-am verificat pe zone pe care nu le văzuse. Din 135 de probe alese la întâmplare, găsești cam 14 depășiri. Cu lista noastră, cam 40. Dar cel mai periculos loc de pe hartă nu e cel roșu. E cel gol: 157 de localități fără apă raportată și fără nicio stație la 10 kilometri.”
+„Nu putem testa fiecare fântână. Am antrenat un prim model pe 1.355 de stații din țară și l-am verificat pe zone pe care nu le văzuse. Din 135 de probe alese la întâmplare, găsești cam 14 depășiri. Cu lista noastră, cam 40. Dar cel mai periculos loc de pe hartă nu e cel roșu. E cel gol: 157 de comune și orașe fără apă raportată și fără nicio stație la 10 kilometri.”
 
 **2:05 · Încrederea și cercetarea.**
-„Unde nu știm, scriem «necunoscut», niciodată «fără risc». Iar alături de un doctorand în ML medical pregătim pasul următor: modele medicale deschise, precum MedGemma, pentru imagini cu tumori. Expozom vede ce te înconjoară. Cercetarea întreabă ce lasă în urmă.”
+„Unde nu știm, scriem «necunoscut», niciodată «fără risc». Cercetarea merge mai departe, alături de un doctorand în ML medical. Primul nostru experiment, pe 310 noduli pulmonari de test, separă suspiciunea mare de cea mică cu AUC 0,90; o regresie simplă ajunge la 0,86. E cercetare, nu diagnostic. Expozom vede ce te înconjoară. Cercetarea întreabă ce lasă în urmă.”
 
 **2:25 · Afacerea.**
 „Cetățeanul nu plătește și nu vede reclame. Plătesc instituțiile care prioritizează controale și cei care cumpără o casă și vor raportul de mediu. În Marea Britanie, o companie de astfel de rapoarte, Groundsure, s-a vândut cu 170 de milioane de lire.”
 
 **2:45 · Cererea.**
-„Vă cerem un singur județ, șase luni și teste reale în fântâni. Azi știm ce zone din țară sunt în pericol. Vrem să învățăm care fântână. Dacă nu batem metoda de azi, ne oprim și publicăm. Maria nu trebuie să devină expertă în nitrați. Trebuie doar să afle la timp.”
+„Vă cerem un singur județ, șase luni și teste reale în fântâni. Azi estimăm ce zone din țară au risc mai mare. Vrem să învățăm care fântână. Dacă nu batem metoda de azi, ne oprim și publicăm. Maria nu trebuie să devină expertă în nitrați. Trebuie doar să afle la timp.”
 
 ## 5. Slide-uri (8, cu cel mult 12 cuvinte fiecare)
 
@@ -105,7 +107,8 @@ Cetățeanul rămâne gratuit. Nu vindem date personale, nu luăm comision pe fi
 
 - **„E dispozitiv medical?”** Informează despre expunere și nu pune diagnostic. Încadrarea juridică trebuie confirmată de un specialist înainte de lansare.
 - **„Cât de bun e modelul?”** AUC ≈ 0,72 pe zone nevăzute, unde 0,5 e hazard. Bun ca să alegi **zone la nivel național**. În interiorul unui județ e aproape de hazard (0,55), pentru că sunt prea puține măsurători. Exact asta repară pilotul.
-- **„Ce ați obținut pe tumori?”** Încă nimic de prezentat: avem protocolul. Detalii în `CERCETARE.md`.
+- **„Cât aduce modelul față de vecini?”** Puțin. Doar cu stațiile vecine, fără model, ies cam 37 de depășiri din 135, față de cam 40. Câștigul vine mai ales din poziția pe hartă, iar diferența nu e sigură.
+- **„Ce ați obținut pe tumori?”** Un experiment pe date publice: AUC 0,896 (0,853–0,936) pe 310 noduli, față de 0,862 la o regresie simplă. Nu e sigur că rețeaua e mai bună. Etichetele sunt suspiciunea radiologilor, nu diagnostice. Detalii în `rezultate/NODULI.md`.
 - **„MedGemma pune diagnostice?”** Nu. Nu e de nivel clinic; îl folosim în cercetare, cu medic.
 - **„De ce nu un scor unic?”** Media ascunde pericolul: un aer bun poate masca o apă rea. Arătăm cel mai grav risc primul.
 - **„Creați panică?”** Fiecare avertisment are o acțiune și un grad de certitudine. Fără roșu fără un pas următor.
@@ -129,7 +132,8 @@ Fără login, fără API live, fără model rulat pe scenă. Spunem deschis că 
 - **Colegul doctorand:** acordul de a fi menționat și cele cinci câmpuri din `CERCETARE.md`.
 - **Nu spuneți „MedGemma 28B”:** nu apare în sursele Google. Există 26B (MedGemma 2) și 27B (vechi).
 - **Nu faceți „județul ascuns” pe scenă:** l-am testat, iar rezultatul e slab.
-- Deschideți sursele celor cinci cifre și repetați-le cu voce tare.
+- **Surse confirmate pe 17.12.2026:** Nature Medicine 2025, rezumatul articolului („less than 2” și „an additional 17 percentage points”); Groundsure, comunicatul DLA Piper din 21.01.2021 (170 mil. £, vândut de Ascential către ATI Global).
+- Repetați cele cinci cifre cu voce tare.
 - Alegeți satul demo dintre localitățile cu o stație ANAR peste limită. **Izvoarele (Olt), din planul vechi, nu are nicio stație în setul ANAR.** Candidat mai bun: zona Stoenești–Dăneasa (Olt), unde două stații de mică adâncime (6,5 și 9,5 m) au mediana pe patru ani de 125 și 161 mg/l. Spuneți „stația de monitorizare din zonă”, nu „fântânile din sat”.
 - Nu folosiți decese PM2.5 pentru România: nu am găsit cifra în paginile EEA citite.
 - Nu modificați răspunsul la „ce e gata”.

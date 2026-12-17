@@ -7,6 +7,12 @@
 | `demo/date.json` | 3 locuri și 2 produse, cu textele exact cum se afișează |
 | `demo/statii.geojson` | 1.355 de stații ANAR: `nume`, `nitrati_mg_l`, `nivel`, `adancime_m` |
 | `demo/goluri.geojson` | 157 de comune și orașe: `nume`, `judet`, `populatie`, `km_pana_la_statie` |
+| `demo/fise.json` | **fișa pentru toate cele 3.181 de comune și orașe**, în formatul `Loc` din `app/src/tipuri.ts`, plus populație, apă, gaze și medic raportate la INS |
+| `demo/cauta.js` | `cauta(fise, "stoenesti olt")`: căutare fără diacritice, cel mult 8 rezultate |
+
+`fise.json` nu e legat încă în aplicație: lipsește câmpul de căutare în `LocMeu.tsx`. Se generează cu `scripts/demo/fise.py`.
+
+**În `fise.json`, aerul e pe 14 zile, nu anual:** ridicat dacă cel puțin 7 zile au trecut de 15 µg/m³, moderat de la o zi. `valoare` e gol, ca să nu apară lângă reperul anual. La apă, „scăzut” nu apare niciodată: 6,4% dintre stațiile cu vecini buni depășesc totuși limita.
 
 ## Reguli
 

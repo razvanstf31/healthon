@@ -1,6 +1,6 @@
 # Cercetarea: de la expunere la boală și tumori
 
-Stare la 17.12.2026: **plan**. Nu am antrenat și nu am testat niciun model pe imagini medicale. Câmpurile `[ ]` le completează colegul doctorand.
+Stare la 17.12.2026: **un prim experiment gata**, pe noduli pulmonari din date publice (AUC 0,896 pe 310 noduli; vezi [rezultate/NODULI.md](rezultate/NODULI.md)). MedGemma nu a fost antrenat. Restul de mai jos e plan. Câmpurile `[ ]` le completează colegul doctorand.
 
 ## 1. Povestea într-o frază
 
@@ -19,7 +19,7 @@ Legătura cea mai bine susținută e plămânul:
 - De unde vin imaginile și dacă există aviz de etică: `[ ]`
 - O singură cifră publicabilă, cu setul de test: `[ ]`
 
-Fără aceste răspunsuri, pe scenă spunem „pregătim”, nu „am obținut”.
+Fără aceste răspunsuri, pe scenă vorbim doar despre experimentul nostru, nu despre rezultatele doctorandului.
 
 ## 3. Ce MedGemma folosim
 
@@ -70,6 +70,6 @@ Fișa MedGemma 2 spune că performanța pe CT, RMN și lame întregi nu e inclus
 
 ## 7. Pe scenă, 15 secunde
 
-> „Alături de un doctorand în ML medical, pregătim pasul următor: modele medicale deschise, precum MedGemma, adaptate pentru imagini cu tumori. Expozom vede ce te înconjoară. Cercetarea întreabă ce lasă în urmă. Azi sunt două proiecte. Cu un spital partener, devin unul.”
+> „Cercetarea merge mai departe, alături de un doctorand în ML medical. Primul nostru experiment, pe 310 noduli pulmonari de test, separă suspiciunea mare de cea mică cu AUC 0,90; o regresie simplă ajunge la 0,86. E cercetare, nu diagnostic. Expozom vede ce te înconjoară. Cercetarea întreabă ce lasă în urmă.”
 
-**Dacă întreabă „ce rezultate aveți?”:** „Pe imagini, încă niciunul al nostru de prezentat. Avem protocolul și criteriul de oprire.” Se înlocuiește doar cu o cifră reală de la coleg.
+**Dacă întreabă „ce rezultate aveți?”:** „Pe 310 noduli pulmonari de test, AUC 0,90; o regresie simplă ajunge la 0,86. Etichetele sunt suspiciunea radiologilor, nu diagnostice, și nu avem încă test extern.”
