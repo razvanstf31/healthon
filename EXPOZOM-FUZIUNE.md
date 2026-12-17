@@ -1,5 +1,9 @@
 # Expozom.ro: planul unificat
 
+> **Actualizat 17.12.2026:** avem o singură oră de cod, iar prioritatea e pitch-ul. Acolo unde diferă, documentele noi au prioritate:
+> [pitch](docs/PITCH.md) · [analiza ML](docs/ML.md) · [interfața](docs/INTERFATA.md) · [cercetarea medicală](docs/CERCETARE.md).
+> Schimbat: fără scor unic „62/100”, M1 ca prioritizare și nu ca valoare în mg/l, M3 înlocuit cu o medie pe 12 luni.
+
 Fuziunea a cinci surse din folderul proiectului:
 - `Expozom.ro — Documentația proiectului.docx`: fântâni, sate, nitrați, rolurile din aplicație;
 - `healthon-doza-research-si-plan.md`: „Doza”, RASFF, modelele M1–M4, sursele testate;
