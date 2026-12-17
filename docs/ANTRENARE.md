@@ -10,23 +10,24 @@ Actualizat 17.12.2026. Scorurile finale se trec aici după testul unic. Până a
 | **Matei** | mmBERT pe alertele RASFF (`notebooks/matei_mmbert_rasff.ipynb`) | Colab cu GPU sau laptop cu NVIDIA | macro-F1 0,67 (SVM); îl păstrăm de la **0,72** | de pornit |
 | **Rareș** | MedSigLIP și DINOv2 pe noduli (`notebooks/rares_medsiglip_noduli.ipynb`) | Colab cu GPU sau laptop cu NVIDIA | AUC 0,863 și modelul lui Mario | de pornit |
 
-**Verificate din nou cu scripturile din `scripts/baselines/`, fără antrenare nouă:** nitrați (Random Forest + vecini), RASFF cu SVM, prognoza RASFF, NOVA.
+**Se verifică acum cu scripturile din `scripts/baselines/`, fără antrenare nouă:** nitrați (Random Forest + vecini), RASFF cu SVM, prognoza RASFF, NOVA.
 
 **Nu antrenăm acum:** MedGemma (placă mare, câștig nesigur), detectorul de focare (nu avem date reale), asistentul (folosește surse).
 
 ## 2. Ce pregătiți
 
 **Matei**
-- Cont Google, pentru Colab.
-- Cele trei fișiere `rasff_*.csv`, circa 3 MB. Le iei de pe stick, din `antrenare-healthon/matei/`, sau ți le trimite Mario.
-- În Colab: `Runtime > Change runtime type > GPU`, apoi `Run all`.
-- Trimiți: `predictii_matei.csv` și `raport_matei.json`.
+1. Cont Google, apoi deschizi [notebook-ul în Colab](https://colab.research.google.com/github/razvanstf31/healthon/blob/demo-si-modele/notebooks/matei_mmbert_rasff.ipynb).
+2. `Runtime > Change runtime type > GPU`, apoi `Run all`. Datele se descarcă singure.
+3. Trimiți: `predictii_matei.csv` și `raport_matei.json`.
 
 **Rareș**
-- Cont Google, pentru Colab.
-- Cont Hugging Face: apeși „Agree” la [google/medsiglip-448](https://huggingface.co/google/medsiglip-448), apoi faci un token de tip **Read**. Tokenul nu se trimite nimănui și nu ajunge în repo.
-- Nu încarci date: notebook-ul le descarcă în Colab direct de la Zenodo.
-- Trimiți: toate fișierele `predictii_rares_*.csv` și `raport_rares.json`.
+1. Cont Hugging Face: apeși „Agree” la [google/medsiglip-448](https://huggingface.co/google/medsiglip-448), apoi faci un token de tip **Read**. Tokenul nu se trimite nimănui și nu ajunge în repo.
+2. Cont Google, apoi deschizi [notebook-ul în Colab](https://colab.research.google.com/github/razvanstf31/healthon/blob/demo-si-modele/notebooks/rares_medsiglip_noduli.ipynb).
+3. `Runtime > Change runtime type > GPU`, apoi `Run all`. Lipești tokenul când ți-l cere. Datele se descarcă singure.
+4. Trimiți: toate fișierele `predictii_rares_*.csv` și `raport_rares.json`.
+
+**Nu închideți fila Colab** cât rulează, altfel sesiunea se poate opri.
 
 **Colab sau laptop?** Colab, dacă laptopul nu are placă NVIDIA. Modelele se descarcă acolo, deci netul nostru contează puțin. Dacă ai placă NVIDIA și Python, rulezi direct din folderul copiat de pe stick.
 

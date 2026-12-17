@@ -51,10 +51,9 @@ scrie("matei_mmbert_rasff.ipynb", [
 **De bătut:** macro-F1 **0,67** pe test (varianta simplă, SVM). Îl păstrăm doar dacă trece de **0,72**.
 
 **Cum rulezi**
-1. Colab: `File > Upload notebook`, apoi `Runtime > Change runtime type > GPU`. Local: deschizi notebook-ul din folderul lui.
-2. Colab: încarci cele trei fișiere `rasff_*.csv` când ți le cere celula 2 (circa 3 MB în total).
-3. `Run all`.
-4. Îi trimiți lui Mario **`predictii_matei.csv`** și **`raport_matei.json`**.
+1. Colab: `Runtime > Change runtime type > GPU`.
+2. `Run all`. Datele se descarcă singure (3 MB).
+3. Îi trimiți lui Mario **`predictii_matei.csv`** și **`raport_matei.json`**.
 
 Nu ai etichetele de test, intenționat: scorul final îl calculăm o singură dată, la Mario.
 """),
@@ -62,12 +61,14 @@ Nu ai etichetele de test, intenționat: scorul final îl calculăm o singură da
     ("code", '''
 # 2. Datele
 FISIERE = ["rasff_antrenare.csv", "rasff_validare.csv", "rasff_test_fara_etichete.csv"]
-if not all(Path(f).exists() for f in FISIERE):
-    try:
-        from google.colab import files
-        print("Alege toate cele trei fișiere rasff_*.csv"); files.upload()
-    except ImportError:
-        raise SystemExit("Pune notebook-ul în același folder cu: " + ", ".join(FISIERE))
+import urllib.request
+SURSA = "https://raw.githubusercontent.com/razvanstf31/healthon/demo-si-modele/notebooks/date/"
+for f in FISIERE:
+    if not Path(f).exists():
+        try:
+            urllib.request.urlretrieve(SURSA + f, f)
+        except Exception as e:
+            raise RuntimeError(f"Nu pot descărca {f} ({e}). Ia-l de la Mario și pune-l lângă notebook.")
 tr, va, te = (pd.read_csv(f) for f in FISIERE)
 if PROBA:
     tr, va, te = tr.sample(96, random_state=0), va.sample(48, random_state=0), te.head(48)
@@ -257,6 +258,7 @@ if TOKEN and "medsiglip" not in F:
 '''),
     ("code", '''
 # 5. Clasificatorul. Setarea se alege prin validare încrucișată pe antrenare, apoi verificăm pe validare.
+import warnings; warnings.filterwarnings("ignore", category=FutureWarning)
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
