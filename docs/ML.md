@@ -25,7 +25,7 @@ Măsurat pe 17.12.2026 pe datele din `datasets/`. „Măsurat” înseamnă rula
 | **M6 NOVA 4** din nutrienți | 80.000 de produse, branduri separate | F1 **0,81**; 4 clase: macro-F1 0,74 | 64% din eșantion e NOVA 4 | doar ca „estimat” |
 
 ### Ce ne învață
-- **M1 alege regiuni, nu sate.** Câștigul de 2,8× vine din diferențele dintre zonele țării. Pentru lista unui DSP e nevoie de teste locale, sol și hidrogeologie. Acesta e scopul pilotului.
+- **M1 alege regiuni, nu sate.** Câștigul de 2,8× vine din diferențele dintre zonele țării. Pentru lista unui DSP e nevoie de teste locale și hidrogeologie. Acesta e scopul pilotului.
 - **Validarea aleatorie înfrumusețează.** La M1, R² al Random Forest scade de la 0,23 la 0,12 când testăm pe zone noi. Pe scenă folosim doar cifra spațială.
 - **Vecinii contează aproape cât modelul.** Cea mai bună variantă e media dintre Random Forest și vecini. Nu spuneți că variabilele de mediu fac singure toată treaba.
 - **Mai puțin adânc nu înseamnă mai poluat în datele noastre:** 6,6% depășiri sub 10 m, circa 16% între 10 și 50 m. Nu folosiți argumentul invers.
@@ -35,7 +35,7 @@ Măsurat pe 17.12.2026 pe datele din `datasets/`. „Măsurat” înseamnă rula
 | Set | Util pentru | Capcana |
 |---|---|---|
 | ANAR, 1.355 de stații | M1 | **Nu sunt fântâni.** Transferul la fântâni trebuie validat cu teste reale. Toate sunt în zone vulnerabile. |
-| RASFF, 33.972 | M2, M3 | **Pericolul nu e etichetat** în fișierul nostru; avem categoria, severitatea, originea. Doar 464 notificate de România, 267 cu origine România. Date consistente abia din 2020. |
+| RASFF, 33.972 | M2, M3 | **Pericolul nu e etichetat** în `rasff_notificari.jsonl`; e în `datasets_nou/alimente/rasff_etichete.csv`, pentru o parte din notificări. Doar 464 notificate de România, 267 cu origine România. Date consistente abia din 2020. |
 | Open Food Facts RO, 52.985 | M6, scanare | 7.797 cu ingrediente, 6.281 cu NOVA. Doar 6.149 au nutrienți compleți fără NOVA, adică atâtea poate completa M6. |
 | Open-Meteo/CAMS, 42 de orașe | prognoză, context | Sunt **ieșiri de model**. Dacă antrenăm pe ele, învățăm modelul CAMS, nu aerul real. |
 | Sensor.Community, 299 de înregistrări | M5 | Un singur instantaneu. **Nu se poate antrena** detecția de anomalii fără istoric. |
@@ -50,7 +50,7 @@ Măsurat pe 17.12.2026 pe datele din `datasets/`. „Măsurat” înseamnă rula
 
 **Următoarele experimente, în ordine (propunere):**
 1. **[AlphaEarth Satellite Embedding](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL)**: 64 de variabile pe an la 10 m, CC-BY 4.0. Folosim un model fundațional fără să-l antrenăm. Reducem la 8–16 componente, altfel supraînvățăm.
-2. **Sol și hidrogeologie:** textură, drenaj, corp de apă. Cred că aici lipsește cel mai mult semnal, pentru că nitrații depind de cum coboară apa.
+2. **Hidrogeologie** (harta IHME1500, corp de apă). **Solul l-am testat și nu intră:** la 50 mg/l, AUC 0,721 → 0,734 (+0,013, sub criteriul de 0,02), lift 2,73 → 2,70; la 25 mg/l, 0,704 → 0,704. Date: SoilGrids, 1 km, 7 proprietăți. Script: `nitrati_sol.py`.
 3. **Îngrășăminte și gunoi de grajd:** INS pe județe, animale ANSVSA pe localități.
 4. **Calibrare conformală pe blocuri**, ca „80%” să însemne 80%.
 5. **[TabPFN-2.5](https://huggingface.co/Prior-Labs/tabpfn_2_5)** doar ca reper intern: se potrivește la seturi mici, dar licența interzice producția fără contract.
@@ -128,7 +128,7 @@ Test înainte de lansare: 100 de întrebări, din care 30 la care răspunsul cor
 ## 11. Ordinea
 
 1. **Pentru pitch:** rezultatele M1 de aici și harta stațiilor. Nimic nou de antrenat.
-2. **Prima săptămână:** fine-tune M2 pe categorie; AlphaEarth și solul în M1.
+2. **Prima săptămână:** fine-tune M2 pe categorie; AlphaEarth în M1.
 3. **Prima lună:** citirea etichetelor; etichete de pericol; arhivarea senzorilor.
 4. **Pilotul de șase luni:** teste reale în fântâni. O parte alese aleatoriu, o parte după model, o parte după metoda DSP. **Acesta e testul care contează**, pentru că azi modelul nu ordonează bine în interiorul unui județ.
 
