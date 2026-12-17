@@ -7,7 +7,7 @@ Actualizat 17.12.2026. Scorurile finale se trec aici după testul unic. Până a
 | Cine | Modelul | Unde rulează | Ce trebuie să bată | Stare |
 |---|---|---|---|---|
 | **Mario** | Noduli pulmonari, ResNet-18 3D (`scripts/medical/`) | laptopul lui (M2 Pro) | AUC 0,863, reperul publicat | **gata: AUC 0,896** (0,853–0,936), vezi `docs/rezultate/NODULI.md` |
-| **Matei** | mmBERT pe alertele RASFF (`notebooks/matei_mmbert_rasff.ipynb`) | Colab cu GPU sau laptop cu NVIDIA | macro-F1 0,67 (SVM); îl păstrăm de la **0,72** | de pornit |
+| **Matei** | mmBERT pe alertele RASFF (`notebooks/matei_mmbert_rasff.ipynb`) | Colab cu GPU sau laptop cu NVIDIA | macro-F1 0,67 (SVM); îl păstrăm de la **0,72** | **gata: 0,650** (0,615–0,707), 82,7% corecte. Nu trece pragul, deci rămâne SVM-ul |
 | **Rareș** | MedSigLIP și DINOv2 pe noduli (`notebooks/rares_medsiglip_noduli.ipynb`) | Colab cu GPU sau laptop cu NVIDIA | AUC 0,896, modelul lui Mario | de pornit |
 
 **Se verifică acum cu scripturile din `scripts/baselines/`, fără antrenare nouă:** nitrați (Random Forest + vecini), RASFF cu SVM, prognoza RASFF, NOVA.

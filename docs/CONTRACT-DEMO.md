@@ -22,6 +22,29 @@
 - Mărcile nu apar pe ecran. Felul produsului e în `app/src/date.ts`, după codul de bare. La un produs nou, adăugați-l acolo.
 - Fără emoji, fără diagnostic, fără „fără risc”.
 
+## Scanarea
+
+Ecranul gata făcut e la `/scan.html` (`app/src/scan/`). În aplicația React se pune cu un rând: `<Scaneaza />` din `app/src/scan/Scaneaza.tsx`. Din altă aplicație (de exemplu `web/`) se folosește doar serverul:
+
+| Cerere | Ce trimiți | Ce primești |
+|---|---|---|
+| `POST /api/scan?tip=produs` | poza, ca JPEG, direct în corp | `{ gasit, produs }`, sau un medicament, dacă e cod de medicament |
+| `POST /api/scan?tip=eticheta` | poza cu ingredientele | `{ gasit, produs }` |
+| `POST /api/scan?tip=medicament` | poza cu fața cutiei | `{ gasit, sigur, optiuni: [{ nume, substante, reteta }], expira, expirat }` |
+| `POST /api/scan?tip=farfurie` | poza cu mâncarea | `{ gasit, sigur, fel, sfat, variante }` |
+| `GET /api/produs?cod=...` | cifrele de sub cod | `{ gasit, produs }` |
+
+- `sigur: false` înseamnă că omul alege din `optiuni` sau `variante`. Nu afișați prima variantă ca și cum ar fi sigură.
+- La `produs`, afișați `fel`, nu `nume` sau `brand`: mărcile nu apar pe ecran.
+- Erorile vin ca `{ eroare }`, cu text gata de afișat.
+- În Next: un `rewrites()` de la `/api/scan` la `http://localhost:4180/api/scan`.
+
+```
+cd app && npm install && npm run server:instaleaza   # o singură dată; prima farfurie descarcă modelul
+npm run demo                                         # aplicația și scanarea, pe portul 4180
+npm test
+```
+
 ## Pornire
 
 ```

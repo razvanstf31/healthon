@@ -1,0 +1,24 @@
+.scan-acasa { text-decoration: none; }
+.scan-ce { display: grid; border-top: 1px solid var(--linie); }
+.scan-rand { display: grid; gap: 2px; padding: 18px 0; border-bottom: 1px solid var(--linie); cursor: pointer; }
+.scan-rand strong { font: 600 1.375rem/1.2 var(--titlu); color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.scan-rand span { color: var(--text-2); }
+.scan-rand:hover { background: var(--panou); }
+.scan-rand:focus-within, .scan-iar:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.scan-cod > div { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.scan-cod .btn-principal { margin: 0; min-height: 48px; }
+.scan-rezultat { display: grid; gap: 12px; scroll-margin-top: 12px; }
+.scan-poza { width: 100%; height: clamp(120px, 22dvh, 200px); object-fit: cover; border-radius: var(--r); border: 1px solid var(--linie); background: var(--panou); }
+.scan-asteapta { padding: 20px 16px; border: 1px solid var(--linie); border-radius: var(--r); background: var(--panou); animation: scan-puls 1.2s ease-in-out infinite alternate; }
+@keyframes scan-puls { to { color: var(--text-2); } }
+.scan .verdict { overflow-wrap: anywhere; }
+.scan .verdict:focus { outline: none; }
+.scan-optiuni { display: grid; gap: 8px; }
+.scan-optiuni button { display: grid; gap: 2px; min-height: 56px; padding: 10px 14px; text-align: left; border: 1.5px solid var(--text); border-radius: var(--r); background: var(--fond); cursor: pointer; }
+.scan-optiuni span { color: var(--text-2); }
+.scan-variante { display: flex; flex-wrap: wrap; gap: 8px; }
+.scan-variante p { flex-basis: 100%; }
+.scan-variante button { min-height: 44px; padding: 6px 14px; border: 1.5px solid var(--text); border-radius: 8px; background: transparent; font-weight: 600; cursor: pointer; }
+.scan-variante button[aria-pressed='true'] { background: var(--text); color: var(--panou); }
+.scan-jos { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-left: -8px; }
+.scan-iar { display: inline-flex; align-items: center; }

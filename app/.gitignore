@@ -1,3 +1,5 @@
 node_modules
 dist
 public/date
+server/modele
+.env.local
