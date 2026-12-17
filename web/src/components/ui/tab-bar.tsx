@@ -4,7 +4,7 @@ import { BarcodeIcon, HeartbeatIcon, MapPinIcon } from "@phosphor-icons/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const TAB = "flex h-full flex-1 flex-col items-center justify-center gap-0.5 rounded-full text-xs font-semibold";
+const TAB = "flex h-full flex-1 flex-col items-center justify-center gap-0.5 rounded-full text-xs font-semibold transition-opacity duration-100 active:opacity-60";
 
 /**
  * Bara de jos: o capsulă de sticlă care plutește peste conținut, cu scanarea ca buton ridicat în mijloc

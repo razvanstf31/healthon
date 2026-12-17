@@ -38,6 +38,8 @@ export type ExpoMapProps = {
   pin?: boolean;
   /** Stratul „Industrie” apare doar când există public/data/industrie.geojson (îl verifică pagina, pe server). */
   industry?: boolean;
+  /** "hero" micșorată de om: doar fundalul, acul și creditele; straturile, locația și notele se ascund. */
+  compact?: boolean;
   className?: string;
 };
 
@@ -143,7 +145,7 @@ function levelImage(level: Level): ImageData {
 const PANEL_BUTTON =
   "grid h-touch w-touch place-items-center text-fg focus-visible:outline-offset-[-3px] active:bg-fg/5 disabled:opacity-40";
 
-export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = "embedded", pin = true, industry = false, className }: ExpoMapProps) {
+export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = "embedded", pin = true, industry = false, compact = false, className }: ExpoMapProps) {
   const hero = variant === "hero";
   const plain = variant === "plain";
   const layers = industry ? LAYERS : LAYERS.filter((layer) => layer.id !== "industrie");
@@ -202,6 +204,13 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
           if (!m.hasImage(id)) m.addImage(id, { width: 1, height: 1, data: new Uint8Array(4) });
         });
         placeMarker.current = new maplibre.Marker({ color: token("primary") }).setLngLat(center).addTo(m);
+        // The page resizes the map (smaller hero, full screen): follow the box, keeping the centre.
+        const observer = new ResizeObserver(() => m.resize());
+        observer.observe(container.current);
+        m.once("remove", () => observer.disconnect());
+        // The credits open on arrival (OSM asks for them to be seen) and fold to the (i) after 5 s, as after a drag.
+        const fold = setTimeout(() => m.getContainer().querySelector(".maplibregl-compact-show")?.classList.remove("maplibregl-compact-show"), 5000);
+        m.once("remove", () => clearTimeout(fold));
         if (plain) {
           placeMarker.current.getElement().style.visibility = "hidden";
           // No data layers here: the style is enough to fly, no need to wait for every tile ("load").
@@ -312,6 +321,13 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
     map.once("moveend", show);
     return () => void map.off("moveend", show);
   }, [ready, lng, lat, zoom, plain, pin]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map || !hero) return;
+    // In the small strip the place pill covers the left and the size button the middle: the place moves to the right.
+    map.easeTo({ center: [lng, lat], padding: compact ? { left: 180, top: 0, right: 0, bottom: 40 } : { left: 0, top: 0, right: 0, bottom: 0 }, duration: 240 });
+  }, [ready, hero, compact, lng, lat]);
 
   useEffect(() => {
     if (plain || requested.current.has(active)) return;
@@ -449,14 +465,14 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
       {loadingNote}
 
       {/* Sus-dreapta: sus-stânga e a pastilei locului în „hero”. Acolo, ciupitul ține loc de +/−. */}
-      {hero ? (
+      {compact ? null : hero ? (
         <div className="glass absolute right-3 top-3 z-10 overflow-hidden rounded-control">{locateButton}</div>
       ) : (
         <div className="glass absolute right-3 top-3 z-10 flex flex-col divide-y divide-fg/10 overflow-hidden rounded-control">
-          <button type="button" aria-label="Mărește harta" className={PANEL_BUTTON} disabled={!ready} onClick={() => mapRef.current?.zoomIn()}>
+          <button type="button" aria-label="Apropie harta" className={PANEL_BUTTON} disabled={!ready} onClick={() => mapRef.current?.zoomIn()}>
             <Plus size={22} />
           </button>
-          <button type="button" aria-label="Micșorează harta" className={PANEL_BUTTON} disabled={!ready} onClick={() => mapRef.current?.zoomOut()}>
+          <button type="button" aria-label="Depărtează harta" className={PANEL_BUTTON} disabled={!ready} onClick={() => mapRef.current?.zoomOut()}>
             <Minus size={22} />
           </button>
           {locateButton}
@@ -467,7 +483,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
       <div
         role="group"
         aria-label="Ce arată harta"
-        className={`glass absolute left-3 z-10 flex rounded-full p-1 ${hero ? "bottom-[78px]" : "top-3"}`}
+        className={`glass absolute left-3 z-10 rounded-full p-1 ${compact ? "hidden" : "flex"} ${hero ? "bottom-[78px]" : "top-3"}`}
       >
         {layers.map(({ id, label }) => (
           <button
@@ -487,7 +503,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         ))}
       </div>
 
-      {note ? (
+      {compact ? null : note ? (
         <div
           role="status"
           className={`absolute left-3 z-10 flex items-start gap-2.5 rounded-card bg-panel shadow-float ${
@@ -538,7 +554,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         </p>
       )}
 
-      {point ? (
+      {point && !compact ? (
         <section
           aria-label={point.title}
           className={`absolute inset-x-3 z-20 overflow-y-auto rounded-card bg-panel px-4 tabular-nums leading-snug shadow-float ${

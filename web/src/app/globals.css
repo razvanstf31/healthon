@@ -140,6 +140,13 @@ dialog.sheet {
   padding: 0 0 env(safe-area-inset-bottom);
   box-shadow: var(--shadow-float);
 }
+/* Derularea rămâne în foaie: pagina din spate nu se mișcă cât e deschisă. */
+dialog.sheet {
+  overscroll-behavior: contain;
+}
+html:has(dialog.sheet[open]) {
+  overflow: hidden;
+}
 dialog.sheet::backdrop {
   background: rgb(10 37 64 / 0.32);
 }

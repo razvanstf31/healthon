@@ -9,7 +9,7 @@ import { LevelShape } from "@/components/ui/level";
 import { Mascot, MascotPeek } from "@/components/ui/mascot";
 import { Sheet } from "@/components/ui/sheet";
 import { BTN_PRIMARY, VerdictSkeleton } from "@/components/ui/verdict-card";
-import { toLookupCode } from "@/lib/food/gtin";
+import { manualCodeHint, toLookupCode } from "@/lib/food/gtin";
 import { clearHistory, readHistory, saveScan, type HistoryEntry } from "@/lib/food/history";
 import type { ProductResult } from "@/lib/food/types";
 import { RULES } from "@/lib/food/verdict";
@@ -167,17 +167,15 @@ export function FoodScreen({ autoScan }: { autoScan: boolean }) {
   );
 }
 
-/** Codul scris de mână, pentru când camera nu merge sau codul e greu de citit. */
+/** Codul scris de mână, pentru când camera nu merge sau codul e greu de citit. Butonul pornește doar cu un cod valid. */
 function ManualEntry({ onCode }: { onCode: (code: string) => void }) {
   const [value, setValue] = useState("");
-  const [error, setError] = useState<string | null>(null);
+  const code = toLookupCode(value);
+  const hint = manualCodeHint(value);
 
   function submit(event: FormEvent) {
     event.preventDefault();
-    const code = toLookupCode(value);
-    if (!code) return setError("Codul are 8, 12 sau 13 cifre. Verifică-le, mai ales ultima.");
-    setError(null);
-    onCode(code);
+    if (code) onCode(code);
   }
 
   return (
@@ -190,6 +188,8 @@ function ManualEntry({ onCode }: { onCode: (code: string) => void }) {
         </p>
         <input
           id="cod-produs"
+          // Atributul (nu prop-ul React) e citit de showModal(): tastatura numerică apare direct pe câmp, nu pe „Închide”.
+          ref={(input) => input?.setAttribute("autofocus", "")}
           value={value}
           onChange={(event) => setValue(event.target.value)}
           inputMode="numeric"
@@ -198,17 +198,15 @@ function ManualEntry({ onCode }: { onCode: (code: string) => void }) {
           maxLength={20}
           placeholder="Cifrele de sub codul de bare"
           aria-label="Codul de bare"
-          aria-invalid={error ? true : undefined}
-          aria-describedby={error ? "cod-sfat cod-eroare" : "cod-sfat"}
+          aria-invalid={hint?.wrong ? true : undefined}
+          aria-describedby={hint ? "cod-sfat cod-motiv" : "cod-sfat"}
           className="mt-3 min-h-touch w-full rounded-control bg-panel px-4 text-lg tabular-nums text-fg placeholder:text-fg-muted"
         />
       </div>
-      {error ? (
-        <p id="cod-eroare" className="mt-2 text-danger">
-          {error}
-        </p>
-      ) : null}
-      <button type="submit" className={`${BTN_PRIMARY} mt-4`}>
+      <p id="cod-motiv" aria-live="polite" className={`mt-2 min-h-[1.5em] tabular-nums ${hint?.wrong ? "text-danger" : "text-fg-muted"}`}>
+        {hint?.text}
+      </p>
+      <button type="submit" disabled={!code} className={`${BTN_PRIMARY} mt-2`}>
         Caută produsul
       </button>
     </form>

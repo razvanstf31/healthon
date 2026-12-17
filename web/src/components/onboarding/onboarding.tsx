@@ -1,6 +1,6 @@
 "use client";
 
-import { BabyIcon, CheckIcon, HouseIcon, HouseLineIcon, PersonIcon, PipeIcon, WindIcon } from "@phosphor-icons/react";
+import { BabyIcon, CheckIcon, HouseIcon, PersonIcon, PipeIcon, WindIcon } from "@phosphor-icons/react";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PlacePicker } from "@/components/loc/place-picker";
@@ -209,7 +209,7 @@ export function Onboarding({
       {step === 2 ? (
         <div className="mt-6 grid grid-cols-2 gap-4">
           {[
-            { value: true, label: "Am fântână", Icon: HouseLineIcon, line: "Atunci ne uităm întâi la apă." },
+            { value: true, label: "Am fântână", Icon: WellIcon, line: "Atunci ne uităm întâi la apă." },
             { value: false, label: "Apă de la rețea", Icon: PipeIcon, line: "Bine, apa de la rețea e verificată de operator." },
           ].map(({ value, label, Icon, line }) => {
             const on = fantana === value;
@@ -305,5 +305,18 @@ function DoneDot() {
     <span className="grid h-5 w-5 place-items-center rounded-full bg-primary text-primary-fg">
       <CheckIcon size={12} weight="bold" aria-hidden />
     </span>
+  );
+}
+
+/** Fântâna cu acoperiș și găleată, desenată ca un icon Phosphor (256 × 256, linie de 16): casa ar spune „acasă”, nu „fântână”. */
+function WellIcon({ size = 24 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 256 256" fill="none" stroke="currentColor" strokeWidth={16} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M40 88 128 40l88 48" />
+      <path d="M72 72v88M184 72v88M72 104h112M128 104v24" />
+      <rect x="112" y="128" width="32" height="24" rx="4" />
+      <rect x="48" y="160" width="160" height="56" rx="8" />
+      <path d="M48 188h160" />
+    </svg>
   );
 }

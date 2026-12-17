@@ -1,8 +1,8 @@
 "use client";
 
-import { ArrowLeftIcon, ArrowsOutIcon, CaretDownIcon, CaretRightIcon, CloudSlashIcon } from "@phosphor-icons/react";
+import { ArrowLeftIcon, ArrowsOutIcon, CaretDownIcon, CaretRightIcon, CaretUpIcon, CloudSlashIcon } from "@phosphor-icons/react";
 import dynamic from "next/dynamic";
-import { useEffect, useId, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { MapLayerId } from "@/components/map/expo-map";
 import { LevelRow } from "@/components/ui/level";
 import { Onboarding, type FlowResult } from "@/components/onboarding/onboarding";
@@ -29,7 +29,7 @@ const PRECOMPUTED = "Date precalculate, 17.12.2026";
 const LOC_KEY = "expozom.loc";
 const FISA_KEY = "expozom.fisa";
 const NO_ANSWERS: Household = { fantana: null, vulnerabil: null };
-const LINK = "inline-flex min-h-touch items-center px-3 text-[17px] font-semibold text-primary";
+const LINK = "inline-flex min-h-touch items-center rounded-control px-3 text-[17px] font-semibold text-primary active:bg-tint-soft";
 
 type Saved = { place: Place; household: Household; people: Person[] };
 /** Aerul live, doar pentru „Unde sunt acum”. `key` = coordonatele citite, ca o citire veche să nu treacă drept a locului nou. */
@@ -75,6 +75,22 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
   const [flow, setFlow] = useState<number | null>(null);
   /** Harta pe tot ecranul (Figma, pagina Hartă). „Înapoi”, din buton sau din gestul telefonului, o închide. */
   const [fullMap, setFullMap] = useState(false);
+  /** Harta micșorată la o fâșie, ca fișa de dedesubt să se vadă fără derulare. Ținută minte lângă loc. */
+  const [small, setSmall] = useState(false);
+  /** Crește după alegerea unui loc: pagina aterizează pe verdict (răspunsul), nu pe hartă. */
+  const [land, setLand] = useState(0);
+  const verdictRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!land) return;
+    // După prima deschidere, istoricul pașilor se derulează înapoi (popstate, asincron) și routerul repune pagina sus:
+    // aterizăm după el. scroll-margin-bottom ține cardul întreg deasupra barei de jos pe ecranele scurte.
+    const id = setTimeout(() => {
+      window.scrollTo(0, 0);
+      verdictRef.current?.scrollIntoView({ block: "nearest" });
+      verdictRef.current?.focus({ preventScroll: true });
+    }, 200);
+    return () => clearTimeout(id);
+  }, [land]);
   useEffect(() => {
     if (!fullMap) return;
     window.history.pushState(null, "");
@@ -86,8 +102,10 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
 
   // localStorage se citește după montare, ca serverul și clientul să deseneze la fel prima dată.
   useEffect(() => {
-    const restored = restore(read(LOC_KEY));
+    const stored = read(LOC_KEY);
+    const restored = restore(stored);
     setSaved(restored);
+    setSmall((stored as { map?: unknown } | null)?.map === "mica");
     if (!restored) setFlow(0); // prima deschidere
   }, []);
 
@@ -113,15 +131,22 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
     };
   }, [place]);
 
-  function save(next: Saved) {
+  function save(next: Saved, map = small) {
     setSaved(next);
-    write(LOC_KEY, { placeId: next.place.id, center: next.place.center, household: next.household, people: next.people });
+    write(LOC_KEY, { placeId: next.place.id, center: next.place.center, household: next.household, people: next.people, map: map ? "mica" : "normala" });
+  }
+
+  function resize() {
+    window.scrollTo(0, 0); // the strip and the card under it stay in view, whatever the scroll was
+    setSmall(!small);
+    if (saved) save(saved, !small);
   }
 
   function pick(next: Place) {
     save({ place: next, household: saved?.household ?? NO_ANSWERS, people: saved?.people ?? [] });
     setOpen(null);
     setMessage("");
+    setLand((n) => n + 1);
   }
 
   const flowEl =
@@ -135,6 +160,7 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
         onClose={(r: FlowResult) => {
           if (r.place) save({ place: r.place, household: r.household, people: r.people });
           setFlow(null);
+          if (r.place) setLand((n) => n + 1);
         }}
       />
     );
@@ -261,7 +287,7 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
 
   return (
     <>
-      <Hero center={p.center} zoom={p.zoom} layer={LAYER[fisa.layer]} showMap={!loading} industry={industry}>
+      <Hero center={p.center} zoom={p.zoom} layer={LAYER[fisa.layer]} showMap={!loading} industry={industry} small={small}>
         <button
           type="button"
           onClick={() => setOpen({ kind: "loc" })}
@@ -273,6 +299,18 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
           <CaretDownIcon size={18} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
         </button>
         {loading ? null : (
+          // Pe marginea de jos a hărții, deasupra cardului (care acoperă ultimii 40 px).
+          <button
+            type="button"
+            aria-label={small ? "Mărește harta" : "Micșorează harta"}
+            aria-expanded={!small}
+            onClick={resize}
+            className="glass absolute bottom-[44px] left-1/2 z-10 grid h-touch w-touch -translate-x-1/2 place-items-center rounded-control text-fg"
+          >
+            {small ? <CaretDownIcon size={22} weight="bold" aria-hidden /> : <CaretUpIcon size={22} weight="bold" aria-hidden />}
+          </button>
+        )}
+        {loading || small ? null : (
           <button
             type="button"
             aria-label="Deschide harta pe tot ecranul"
@@ -303,7 +341,7 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
           </p>
         ) : null}
         {/* Verdictul plutește peste marginea hărții: doar el primește umbra. */}
-        <div className={hasAnswers ? "" : "rounded-card shadow-float"}>
+        <div ref={verdictRef} tabIndex={-1} className={`scroll-mb-[140px] outline-none ${hasAnswers ? "" : "rounded-card shadow-float"}`}>
           {loading ? (
             <VerdictSkeleton />
           ) : (
@@ -323,7 +361,7 @@ export function LocScreen({ industry = false }: { industry?: boolean }) {
                 ) : undefined
               }
             >
-              <div className="-mx-3 -my-2 flex">
+              <div className="-mx-3 -my-2 flex flex-wrap gap-x-2">
                 <button type="button" className={LINK} aria-haspopup="dialog" onClick={() => setOpen({ kind: "why", id: fisa.layer })}>
                   De ce?
                 </button>
@@ -403,6 +441,7 @@ function Hero({
   layer,
   showMap = true,
   industry,
+  small = false,
   children,
 }: {
   center: [number, number];
@@ -410,12 +449,18 @@ function Hero({
   layer?: MapLayerId;
   showMap?: boolean;
   industry?: boolean;
+  /** Fâșia de 128 px vizibili (plus zona de sus a telefonului): pastila locului rămâne, controalele hărții se ascund. */
+  small?: boolean;
   children?: ReactNode;
 }) {
   return (
-    <div className="relative -mx-4 -mt-4 h-[300px] bg-raised">
+    <div
+      className={`relative -mx-4 -mt-4 bg-raised transition-[height] duration-[240ms] ease-out motion-reduce:transition-none ${
+        small ? "h-[calc(168px+env(safe-area-inset-top))]" : "h-[300px]"
+      }`}
+    >
       {/* `key`: alt loc sau alt strat cere o hartă nouă, fiindcă centrul și stratul sunt doar inițiale. */}
-      {showMap ? <ExpoMap key={`${center}:${layer}`} variant="hero" center={center} zoom={zoom} initialLayer={layer} industry={industry} className="h-[300px]" /> : null}
+      {showMap ? <ExpoMap key={`${center}:${layer}`} variant="hero" center={center} zoom={zoom} initialLayer={layer} industry={industry} compact={small} className="h-full" /> : null}
       {children}
     </div>
   );

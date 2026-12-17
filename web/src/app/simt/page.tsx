@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowLeftIcon, CaretRightIcon, PhoneIcon } from "@phosphor-icons/react";
-import { useState } from "react";
+import { ArrowLeftIcon, CaretRightIcon, CheckIcon, PhoneIcon } from "@phosphor-icons/react";
+import { useEffect, useRef, useState } from "react";
 import { LevelShape } from "@/components/ui/level";
 import { Mascot, MascotPeek } from "@/components/ui/mascot";
 import { BTN_PRIMARY, BTN_SECONDARY } from "@/components/ui/verdict-card";
@@ -24,7 +24,22 @@ export default function CumMaSimt() {
   const [answers, setAnswers] = useState<string[]>([]);
   const [urgent, setUrgent] = useState(false);
   const [saved, setSaved] = useState(true);
+  const [picked, setPicked] = useState<string | null>(null);
   const step = STEPS[answers.length];
+  const callRef = useRef<HTMLAnchorElement>(null);
+  useEffect(() => {
+    if (urgent) callRef.current?.focus(); // butonul care a deschis ecranul a dispărut: focusul merge pe apel, nu pe <body>
+  }, [urgent]);
+
+  // Rândul ales se colorează o clipă, ca atingerea să se vadă înainte să apară pasul următor.
+  function choose(option: string) {
+    if (picked) return;
+    setPicked(option);
+    window.setTimeout(() => {
+      setPicked(null);
+      answer(option);
+    }, 180);
+  }
 
   function answer(option: string) {
     const next = [...answers, option];
@@ -52,7 +67,7 @@ export default function CumMaSimt() {
         <h1 className={`${TITLE} text-danger`}>Sună acum la 112</h1>
         <p className="mt-2 text-xl font-semibold leading-snug">Spune ce simți și unde ești.</p>
         {/* Singurul buton roșu din aplicație: aici culoarea de pericol e chiar acțiunea. */}
-        <a href="tel:112" className="mt-6 inline-flex min-h-[60px] w-full items-center justify-center gap-2 rounded-full bg-danger px-6 text-xl font-semibold text-primary-fg">
+        <a ref={callRef} href="tel:112" className="mt-6 inline-flex min-h-[60px] w-full items-center justify-center gap-2 rounded-full bg-danger px-6 text-xl font-semibold text-primary-fg">
           <PhoneIcon size={24} weight="fill" aria-hidden />
           Sună la 112
         </a>
@@ -85,7 +100,7 @@ export default function CumMaSimt() {
   }
 
   return (
-    <div className="pt-2">
+    <div>
       <div className="flex min-h-touch items-center gap-1 text-base text-fg-muted">
         {answers.length > 0 ? (
           <button type="button" onClick={() => setAnswers(answers.slice(0, -1))} aria-label="Înapoi" className="-ml-3 grid h-touch w-touch place-items-center rounded-full text-primary active:bg-raised">
@@ -96,10 +111,10 @@ export default function CumMaSimt() {
           Pasul {answers.length + 1} din {STEPS.length}
         </span>
       </div>
-      <h1 className={`${TITLE} mt-1`}>{step.question}</h1>
+      <h1 className={TITLE}>{step.question}</h1>
 
       {/* Listă grupată: un singur container alb, rânduri despărțite de o linie fină. La primul pas, bufnița se uită peste margine. */}
-      <div className={`relative ${answers.length === 0 ? "mt-16" : "mt-5"}`}>
+      <div className={`relative ${answers.length === 0 ? "mt-12" : "mt-5"}`}>
         {answers.length === 0 ? <MascotPeek /> : null}
         <ul className="overflow-hidden rounded-card bg-panel">
           {answers.length === 0 ? (
@@ -117,9 +132,13 @@ export default function CumMaSimt() {
           ) : null}
           {step.options.map((option, index) => (
             <li key={option} className={index > 0 || answers.length === 0 ? "border-t border-line" : undefined}>
-              <button type="button" onClick={() => answer(option)} className={ROW}>
+              <button type="button" onClick={() => choose(option)} className={`${ROW} ${picked === option ? "bg-tint-soft text-primary" : ""}`}>
                 <span className="flex-1">{option}</span>
-                <CaretRightIcon size={18} weight="bold" className="shrink-0 text-fg-muted" aria-hidden />
+                {picked === option ? (
+                  <CheckIcon size={20} weight="bold" className="shrink-0" aria-hidden />
+                ) : (
+                  <CaretRightIcon size={18} weight="bold" className="shrink-0 text-fg-muted" aria-hidden />
+                )}
               </button>
             </li>
           ))}

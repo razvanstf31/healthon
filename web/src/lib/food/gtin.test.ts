@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { expandUpcE, isValidGtin, readScan, toLookupCode } from "./gtin.ts";
+import { expandUpcE, isValidGtin, manualCodeHint, readScan, toLookupCode } from "./gtin.ts";
 
 test("cifra de control GS1", () => {
   assert.equal(isValidGtin("5941006101566"), true); // Eugenia, EAN-13
@@ -38,4 +38,14 @@ test("QR: GS1 Digital Link sau cifre; altfel nu e cod de produs", () => {
   assert.deepEqual(readScan("https://id.gs1.org/01/05941006101567", "qr_code"), { error: "qr" });
   assert.deepEqual(readScan("5941006101566", "ean_13"), { code: "5941006101566" });
   assert.equal(readScan("5941006101567", "ean_13"), null); // citire greșită: se ignoră, camera continuă
+});
+
+test("motivul pentru un cod scris de mână", () => {
+  assert.equal(manualCodeHint(""), null);
+  assert.equal(manualCodeHint("5941006101566"), null);
+  assert.equal(manualCodeHint("594 1006 101566"), null);
+  assert.deepEqual(manualCodeHint("59410"), { text: "Ai scris 5 cifre; codul are 8 sau 13.", wrong: false });
+  assert.deepEqual(manualCodeHint("5"), { text: "Ai scris o cifră; codul are 8 sau 13.", wrong: false });
+  assert.equal(manualCodeHint("5941006101567")?.wrong, true);
+  assert.equal(manualCodeHint("59410a")?.text, "Codul are doar cifre.");
 });

@@ -57,3 +57,16 @@ export function readScan(rawValue: string, format: string): { code: string } | {
   const code = gtin ? toLookupCode(gtin) : null;
   return code ? { code } : { error: "qr" };
 }
+
+/**
+ * De ce nu se poate căuta încă un cod scris de mână, într-o propoziție; `null` când e gol sau bun.
+ * `wrong` e o greșeală (cifra de control), nu doar un cod neterminat.
+ */
+export function manualCodeHint(raw: string): { text: string; wrong: boolean } | null {
+  const code = raw.replace(/[\s-]/g, "");
+  if (!code || toLookupCode(code)) return null;
+  if (!/^\d+$/.test(code)) return { text: "Codul are doar cifre.", wrong: true };
+  if ([8, 12, 13, 14].includes(code.length)) return { text: "Ultima cifră nu se potrivește cu celelalte: verifică-le.", wrong: true };
+  const count = code.length === 1 ? "o cifră" : `${code.length}${code.length >= 20 ? " de" : ""} cifre`;
+  return { text: `Ai scris ${count}; codul are 8 sau 13.`, wrong: false };
+}
