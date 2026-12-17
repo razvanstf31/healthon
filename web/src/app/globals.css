@@ -174,3 +174,129 @@ dialog.sheet::backdrop {
     animation: none;
   }
 }
+
+/*
+ * Prima deschidere (src/components/onboarding/): un singur sistem de mișcare, toate ca răspuns la o atingere.
+ * Pasul iese în direcția mersului (înainte spre stânga, înapoi în oglindă), cel nou intră din partea opusă,
+ * răspunsurile lui eșalonat. Bufnița își schimbă poza prin tranziția unghiurilor, fără imagine nouă.
+ */
+.onb-part {
+  transition: transform 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.onb-lid {
+  transform: scaleY(0);
+  transform-box: fill-box;
+  transform-origin: center top;
+  animation: onb-blink 5.2s infinite; /* singura buclă permisă: clipitul bufniței */
+}
+@keyframes onb-blink {
+  0%,
+  97.3% {
+    transform: scaleY(0);
+  }
+  98.6% {
+    transform: scaleY(1);
+  }
+  100% {
+    transform: scaleY(0);
+  }
+}
+.onb-owl-slot {
+  transition: height 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.onb-out {
+  transition: opacity 160ms ease-in, transform 160ms ease-in;
+  opacity: 0;
+  transform: translateX(calc(var(--onb-dir, 1) * -24px));
+  pointer-events: none;
+}
+@keyframes onb-in {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--onb-dir, 1) * 32px));
+  }
+}
+.onb-in,
+.onb-item {
+  animation: onb-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+.onb-item {
+  animation-delay: calc(var(--onb-i, 0) * 40ms + 60ms);
+}
+@keyframes onb-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+.onb-fade {
+  animation: onb-fade 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes onb-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+.onb-pop {
+  animation: onb-pop 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.onb-reveal {
+  transition: opacity 240ms ease-out;
+}
+.onb-leave {
+  transition: opacity 240ms ease-out;
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .onb-part,
+  .onb-owl-slot,
+  .onb-out,
+  .onb-reveal,
+  .onb-leave {
+    transition: none;
+  }
+  .onb-lid,
+  .onb-in,
+  .onb-item,
+  .onb-fade,
+  .onb-pop {
+    animation: none;
+  }
+}
+
+/*
+ * Panoul de pe „Locul meu” (components/loc/dock.tsx): se așază pe oprire cu curba foilor din iOS. Controalele hărții
+ * stau deasupra lui prin --dock-y și se mută odată cu el. Sub deget (data-dragging) și la „Reduce Motion”: fără tranziție.
+ */
+.dock-sheet {
+  transition: transform 340ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.dock-frame {
+  height: var(--dock-y, 100%);
+  transition: height 340ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.dock-credits .maplibregl-ctrl-bottom-right {
+  bottom: calc(100% - var(--dock-y, 100%));
+  transition: bottom 340ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.dock-peek {
+  transition: clip-path 340ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+[data-dragging] .dock-sheet,
+[data-dragging] .dock-frame,
+[data-dragging] .dock-credits .maplibregl-ctrl-bottom-right {
+  transition: none;
+}
+[data-dragging] {
+  user-select: none;
+  -webkit-user-select: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dock-sheet,
+  .dock-peek,
+  .dock-frame,
+  .dock-credits .maplibregl-ctrl-bottom-right {
+    transition: none;
+  }
+}

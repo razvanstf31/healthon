@@ -93,7 +93,7 @@ export function FoodScreen({ autoScan }: { autoScan: boolean }) {
                 </button>
                 <div className="mt-6">{examples}</div>
                 {history.length > 0 ? (
-                  <button type="button" onClick={() => setSheet("history")} className="mt-4 inline-flex min-h-touch items-center font-semibold text-primary">
+                  <button type="button" onClick={() => setSheet("history")} className="mt-4 inline-flex min-h-touch items-center font-semibold text-primary transition-opacity duration-100 active:opacity-60">
                     Vezi istoricul
                   </button>
                 ) : null}
@@ -150,7 +150,7 @@ export function FoodScreen({ autoScan }: { autoScan: boolean }) {
                 clearHistory();
                 setHistory([]);
               }}
-              className="mt-2 inline-flex min-h-touch items-center font-semibold text-primary"
+              className="mt-2 inline-flex min-h-touch items-center font-semibold text-primary transition-opacity duration-100 active:opacity-60"
             >
               Șterge istoricul
             </button>

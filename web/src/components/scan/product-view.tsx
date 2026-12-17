@@ -12,7 +12,7 @@ import type { BetterOption, ProductResult, ProductSummary } from "@/lib/food/typ
 import { LabelPhoto } from "./label-photo";
 
 const NOVA_WORDS = { 1: "neprocesat sau puțin procesat", 2: "ingredient de bucătărie", 3: "procesat", 4: "ultraprocesat" } as const;
-const TEXT_BUTTON = "inline-flex min-h-touch items-center font-semibold text-primary";
+const TEXT_BUTTON = "inline-flex min-h-touch items-center font-semibold text-primary transition-opacity duration-100 active:opacity-60";
 
 /** „3 martie 2026”, din AAAA-LL-ZZ sau ISO. */
 export function formatDay(isoDate: string, month: "long" | "short" = "long"): string {
@@ -41,7 +41,7 @@ export function ProductView({
     </h1>
   );
   const back = (
-    <button type="button" onClick={onScanAgain} className="-ml-0.5 mb-2 inline-flex min-h-touch items-center gap-1.5 font-semibold text-primary">
+    <button type="button" onClick={onScanAgain} className="-ml-0.5 mb-2 inline-flex min-h-touch items-center gap-1.5 font-semibold text-primary transition-opacity duration-100 active:opacity-60">
       <ArrowLeftIcon size={20} weight="bold" aria-hidden />
       Scanează altul
     </button>
@@ -133,12 +133,15 @@ function Header({ product, children }: { product: ProductSummary; children: Reac
 /** Rândurile din cardul verdictului, despărțite de un fir. Semnul e text (citit ca „Minus”/„Plus”), nu doar culoare. */
 function Facts({ sign, tone, label, items }: { sign?: string; tone?: string; label?: string; items: string[] }) {
   return items.map((item) => (
-    <li key={item} className="ml-5 flex min-h-[56px] items-center gap-3 border-t border-line py-2 pr-5 tabular-nums">
-      <span aria-hidden className={`w-4 shrink-0 text-center text-xl font-bold ${tone ?? ""}`}>
+    // Semnul stă pe primul rând al textului, nu la mijlocul a două; unitatea nu rămâne singură pe rând („100 g”).
+    <li key={item} className="ml-5 flex min-h-[56px] items-center gap-3 border-t border-line py-3 pr-5 tabular-nums">
+      <span aria-hidden className={`w-4 shrink-0 self-start text-center text-xl font-bold leading-[1.35] ${tone ?? ""}`}>
         {sign}
       </span>
-      {label ? <span className="sr-only">{label}: </span> : null}
-      {item}
+      <span className="min-w-0 flex-1 leading-[1.35]">
+        {label ? <span className="sr-only">{label}: </span> : null}
+        {item.replace(/(\d) (g|mg|kg|ml|l)\b/g, "$1\u00a0$2")}
+      </span>
     </li>
   ));
 }
@@ -151,13 +154,15 @@ function Better({ options, onOpen }: { options: BetterOption[]; onOpen: (code: s
       <ul className="divide-y divide-line rounded-card bg-panel">
         {options.map((option) => (
           <li key={option.code}>
-            <button type="button" onClick={() => onOpen(option.code)} className="flex min-h-[56px] w-full items-center gap-3 px-4 py-2 text-left active:bg-raised">
+            <button type="button" onClick={() => onOpen(option.code)} className="flex min-h-[56px] w-full items-center gap-3 px-4 py-2.5 text-left transition-colors duration-100 active:bg-raised">
+              {/* Pentru alternative fișierul echipei dă doar Nutri-Score, nu verdictul nostru: nu-l traducem în „bun”.
+                  Stă pe rândul al doilea, lângă marcă, ca numele să aibă toată lățimea. */}
               <span className="min-w-0 flex-1">
                 <span className="block font-medium">{option.name}</span>
-                {option.brand ? <span className="block text-fg-muted">{option.brand}</span> : null}
+                {option.brand || option.nutriscore ? (
+                  <span className="block text-fg-muted">{[option.brand, option.nutriscore ? `Nutri-Score ${option.nutriscore}` : ""].filter(Boolean).join(", ")}</span>
+                ) : null}
               </span>
-              {/* Pentru alternative fișierul echipei dă doar Nutri-Score, nu verdictul nostru: nu-l traducem în „bun”. */}
-              {option.nutriscore ? <span className="shrink-0 text-fg-muted">Nutri-Score {option.nutriscore}</span> : null}
               <CaretRightIcon size={18} weight="bold" aria-hidden className="shrink-0 text-fg-muted" />
             </button>
           </li>
@@ -205,7 +210,7 @@ function Source({ product, certainty }: { product: ProductSummary; certainty?: s
   const details = [certainty ? `Verdict ${certainty} din eticheta produsului.` : "", product.updated ? `Actualizat în Open Food Facts la ${formatDay(product.updated)}.` : ""].filter(Boolean).join(" ");
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" className="mt-4 min-h-touch py-2 text-left text-fg-muted">
+      <button type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" className="mt-4 min-h-touch py-2 text-left text-fg-muted transition-opacity duration-100 active:opacity-60">
         Sursa: <span className="underline decoration-line-strong underline-offset-4">{product.source}</span>.
       </button>
       <Sheet open={open} onClose={() => setOpen(false)} title="Surse">

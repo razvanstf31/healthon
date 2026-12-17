@@ -97,7 +97,7 @@ export function gpsPlace(center: [number, number]): Place {
   return { id: "gps", name: "Unde sunt acum", county: "", center, zoom: 11 };
 }
 
-const UNKNOWN = "Nu avem încă date pentru locul tău. Necunoscut nu înseamnă fără risc.";
+export const UNKNOWN ="Nu avem încă date pentru locul tău. Necunoscut nu înseamnă fără risc.";
 
 /** Pentru GPS doar aerul e cunoscut (live); restul e „necunoscut”. Ordinea: cel mai grav primul (§4). */
 export function gpsFisa(center: [number, number], reading: AirReading | null, live: boolean, h: Household): Fisa {

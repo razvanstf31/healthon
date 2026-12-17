@@ -38,8 +38,10 @@ export type ExpoMapProps = {
   pin?: boolean;
   /** Stratul „Industrie” apare doar când există public/data/industrie.geojson (îl verifică pagina, pe server). */
   industry?: boolean;
-  /** "hero" micșorată de om: doar fundalul, acul și creditele; straturile, locația și notele se ascund. */
+  /** "hero" acoperită de panou până sus: doar fundalul, acul și creditele; straturile, locația și notele se ascund. */
   compact?: boolean;
+  /** "hero": câți px de jos acoperă panoul paginii; locul se ține centrat în partea rămasă vizibilă. */
+  inset?: number;
   className?: string;
 };
 
@@ -145,7 +147,7 @@ function levelImage(level: Level): ImageData {
 const PANEL_BUTTON =
   "grid h-touch w-touch place-items-center text-fg focus-visible:outline-offset-[-3px] active:bg-fg/5 disabled:opacity-40";
 
-export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = "embedded", pin = true, industry = false, compact = false, className }: ExpoMapProps) {
+export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = "embedded", pin = true, industry = false, compact = false, inset = 0, className }: ExpoMapProps) {
   const hero = variant === "hero";
   const plain = variant === "plain";
   const layers = industry ? LAYERS : LAYERS.filter((layer) => layer.id !== "industrie");
@@ -180,11 +182,8 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
           zoom,
           maxZoom: 18,
           interactive: !plain,
-          // Compact credits: open on arrival (as the OpenStreetMap licence asks), folded to an (i) after the first drag.
-          // "plain" can't be tapped, so the folding control would stay open over the page: it draws its own short credit.
-          attributionControl: plain ? false : { compact: true },
-          // On the home screen one finger scrolls the page, two move the map.
-          cooperativeGestures: hero,
+          // Demo: no on-map credit (the OpenStreetMap credit stays in the "Surse" sheet).
+          attributionControl: false,
           dragRotate: false,
           pitchWithRotate: false,
           touchPitch: false,
@@ -208,9 +207,6 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         const observer = new ResizeObserver(() => m.resize());
         observer.observe(container.current);
         m.once("remove", () => observer.disconnect());
-        // The credits open on arrival (OSM asks for them to be seen) and fold to the (i) after 5 s, as after a drag.
-        const fold = setTimeout(() => m.getContainer().querySelector(".maplibregl-compact-show")?.classList.remove("maplibregl-compact-show"), 5000);
-        m.once("remove", () => clearTimeout(fold));
         if (plain) {
           placeMarker.current.getElement().style.visibility = "hidden";
           // No data layers here: the style is enough to fly, no need to wait for every tile ("load").
@@ -324,10 +320,11 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
 
   useEffect(() => {
     const map = mapRef.current;
-    if (!ready || !map || !hero) return;
-    // In the small strip the place pill covers the left and the size button the middle: the place moves to the right.
-    map.easeTo({ center: [lng, lat], padding: compact ? { left: 180, top: 0, right: 0, bottom: 40 } : { left: 0, top: 0, right: 0, bottom: 0 }, duration: 240 });
-  }, [ready, hero, compact, lng, lat]);
+    // Under a panel pulled to the top only a strip shows: the map keeps its place until the panel comes down.
+    if (!ready || !map || !hero || compact) return;
+    // The page's panel covers the bottom and the place pill the top: the place stays centred in what is left.
+    map.easeTo({ center: [lng, lat], padding: { left: 0, top: 60, right: 0, bottom: inset }, duration: 340 });
+  }, [ready, hero, compact, inset, lng, lat]);
 
   useEffect(() => {
     if (plain || requested.current.has(active)) return;
@@ -440,15 +437,6 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
       <div className={`relative isolate overflow-hidden bg-raised ${className ?? "h-48"}`}>
         <div ref={container} className="h-full w-full" />
         {loadingNote}
-        {/* The parent moves it with [&_.expo-credit]:… when something covers the bottom edge. */}
-        <a
-          href="https://www.openstreetmap.org/copyright"
-          target="_blank"
-          rel="noreferrer"
-          className="expo-credit absolute bottom-1.5 right-2 z-10 rounded-[6px] bg-panel/75 px-1.5 text-xs text-fg-muted"
-        >
-          © OpenMapTiles © OpenStreetMap
-        </a>
       </div>
     );
   }
@@ -456,8 +444,8 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
   return (
     <div
       className={`relative isolate overflow-hidden bg-raised ${
-        // The page's verdict card covers the bottom 40 px of the hero: the map credits go up, above it.
-        hero ? "[&_.maplibregl-ctrl-bottom-right]:bottom-10" : ""
+        // The page's panel covers the bottom of the hero: the credits ride on its top edge (globals.css › .dock-credits).
+        hero ? "dock-credits" : ""
       } ${className ?? (hero ? "h-[300px]" : "h-80")}`}
     >
       {/* Not `absolute inset-0`: maplibre-gl.css sets this element to position: relative, and it would collapse to 0 px. */}
@@ -479,11 +467,13 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         </div>
       )}
 
-      {/* Hero: deasupra creditelor ridicate. Embedded: sus-stânga, lângă panoul de zoom. */}
+      {/* Hero: tot ce stă jos pe hartă stă deasupra panoului paginii (--dock-y, globals.css › .dock-frame). */}
+      <div className={hero ? "dock-frame pointer-events-none absolute inset-x-0 top-0 z-10 [&>*]:pointer-events-auto" : "contents"}>
+      {/* Hero: deasupra creditelor. Embedded: sus-stânga, lângă panoul de zoom. */}
       <div
         role="group"
         aria-label="Ce arată harta"
-        className={`glass absolute left-3 z-10 rounded-full p-1 ${compact ? "hidden" : "flex"} ${hero ? "bottom-[78px]" : "top-3"}`}
+        className={`glass absolute left-3 z-10 rounded-full p-1 ${compact ? "hidden" : "flex"} ${hero ? "bottom-[40px]" : "top-3"}`}
       >
         {layers.map(({ id, label }) => (
           <button
@@ -507,7 +497,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         <div
           role="status"
           className={`absolute left-3 z-10 flex items-start gap-2.5 rounded-card bg-panel shadow-float ${
-            hero ? "bottom-[142px] right-3 px-4 py-3" : "bottom-[58px] max-w-[calc(100%-5.25rem)] p-4"
+            hero ? "bottom-[104px] right-3 px-4 py-3" : "bottom-[58px] max-w-[calc(100%-5.25rem)] p-4"
           }`}
         >
           {gpsNote ? null : (
@@ -558,8 +548,8 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
         <section
           aria-label={point.title}
           className={`absolute inset-x-3 z-20 overflow-y-auto rounded-card bg-panel px-4 tabular-nums leading-snug shadow-float ${
-            // Hero: between the place pill (top 68 px) and the page's verdict card (bottom 40 px).
-            hero ? "bottom-10 max-h-[calc(100%-6.75rem)] py-3" : "bottom-3 max-h-[calc(100%-1.5rem)] py-4"
+            // Hero: between the place pill (top 68 px) and the page's panel.
+            hero ? "bottom-3 max-h-[calc(100%-5rem)] py-3" : "bottom-3 max-h-[calc(100%-1.5rem)] py-4"
           }`}
         >
           <button
@@ -585,6 +575,7 @@ export default function ExpoMap({ center, zoom, initialLayer = "apa", variant = 
           <p className="mt-2 text-fg-muted">{point.about}</p>
         </section>
       ) : null}
+      </div>
     </div>
   );
 }
