@@ -72,7 +72,7 @@ Aceeași familie, două expuneri, niciun loc comun unde să le vadă. *(Personaj
 
 **2:45 · Cererea.**
 *(Arătați banda de test.)*
-„La naștere, statul verifică sângele bebelușului. Noi cerem să verifice și apa din biberon. Un județ, șase luni: un test gratuit pentru fiecare nou-născut din localitățile fără apă raportată. Fiecare test apără un copil și umple un loc gol de pe hartă. Maria nu trebuie să devină expertă în nitrați. Trebuie doar să afle la timp.”
+„La naștere, statul verifică sângele bebelușului. Noi cerem să verifice și apa din biberon. Un județ, șase luni: un test gratuit pentru fiecare nou-născut din localitățile fără apă raportată. Fiecare test îi spune unei familii ce bea copilul și completează harta. Maria nu trebuie să devină expertă în nitrați. Trebuie doar să afle la timp.”
 
 ## 5. Slide-uri (8, cu cel mult 12 cuvinte fiecare)
 
